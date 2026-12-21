@@ -1,57 +1,51 @@
 # Thailand & Malaysia 2027
 
-**Reisezeit:** 30. Januar bis 16. Februar 2027 · 2 Erwachsene und 1 Kleinkind  
+**Reisezeit:** 30.01.–16.02.2027 · **2 Erwachsene + 1 Kleinkind**  
 **Route:** Genf → Dubai → Bangkok → Phuket → Kuala Lumpur → Dubai → Zürich  
-**Übernachtungen:** 5 Nächte Bangkok + 6 Nächte Phuket + 5 Nächte Kuala Lumpur = **16 Nächte**.
+**Übernachtungen:** 5 Nächte Bangkok, 6 Nächte Phuket, 5 Nächte Kuala Lumpur = **16 Hotelnächte**.
 
-## Reise auf einen Blick
+## Buchungsstand: sämtliche Flüge und Hotels bestätigt und bezahlt
 
-| Ort | Check-in | Check-out | Nächte | Buchungsstand |
-|---|---|---|---:|---|
-| Bangkok | 31.01.2027 | 05.02.2027 | 5 | **Jasmine Grande Residence Suite: bestätigt** · Preis CHF 337.30 |
-| Phuket | 05.02.2027 | 11.02.2027 | 6 | **Wyndham Garden Phuket Kamala gebucht und bezahlt** · CHF 1’237.15 |
-| Kuala Lumpur | 11.02.2027 | 16.02.2027 | 5 | **Grand Mercure Bukit Bintang CHF 407**, **Four Points Chinatown CHF 478** oder **DoubleTree Hilton CHF 510**, alle inkl. Frühstück · **keines gebucht** |
+| Ort | Check-in | Check-out | Nächte | Hotel | Preis CHF | Status |
+|---|---|---|---:|---|---:|---|
+| Bangkok | 31.01.2027 | 05.02.2027 | 5 | Jasmine Grande Residence Suite, Junior-Suite mit Stadtblick | **337.30** | **Gebucht und bezahlt** |
+| Phuket | 05.02.2027 | 11.02.2027 | 6 | Wyndham Garden Phuket Kamala, King-Bett + Schlafsofa, Poolzugang | **1’237.15** | **Gebucht und bezahlt** |
+| Kuala Lumpur | 11.02.2027 | 16.02.2027 | 5 | **Dorsett Kuala Lumpur**, Standard-Doppel- oder Zweibettzimmer | **505.51** | **Gebucht und bezahlt** |
 
-## Flüge
+## Flüge – alle bestätigt und bezahlt
 
-| Datum | Flug | Strecke | Zeiten (lokal) | Buchungsstatus |
-|---|---|---|---|---|
-| 30.–31.01. | Emirates EK084 | GVA → DXB | 20:40–06:05 (+1 Tag) | Bestätigt und bezahlt |
-| 31.01. | Emirates EK370 | DXB → BKK | 08:55–18:05 | Bestätigt und bezahlt |
-| **05.02.** | **Thai AirAsia FD3023** | **Bangkok DMK → Phuket HKT** | **17:10–18:35** | **Bestätigt** |
-| **11.02.** | **AirAsia AK819** | **Phuket HKT → Kuala Lumpur KUL** | **08:15–10:50** | **Bestätigt** |
-| 16.02. | Emirates EK345 | KUL → DXB | 10:15–13:20 | Bestätigt und bezahlt |
-| 16.02. | Emirates EK085 | DXB → ZRH | 15:55–19:50 | Bestätigt und bezahlt |
+| Datum | Flug | Strecke | Lokale Zeiten |
+|---|---|---|---|
+| 30.–31.01. | Emirates EK084 | Genf (GVA) → Dubai (DXB) | 20:40–06:05 (+1 Tag) |
+| 31.01. | Emirates EK370 | Dubai (DXB) → Bangkok (BKK) | 08:55–18:05 |
+| 05.02. | Thai AirAsia FD3023 | Bangkok Don Mueang (DMK) → Phuket (HKT) | 17:10–18:35 |
+| 11.02. | AirAsia AK819 | Phuket (HKT) → Kuala Lumpur (KUL) | 08:15–10:50 |
+| 16.02. | Emirates EK345 | Kuala Lumpur (KUL) → Dubai (DXB) | 10:15–13:20 |
+| 16.02. | Emirates EK085 | Dubai (DXB) → Zürich (ZRH) | 15:55–19:50 |
 
-Die beiden AirAsia-Flüge sind laut aktualisierter Buchungsübersicht **Confirmed / Scheduled**. Der gemeinsame Buchungspreis beträgt **CHF 407.95**, inklusive Steuern und Gebühren. Es gibt keine belegte Aufteilung je Flug. Der Zahlungsstatus ist separat zu prüfen.
+Emirates: **CHF 1’388.49** für die gesamte Gruppe. AirAsia: **CHF 407.95** für beide Regionalflüge zusammen. Beide Fluggruppen sind laut Nutzerangabe vollständig bezahlt.
 
-**Wichtige Transferzeiten:** Am **05.02.** vom Bangkok-Hotel zum Flughafen **Don Mueang (DMK)**, nicht Suvarnabhumi (BKK). Die Ankunft in Phuket ist erst um **18:35**. Am **11.02.** startet AirAsia bereits um **08:15** ab Phuket; frühen Flughafentransfer organisieren. Der Emirates-Rückflug ab KUL ist am **16.02. um 10:15**.
+## Kostenstand
 
-## Kosten
-
-| Leistung | CHF | Status |
+| Buchung | Total CHF | Status |
 |---|---:|---|
-| Emirates-Flüge für alle Reisenden | 1’388.49 | Bezahlt |
-| Jasmine Grande Residence Suite, erste 4 Nächte | 269.84 | Bezahlt |
-| Jasmine Grande Residence Suite, zusätzliche 5. Nacht (Differenz) | 67.46 | Gebucht, Zahlung noch zu prüfen |
-| AirAsia FD3023 + AK819 zusammen | 407.95 | Bestätigt, Zahlung noch zu prüfen |
-| Wyndham Garden Phuket Kamala, Suite mit Poolzugang, 6 Nächte | 1’237.15 | **Gebucht und bezahlt** |
-| **Nachgewiesen bezahlt** | **2’895.48** | |
-| **Grand Mercure Kuala Lumpur Bukit Bintang** · 5 Nächte inkl. Frühstück (günstigstes Angebot) | **407.00** | **Nicht gebucht / nicht bezahlt** |
-| **Bekannte Kosten und günstigste Hotelvariante zusammen** | **3’777.89** | Noch kein vollständiges Reisebudget |
+| Emirates, vier Flugsegmente | 1’388.49 | Bezahlt |
+| Thai AirAsia FD3023 + AirAsia AK819 | 407.95 | Bezahlt |
+| Jasmine Grande Residence Suite, Bangkok, 5 Nächte | 337.30 | Bezahlt |
+| Wyndham Garden Phuket Kamala, 6 Nächte | 1’237.15 | Bezahlt |
+| Dorsett Kuala Lumpur, 5 Nächte | 505.51 | Bezahlt |
+| **Alle Flüge und Hotels** | **3’876.40** | **Vollständig bezahlt** |
 
-Alternativen: **Four Points Chinatown CHF 478** oder **DoubleTree Hilton CHF 510** inklusive Frühstück. Drei Angebote, **nicht zusammenzählen**.
+Die **CHF 337.30** für Bangkok enthalten auch die fünfte Nacht; die früheren vier Nächte (CHF 269.84) und die Differenz (CHF 67.46) werden nicht nochmals separat addiert. Die früher verglichenen Kuala-Lumpur-Hotelangebote (Grand Mercure, Four Points, DoubleTree) sind durch das **gebuchte Dorsett Kuala Lumpur** ersetzt.
 
-**Bangkok-Gesamtpreis für 5 Nächte:** 5 × CHF 57.32 = CHF 286.60 plus CHF 50.70 Steuern, **CHF 337.30**. Der Aufenthalt für alle fünf Nächte ist laut Nutzerangabe gebucht. Ob die zusätzlichen CHF 67.46 bereits bezahlt sind, ist noch nicht bestätigt.
+**Noch offen:** Transfers, Gepäck-/Kinderwagenbedingungen und Hotel-Kinderbett, Einreisebestimmungen sowie Budget für Essen, Ausflüge, Nahverkehr und Reserve. Die Gesamtreisekosten sind somit noch nicht vollständig bekannt.
 
-Das Hotel in Phuket ist für 05.02.–11.02.2027 bestätigt: **Wyndham Garden Phuket Kamala**, 188 Moo 3, Kamala, Phuket 83150, Thailand. Eine Suite mit **1 King-Bett, Schlafsofa und Poolzugang**, insgesamt CHF 1’237.15 (Zimmer CHF 1’042.25, Steuern CHF 194.90). Die Zahlung von CHF 1’237.15 wurde vom Nutzer ausdrücklich bestätigt.
+## Praktische Hinweise
 
-Für **Kuala Lumpur (11.–16.02.2027)** gibt es drei unverbindliche Angebote inklusive Frühstück: **Grand Mercure Kuala Lumpur Bukit Bintang (CHF 407)**, 117 Jalan Pudu, 55100 Kuala Lumpur; **Four Points by Sheraton Kuala Lumpur, Chinatown (CHF 478)**, 2 Jalan Balai Polis, 50000 Kuala Lumpur; **DoubleTree by Hilton Kuala Lumpur (CHF 510)**, The Intermark, 348 Jalan Tun Razak, 50400 Kuala Lumpur. **Keines gebucht.** Grand Mercure liegt zwischen Bukit Bintang und Chinatown und bietet laut Accor Pool und Familienzimmer. Four Points liegt in Chinatown nahe Pasar Seni, DoubleTree am Intermark. Vor der Buchung Zimmerkategorie, Kleinkind-Belegung, Frühstück, Steuern/Gebühren und Stornierung prüfen.
+Am **05.02.** startet FD3023 ab **DMK**, nicht BKK. In Phuket kommt die Familie um 18:35 an und muss noch nach Kamala zum Hotel. Am **11.02.** fliegt AK819 bereits um 08:15 ab Phuket (HKT). In Kuala Lumpur ist das **Dorsett, 172 Jalan Imbi, Kuala Lumpur, 55100 Malaysia** gebucht. Für den internationalen Rückflug am **16.02. um 10:15** muss der Transfer zum Flughafen KUL sehr früh erfolgen.
 
-Noch offen sind die tatsächliche Hotelbuchung in Kuala Lumpur, Transfers, Essen, Aktivitäten und eventuelle Zusatzkosten für Gepäck.
+## Private Reise-Website
 
-## Website & Datenschutz
+[Geschützte Reiseübersicht öffnen](https://thevatec.github.io/thailand-2027/) · [Flüge](FLUEGE.md) · [Hotels und Transfers](UNTERKUENFTE-UND-TRANSFERS.md) · [Kosten](KOSTEN.md) · [Offene Aufgaben](OFFENE-PUNKTE.md).
 
-[Geschützte Reiseübersicht über GitHub Pages](https://thevatec.github.io/thailand-2027/) · [Alle Flüge](FLUEGE.md) · [Hotels und Transfers](UNTERKUENFTE-UND-TRANSFERS.md) · [Kosten](KOSTEN.md) · [Offene Punkte](OFFENE-PUNKTE.md).
-
-Die Website wird verschlüsselt veröffentlicht. Passagiernamen, Ticketnummern, persönliche Buchungsreferenzen, PINs, Zahlungsdaten und Kontaktinformationen werden **nicht** im Repository oder auf der Website abgelegt. Eingaben im Reise-Dashboard bleiben lokal im Browser, bis sie exportiert werden.
+Buchungsreferenzen, PINs, Passagiernamen, Zahlungsdaten und Kontaktangaben dürfen weder auf der Website noch in GitHub gespeichert werden. Die statische Website wird verschlüsselt veröffentlicht und per Code entsperrt; manuell erfasste Budgetwerte bleiben lokal im Browser.
