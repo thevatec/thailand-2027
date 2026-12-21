@@ -1,0 +1,13 @@
+exclude:
+  - README.md
+  - FLUEGE.md
+  - KOSTEN.md
+  - UNTERKUENFTE-UND-TRANSFERS.md
+  - OFFENE-PUNKTE.md
+  - site-src
+  - app.js
+  - styles.css
+  - scripts
+  - gate.html
+  - .github
+  - .gitignore
