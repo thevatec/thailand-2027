@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123f47">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Geschützte Reiseübersicht</title>
+<style>
+:root{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#17353c;background:#eff6f3;font-synthesis:none}
+*{box-sizing:border-box}
+body{min-height:100svh;margin:0;display:grid;place-items:center;padding:22px;background:radial-gradient(circle at 10% 0%,#bde8de,transparent 42%),linear-gradient(150deg,#e7f2f0,#f8faf9)}
+.card{width:min(100%,430px);background:#fff;padding:36px;border-radius:24px;box-shadow:0 25px 75px #1641491c;border:1px solid #dcebe6}
+.logo{display:grid;place-items:center;width:52px;height:52px;font-size:25px;background:#e5f5ed;color:#0a776c;border-radius:15px}
+.tag{display:block;margin-top:29px;font-size:.73rem;letter-spacing:.15em;text-transform:uppercase;color:#087d70;font-weight:800}
+h1{font-size:clamp(1.8rem,5vw,2.3rem);letter-spacing:-.04em;line-height:1.17;margin:10px 0}
+p{color:#687c80;font-size:.92rem;line-height:1.6;margin:0 0 25px}
+label{display:block;color:#29484f;font-weight:700;font-size:.87rem;margin-bottom:9px}
+input{width:100%;height:50px;border:1px solid #c4d7d0;border-radius:11px;padding:0 14px;font:inherit;outline:none;letter-spacing:.08em}
+input:focus{border-color:#0a846f;box-shadow:0 0 0 3px #a3e9cf60}
+button{margin-top:14px;width:100%;height:50px;background:#087b70;border:0;color:white;border-radius:11px;font-weight:800;font-size:.96rem;cursor:pointer}
+button:hover{background:#046b60}button:disabled{opacity:.7;cursor:wait}
+#status{min-height:24px;margin:13px 0 0;font-size:.85rem;color:#a53c38}
+#status.info{color:#43756c}
+.bottom{font-size:.78rem;color:#7e9192;border-top:1px solid #e8f0ed;padding-top:19px;margin-top:22px;line-height:1.55}
+@media(max-width:460px){.card{padding:26px}}
+</style>
+</head>
+<body>
+<main class="card">
+<div class="logo" aria-hidden="true">✈️</div>
+<span class="tag">Privates Reisejournal</span>
+<h1>Thailand & Malaysia 2027</h1>
+<p>Diese Reiseübersicht ist verschlüsselt. Gib deinen Zugangscode ein, um die Informationen anzuzeigen.</p>
+<form id="unlock">
+<label for="passcode">Zugangscode</label>
+<input id="passcode" type="password" placeholder="Code eingeben" required autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="100" autofocus>
+<button id="submit" type="submit">🔓 Reiseübersicht öffnen</button>
+<p id="status" role="status" aria-live="polite"></p>
+</form>
+<div class="bottom">Der Code wird nicht gespeichert. Bei jedem Neuladen wird die Übersicht erneut gesperrt.</div>
+</main>
+<script>
+"use strict";
+const form=document.querySelector("#unlock");
+const input=document.querySelector("#passcode");
+const button=document.querySelector("#submit");
+const status=document.querySelector("#status");
+function fromBase64(value){
+  return Uint8Array.from(atob(value),character=>character.charCodeAt(0));
+}
+form.addEventListener("submit",async event=>{
+  event.preventDefault();
+  const passcode=input.value;
+  if(!passcode)return;
+  status.className="info";
+  status.textContent="Reiseübersicht wird entschlüsselt …";
+  button.disabled=true;
+  try{
+    if(!globalThis.crypto?.subtle)throw new Error("Diese Browserversion unterstützt die Verschlüsselung nicht.");
+    const response=await fetch("./protected.json",{cache:"no-store"});
+    if(!response.ok)throw new Error("Die verschlüsselten Reisedaten sind nicht erreichbar.");
+    const payload=await response.json();
+    if(payload.version!==1||!Number.isInteger(payload.iterations)||payload.iterations<100000||payload.iterations>2000000)throw new Error("Ungültiges Datenformat.");
+    const passwordBytes=new TextEncoder().encode(passcode);
+    const material=await crypto.subtle.importKey("raw",passwordBytes,"PBKDF2",false,["deriveKey"]);
+    const key=await crypto.subtle.deriveKey({name:"PBKDF2",salt:fromBase64(payload.salt),iterations:payload.iterations,hash:"SHA-256"},material,{name:"AES-GCM",length:256},false,["decrypt"]);
+    let plain;
+    try{
+      plain=await crypto.subtle.decrypt({name:"AES-GCM",iv:fromBase64(payload.iv)},key,fromBase64(payload.data));
+    }catch(error){
+      throw new Error("Code nicht korrekt. Bitte erneut versuchen.");
+    }
+    const html=new TextDecoder().decode(plain);
+    input.value="";
+    document.open();
+    document.write(html);
+    document.close();
+  }catch(error){
+    status.className="";
+    status.textContent=error.message||"Die Reiseübersicht konnte nicht geöffnet werden.";
+    button.disabled=false;
+    input.focus();
+    input.select();
+  }
+});
+</script>
+</body>
+</html>
