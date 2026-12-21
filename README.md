@@ -1,6 +1,6 @@
 # Südostasien-Reise 2027
 
-**Status:** Internationale Emirates-Flüge bestätigt · Unterkünfte und regionale Transfers noch offen
+**Status:** Emirates-Flüge und Bangkok-Hotel bezahlt · übrige Hotels und regionale Transfers offen
 
 **Reisende:** 2 Erwachsene + 1 Kleinkind  
 **Reisezeit:** 30. Januar bis 16. Februar 2027  
@@ -11,13 +11,13 @@
 | Zeitraum | Ort | Nächte | Status |
 |---|---|---:|---|
 | 30.–31.01. | Anreise via Dubai | Flug | ✅ Emirates bestätigt |
-| 31.01.–04.02. | Bangkok | 4 | ⬜ Hotel offen |
+| 31.01.–04.02. | Bangkok | 4 | ✅ Jasmine Grande Residence Suite bezahlt |
 | 04.02.–07.02. | Koh Samui | 3 | ⬜ Flug/Hotel offen |
 | 07.02.–12.02. | Phuket | 5 | ⬜ Transfer/Hotel offen |
 | 12.02.–16.02. | Kuala Lumpur | 4 | ⬜ Flug/Hotel offen |
 | 16.02. | Rückreise via Dubai nach Zürich | Flug | ✅ Emirates bestätigt |
 
-Die Hotel- und Ortsdaten sind **Planungsdaten**, keine bestätigten Buchungen. Die Aufteilung 4–3–5–4 ergibt 16 Nächte zwischen Ankunft in Bangkok und Rückflug aus Kuala Lumpur.
+Das Hotel in Bangkok ist bestätigt. Die übrigen Hotels und regionalen Verbindungen sind **Planungsdaten**. Die Aufteilung 4–3–5–4 ergibt 16 Nächte zwischen Ankunft in Bangkok und Rückflug aus Kuala Lumpur.
 
 ## Bestätigte internationale Flüge
 
@@ -35,14 +35,22 @@ Alle Uhrzeiten sind **Ortszeiten**. Tarif: **Economy Saver**. Umsteigezeiten: Du
 | Posten | CHF | Status |
 |---|---:|---|
 | Emirates-Gabelflug, 3 Reisende | **1’388.49** | ✅ Bestätigt |
-| Hotels | — | Offen |
+| Jasmine Grande Residence Suite Bangkok, 4 Nächte | **269.84** | ✅ Bezahlt |
+| Übrige Hotels | — | Offen |
 | Flüge/Transfers innerhalb Asiens | — | Offen |
 | Aktivitäten, Essen, Transport vor Ort | — | Offen |
-| **Bekannte Gesamtkosten** | **1’388.49** | Nur bestätigte Beträge |
+| **Bekannte Gesamtkosten** | **1’658.33** | Nur bestätigte Beträge |
 
 **Wichtig:** Die bekannten Kosten sind **nicht** das gesamte Reisebudget. Noch nicht bezifferte Ausgaben werden nicht als CHF 0 behandelt.
 
 Mehr Details: [Flüge](FLUEGE.md) · [Hotels und Transfers](UNTERKUENFTE-UND-TRANSFERS.md) · [Kosten](KOSTEN.md) · [Offene Punkte](OFFENE-PUNKTE.md).
+
+## Gebuchtes Hotel Bangkok
+
+**Jasmine Grande Residence Suite Bangkok** · 4338 Rama IV Road, Phrakhanong, Klongtoey, Bangkok, 10110 Thailand  
+**Check-in:** 31.01.2027 · **Check-out:** 04.02.2027  
+**Zimmer:** 1 Junior-Suite mit Stadtblick · 4 Nächte · gebucht und bezahlt  
+**Preis:** 4 × CHF 57.32 = CHF 229.28 plus CHF 40.56 Steuern, **total CHF 269.84**.  
 
 ## Datenschutz
 
