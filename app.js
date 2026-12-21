@@ -19,7 +19,7 @@ const DAYS = [
   {"date":"2027-02-08","city":"Phuket","area":"phuket","title":"Surin Beach oder Hotel-Tag","morning":"Optional Surin Beach besuchen, sonst Kamala Beach.","afternoon":"Rückkehr ins Wyndham Garden Phuket Kamala, Pause und Pool.","evening":"Entspanntes Abendessen in Kamala.","tip":"Nur einen Ausflug einplanen und die Fahrzeit vom Hotel berücksichtigen.","map":"Surin Beach Phuket"},
   {"date":"2027-02-09","city":"Phuket","area":"phuket","title":"Optional Phuket Old Town","morning":"Optional die Altstadt von Phuket mit Cafés erkunden; nur bei ausreichender Energie.","afternoon":"Zurück zum Hotel in Kamala, Mittagsschlaf und Pool.","evening":"Freier Abend.","tip":"Die Altstadt liegt nicht direkt bei Kamala. Ausflug ist optional.","map":"Old Phuket Town"},
   {"date":"2027-02-10","city":"Phuket","area":"phuket","title":"Letzter Tag in Kamala","morning":"Kamala Beach oder entspannter Vormittag am Hotelpool.","afternoon":"Koffer packen und lange Pause einplanen.","evening":"Früh essen und schlafen: der AirAsia-Flug startet morgen um 08:15 Uhr ab Phuket.","tip":"Frühen Transfer vom Wyndham Garden Phuket Kamala nach HKT unbedingt am Vortag organisieren.","map":"Kamala Beach Phuket"},
-  {"date":"2027-02-11","city":"Kuala Lumpur","area":"kuala-lumpur","travel":true,"title":"Phuket → Kuala Lumpur · AK819","morning":"Sehr früher Check-out aus dem Wyndham Garden Phuket Kamala und Transfer nach HKT. Bestätigter AirAsia-Flug AK819: Abflug um 08:15 Uhr.","afternoon":"Ankunft Kuala Lumpur (KUL) um 10:50 Uhr (Ortszeit). Einreise, Gepäck, Hoteltransfer und Check-in.","evening":"Ruhiger Start in Kuala Lumpur mit Abendessen in Hotelnähe.","tip":"Transfer vom Hotel in Kamala zum Flughafen HKT sehr früh planen. Check-in- und Gepäckzeiten der Airline beachten."},
+  {"date":"2027-02-11","city":"Kuala Lumpur","area":"kuala-lumpur","travel":true,"title":"Phuket → Kuala Lumpur · AK819","morning":"Sehr früher Check-out aus dem Wyndham Garden Phuket Kamala und Transfer nach HKT. Bestätigter AirAsia-Flug AK819: Abflug um 08:15 Uhr.","afternoon":"Ankunft Kuala Lumpur (KUL) um 10:50 Uhr (Ortszeit). Einreise, Gepäck und Transfer zum bezahlten Dorsett Kuala Lumpur, 172 Jalan Imbi.","evening":"Einchecken im Dorsett Kuala Lumpur und gemütliches Abendessen in Bukit Bintang.","tip":"Transfer vom Hotel in Kamala zum Flughafen HKT sehr früh planen. Check-in- und Gepäckzeiten der Airline beachten."},
   {"date":"2027-02-12","city":"Kuala Lumpur","area":"kuala-lumpur","title":"KLCC & Aquaria","morning":"KLCC Park und Blick auf die Petronas Towers.","afternoon":"Aquaria KLCC optional, anschliessend Mittagsschlaf.","evening":"Kurzer Spaziergang am Abend.","tip":"Öffnungszeiten und Alterseignung prüfen.","map":"KLCC Park Kuala Lumpur"},
   {"date":"2027-02-13","city":"Kuala Lumpur","area":"kuala-lumpur","title":"Botanischer Garten","morning":"Perdana Botanical Gardens oder KL Bird Park.","afternoon":"Hotel- und Mittagspause.","evening":"Abendessen nach Lust und Laune.","tip":"Genügend Wasser und Schatten einplanen.","map":"Perdana Botanical Gardens Kuala Lumpur"},
   {"date":"2027-02-14","city":"Kuala Lumpur","area":"kuala-lumpur","title":"Kuala Lumpur entdecken","morning":"Merdeka Square und Cafés in der Umgebung.","afternoon":"Freier Nachmittag oder Indoor-Ausflug bei Regen.","evening":"Familienabendessen.","tip":"Nur ein Hauptziel pro Tag mit Kleinkind.","map":"Merdeka Square Kuala Lumpur"},
@@ -28,10 +28,10 @@ const DAYS = [
 ];
 
 const BOOKING_ROWS = [
-{id:"hotel-bkk-extra",date:"04.02.–05.02.",label:"Bangkok · zusätzliche Nacht (Preis bekannt)",placeholder:"Bestätigung der 5. Nacht offen",seed:"Jasmine Grande Residence Suite · 5 Nächte gebucht",defaultStatus:"Gebucht",confirmed:true},
-{id:"hotel-kul",date:"11.02.–16.02.",label:"Hotel · Kuala Lumpur (5 Nächte)",placeholder:"Hotelname",seed:"Grand Mercure Bukit Bintang · Angebot CHF 407 inkl. Frühstück, nicht gebucht"},
-{id:"flight-bkk-hkt",date:"05.02.",label:"FD3023 · Bangkok DMK → Phuket HKT",placeholder:"Flugnummer / Airline",seed:"Thai AirAsia · 17:10–18:35 · Direkt",defaultStatus:"Gebucht",confirmed:true},
-{id:"flight-hkt-kul",date:"11.02.",label:"AK819 · Phuket HKT → Kuala Lumpur KUL",placeholder:"Flugnummer / Airline",seed:"AirAsia · 08:15–10:50 · Direkt",defaultStatus:"Gebucht",confirmed:true},
+{id:"hotel-bkk-extra",date:"31.01.–05.02.",label:"Jasmine Grande Residence Suite · 5 Nächte",placeholder:"Hotel",seed:"Junior-Suite · Stadtblick · 5 Nächte bezahlt",defaultStatus:"Bezahlt",confirmed:true,paid:true},
+{id:"hotel-kul",date:"11.02.–16.02.",label:"Dorsett Kuala Lumpur · 5 Nächte",placeholder:"Hotelname",seed:"Standard-Doppel- oder Zweibettzimmer (Dorsett) · CHF 505.51 bezahlt",defaultStatus:"Bezahlt",confirmed:true,paid:true},
+{id:"flight-bkk-hkt",date:"05.02.",label:"FD3023 · Bangkok DMK → Phuket HKT",placeholder:"Flugnummer / Airline",seed:"Thai AirAsia · 17:10–18:35 · Direkt",defaultStatus:"Bezahlt",confirmed:true,paid:true},
+{id:"flight-hkt-kul",date:"11.02.",label:"AK819 · Phuket HKT → Kuala Lumpur KUL",placeholder:"Flugnummer / Airline",seed:"AirAsia · 08:15–10:50 · Direkt",defaultStatus:"Bezahlt",confirmed:true,paid:true},
 {id:"transfer-bkk",date:"31.01.",label:"BKK → Hotel Bangkok",placeholder:"Transferart"},
 {id:"transfer-bkk-out",date:"05.02.",label:"Bangkok Hotel → Flughafen",placeholder:"Transferart"},
 {id:"transfer-hkt-arr",date:"05.02.",label:"HKT → Hotel Phuket",placeholder:"Transferart"},
@@ -41,9 +41,6 @@ const BOOKING_ROWS = [
 ];
 
 const COST_ITEMS = [
-{id:"bkk-extra",group:"Hotels",name:"Bangkok · 5. Nacht gebucht (Mehrpreis CHF 67.46, Zahlung noch unbestätigt)"},
-{id:"kul",group:"Hotels",name:"Grand Mercure Bukit Bintang · Angebot 5 Nächte inkl. Frühstück (nicht gebucht)"},
-{id:"asia-pair",group:"Regionalflüge",name:"AirAsia FD3023 + AK819 zusammen · Buchung bestätigt, Zahlung noch unbestätigt"},
 {id:"ground",group:"Transfers",name:"Flughafen- & Hoteltransfers"},
 {id:"food",group:"Alltag",name:"Essen und Getränke"},
 {id:"activities",group:"Alltag",name:"Eintritte & Aktivitäten"},
@@ -52,10 +49,9 @@ const COST_ITEMS = [
 
 const TASKS = [
 {id:"baggage",text:"Emirates-Freigepäck und Kleinkind-Regeln prüfen",priority:true},
-{id:"bkk-extra",text:"Zahlungsbeleg für 5 Bangkok-Nächte kontrollieren (Gesamtpreis CHF 337.30)",priority:true},
 {id:"bkk-hkt",text:"AirAsia FD3023 vom 05.02.: Check-in, Gepäck und Kinderwagen klären",priority:true},
 {id:"hkt-kul",text:"AirAsia AK819 vom 11.02.: frühen Transfer und Check-in organisieren",priority:true},
-{id:"hotels",text:"Grand Mercure CHF 407 vs. Four Points CHF 478 vs. DoubleTree CHF 510 inkl. Frühstück (11.–16.02.) vergleichen; Zimmer und Endpreis prüfen",priority:true},
+{id:"hotel-kul-details",text:"Dorsett Kuala Lumpur: Standardzimmer-Bettenaufteilung, Babybett und Frühstück klären"},
 {id:"phuket-payment",text:"Wyndham Garden Phuket Kamala: Stornierungsbedingungen, Babybett, Frühstück und Kinderbelegung prüfen"},
 {id:"children",text:"Babybett, Kinderstuhl, Verpflegung und Kinderwagen pro Hotel klären"},
 {id:"transfers",text:"Flughafentransfers und Kindersitz-Optionen abklären"},
@@ -69,14 +65,11 @@ const TASKS = [
 ];
 
 const EUROPE_FLIGHT_COST=1388.49;
-const BANGKOK_HOTEL_COST=269.84;
-const BANGKOK_FIVE_NIGHT_QUOTE=337.30;
-const BANGKOK_EXTRA_NIGHT_QUOTE=67.46;
-const AIRASIA_BOTH_FLIGHTS_QUOTE=407.95;
+const BANGKOK_FIVE_NIGHT_COST=337.30;
+const AIRASIA_BOTH_FLIGHTS_COST=407.95;
 const PHUKET_HOTEL_BOOKED_PRICE=1237.15;
-const KUALA_LUMPUR_CANDIDATE_QUOTE=407;
-const KUALA_LUMPUR_PREVIOUS_QUOTES=[478,510];
-const CONFIRMED_FIXED_COSTS=EUROPE_FLIGHT_COST+BANGKOK_HOTEL_COST+PHUKET_HOTEL_BOOKED_PRICE;
+const DORSETT_KUALA_LUMPUR_COST=505.51;
+const CONFIRMED_FIXED_COSTS=EUROPE_FLIGHT_COST+BANGKOK_FIVE_NIGHT_COST+AIRASIA_BOTH_FLIGHTS_COST+PHUKET_HOTEL_BOOKED_PRICE+DORSETT_KUALA_LUMPUR_COST;
 const STORAGE_KEY="thailand2027-dashboard-v2";
 const oldCostNames={Phuket:"hkt","Kuala Lumpur":"kul","BKK-HKT":"bkk-hkt","HKT-KUL":"hkt-kul",Weitere:"other"};
 const WEATHER_CODE={0:["☀️","Sonnig"],1:["🌤️","Überwiegend klar"],2:["⛅","Teilweise bewölkt"],3:["☁️","Bewölkt"],45:["🌫️","Neblig"],48:["🌫️","Nebel"],51:["🌦️","Leichter Nieselregen"],53:["🌦️","Nieselregen"],55:["🌧️","Stärkerer Nieselregen"],61:["🌧️","Leichter Regen"],63:["🌧️","Regen"],65:["🌧️","Starker Regen"],80:["🌦️","Regenschauer"],81:["🌧️","Schauer"],82:["⛈️","Starke Schauer"],95:["⛈️","Gewitter"],96:["⛈️","Gewitter"],99:["⛈️","Gewitter"]};
@@ -107,16 +100,13 @@ function sanitise(source){
   for(const item of COST_ITEMS){
     const src=source.costs?.[item.id]||{};
     result.costs[item.id]={planned:decimal(src.planned),paid:decimal(src.paid)};
-    if(item.id==="bkk-extra"&&result.costs[item.id].planned===null)result.costs[item.id].planned=BANGKOK_EXTRA_NIGHT_QUOTE;
-    if(item.id==="asia-pair"&&result.costs[item.id].planned===null)result.costs[item.id].planned=AIRASIA_BOTH_FLIGHTS_QUOTE;
-    if(item.id==="kul"&&(result.costs[item.id].planned===null||KUALA_LUMPUR_PREVIOUS_QUOTES.includes(result.costs[item.id].planned)))result.costs[item.id].planned=KUALA_LUMPUR_CANDIDATE_QUOTE;
   }
   const allowed=["Offen","Angefragt","Bestätigung ausstehend","Reserviert","Gebucht","Bezahlt"];
   for(const item of BOOKING_ROWS){
     const src=source.bookings?.[item.id]||{};
     result.bookings[item.id]={
-      name:typeof src.name==="string"&&src.name.length&&!src.name.startsWith("DoubleTree by Hilton Kuala Lumpur · Angebot CHF 510")&&!src.name.startsWith("Four Points by Sheraton Chinatown · Angebot CHF 478")?src.name.slice(0,180):(item.seed||""),
-      status:item.confirmed&&src.status!=="Bezahlt"?"Gebucht":allowed.includes(src.status)&&!(item.defaultStatus&&src.status==="Offen"&&!src.name)?src.status:(item.defaultStatus||"Offen")
+      name:item.paid?item.seed:typeof src.name==="string"&&src.name.length?src.name.slice(0,180):(item.seed||""),
+      status:item.paid?"Bezahlt":item.confirmed&&src.status!=="Bezahlt"?"Gebucht":allowed.includes(src.status)&&!(item.defaultStatus&&src.status==="Offen"&&!src.name)?src.status:(item.defaultStatus||"Offen")
     };
   }
   for(const item of TASKS)result.checks[item.id]=source.checks?.[item.id]===true;
