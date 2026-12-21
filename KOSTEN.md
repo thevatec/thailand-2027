@@ -28,7 +28,7 @@ Der AirAsia-Gesamtpreis **CHF 407.95** beinhaltet beide Flüge zusammen. Die akt
 
 | Kategorie | Zeitraum / Leistung | Budget CHF | Status |
 |---|---|---:|---|
-| Hotel | **DoubleTree by Hilton Kuala Lumpur**, 11.02.–16.02. (5 Nächte) inkl. Frühstück, **Angebot, nicht gebucht** | **510.00** | **Angebot, Zahlung nicht erfolgt** |
+| Hotel | **Four Points by Sheraton Kuala Lumpur, Chinatown**, 11.02.–16.02. (5 Nächte) inkl. Frühstück, **günstigeres Angebot** | **478.00** | **Angebot, nicht gebucht / nicht bezahlt** |
 | Transfers | Bangkok → DMK, HKT → Hotel, Phuket → HKT, KUL → Hotel und weitere | — | Offen |
 | Alltag | Essen, Getränke, Nahverkehr | — | Offen |
 | Aktivitäten | Ausflüge und Eintritte | — | Offen |
@@ -39,7 +39,8 @@ Der AirAsia-Gesamtpreis **CHF 407.95** beinhaltet beide Flüge zusammen. Die akt
 - **Nachgewiesen bezahlt:** CHF **2’895.48**.
 - **Bekannter Gesamtbetrag inklusive bestätigter Buchungen (auch noch nicht nachgewiesen bezahlt): CHF 3’370.89**.
 - **Ausstehender Zahlungsnachweis:** CHF **67.46** für die fünfte Bangkok-Nacht, CHF **407.95** für beide AirAsia-Flüge.
-- **Planungsbetrag inklusive Hilton-Angebot:** CHF **3’880.89** (davon CHF 510.00 unverbindliches, noch nicht gebuchtes Hotelangebot).
-- **Noch unbekannt:** Transfers, Verpflegung, Aktivitäten und allfällige weitere Ausgaben; tatsächlicher Hilton-Endpreis nur vorbehaltlich Prüfung.
+- **Planungsbetrag inklusive günstigerem Four-Points-Angebot:** CHF **3’848.89** (davon CHF 478.00 unverbindliches, noch nicht gebuchtes Hotelangebot).
+- **Alternative DoubleTree by Hilton:** CHF **510.00** inkl. Frühstück; entsprechend **CHF 3’880.89** Planungsbetrag. **CHF 32 Unterschied**, Angebote nicht zusammenzählen.
+- **Noch unbekannt:** Transfers, Verpflegung, Aktivitäten und allfällige weitere Ausgaben; Endpreise und Zimmerkategorien der Hotelangebote noch zu prüfen.
 
 Die gesamten Reisekosten lassen sich noch nicht vollständig berechnen. Unbekannte Beträge werden **nicht** als CHF 0 behandelt. Zahlungen nur dann als bezahlt markieren, wenn dafür ein eindeutiger Beleg vorliegt. Auf der Website bearbeitete Budgetwerte werden lokal im Browser gespeichert.
