@@ -26,12 +26,16 @@
 
 Alle vier Flüge sind bestätigt und bezahlt. Economy Saver. Details in [FLUEGE.md](FLUEGE.md).
 
-## Neue regionale Reiseverbindungen – noch offen
+## Regionale AirAsia-Verbindungen – Airline-Bestätigung ausstehend
 
-- **05.02.2027:** Bangkok → Phuket (Flug, Flughafen BKK oder DMK noch offen).
-- **11.02.2027:** Phuket → Kuala Lumpur (Flug, noch offen).
+| Datum | Flug | Strecke | Zeiten (lokal) | Status |
+|---|---|---|---|---|
+| **Fr 05.02.2027** | **Thai AirAsia FD3023** | Bangkok Don Mueang (DMK) → Phuket (HKT) | 17:10–18:35, 1 h 25 min | **Airline-Bestätigung ausstehend** |
+| **Do 11.02.2027** | **AirAsia AK819** | Phuket (HKT) → Kuala Lumpur (KUL) | 08:15–10:50, 1 h 35 min | **Airline-Bestätigung ausstehend** |
 
-Es sind **noch keine konkreten regionalen Flüge gebucht**. Flugzeiten, Gepäckregeln und Transferzeiten sind zu prüfen.
+Beide Verbindungen direkt, Economy. **Gesamtpreis für beide Flüge: CHF 407.95 inklusive Steuern und Gebühren.** Eine Aufteilung nach Segmenten ist nicht angegeben. Der Screenshot zeigt eine noch nicht von der Fluggesellschaft bestätigte Buchung; er belegt nicht eindeutig die endgültige Zahlungsverbuchung. Daher nicht als bezahlte/definitiv bestätigte Tickets zählen.
+
+**Praktische Hinweise:** Für den 05.02. ab Bangkok Flughafen **DMK** einplanen (nicht BKK). Am 11.02. ist der Phuket-Abflug bereits um **08:15**; frühen Transfer nach HKT organisieren. Aufgabegepäck- und Kleinkind-/Kinderwagenbestimmungen anhand der finalen Tickets prüfen.
 
 ## Bestätigte Kosten
 
@@ -40,9 +44,9 @@ Es sind **noch keine konkreten regionalen Flüge gebucht**. Flugzeiten, Gepäckr
 | Emirates, 3 Reisende | 1’388.49 |
 | Jasmine Grande Residence Suite, 31.01.–04.02. (4 Nächte) | 269.84 |
 | **Bereits bezahlt** | **1’658.33** |
-| **Bekannte Beträge inklusive 5. Bangkok-Nacht (noch nicht bezahlt bestätigt)** | **1’725.79** |
+| **Bekannte Beträge inklusive 5. Bangkok-Nacht und AirAsia-Preis (Bestätigung offen)** | **2’133.74** |
 
-Im Planungsbetrag enthalten: zusätzliche Bangkok-Nacht CHF 67.46 (Zahlung nicht bestätigt). Noch nicht beziffert: Hotels Phuket und Kuala Lumpur, regionale Flüge, Transfers, Verpflegung und Aktivitäten.
+Im Planungsbetrag enthalten: zusätzliche Bangkok-Nacht CHF 67.46 (Zahlung nicht bestätigt) und beide AirAsia-Flüge zusammen CHF 407.95 (Airline- und Zahlungsbestätigung offen). Noch nicht beziffert: Hotels Phuket und Kuala Lumpur, Transfers, Verpflegung und Aktivitäten.
 
 ## Website und Dokumentation
 
