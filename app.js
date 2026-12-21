@@ -13,13 +13,13 @@ const DAYS = [
   {date:"2027-02-02",city:"Bangkok",area:"bangkok",title:"Tempel & Fluss erleben",morning:"Früh Wat Pho oder Wat Arun besuchen; nur einen Tempel als Hauptziel wählen.",afternoon:"Mittagspause im Hotel.",evening:"Kurze Bootsfahrt auf dem Chao Phraya nur wenn es für das Kind passt.",tip:"Religiöse Stätten erfordern passende Kleidung; Öffnungszeiten prüfen.",map:"Wat Pho Bangkok"},
   {"date":"2027-02-03","city":"Bangkok","area":"bangkok","title":"Grüne Oase oder Aquarium","morning":"Lumphini Park für einen entspannten Spaziergang.","afternoon":"Optional SEA LIFE Bangkok als Regenalternative, danach Hotelpause.","evening":"Gemütlicher Abend ohne Packstress.","tip":"Weiterreise erst am 05.02.","map":"Lumphini Park Bangkok"},
   {"date":"2027-02-04","city":"Bangkok","area":"bangkok","title":"Zusätzlicher Bangkok-Tag","morning":"Chinatown oder Spaziergang am Chao Phraya.","afternoon":"Hotelpause und freie Zeit.","evening":"Für den Flug nach Phuket am Folgetag packen.","tip":"Preis für 5 Nächte liegt vor (CHF 337.30). Die Verlängerung und Zahlung der 5. Nacht sind noch nicht ausdrücklich bestätigt.","map":"Chinatown Bangkok"},
-  {"date":"2027-02-05","city":"Phuket","area":"phuket","travel":true,"title":"Bangkok → Phuket","morning":"Hotel-Checkout, Flughafenfahrt und Flug nach Phuket (offen).","afternoon":"HKT-Ankunft, Transfer und Hotel-Check-in.","evening":"Entspannt essen, ausruhen.","tip":"BKK oder DMK anhand des ausgewählten Fluges wählen."},
+  {"date":"2027-02-05","city":"Phuket","area":"phuket","travel":true,"title":"Bangkok → Phuket · FD3023","morning":"Gemütlicher Vormittag in Bangkok. Hotel-Checkout organisieren und früh genug die Fahrt zum Flughafen Don Mueang (DMK) planen.","afternoon":"Thai AirAsia FD3023: Abflug DMK um 17:10 Uhr (lokal). Buchung wartet noch auf Airline-Bestätigung.","evening":"Ankunft Phuket (HKT) um 18:35 Uhr. Gepäck abholen, Hoteltransfer und später Check-in.","tip":"Direktflug, 1 h 25 min, Economy. Wegen später Ankunft mit Kleinkind am Abend kein Zusatzprogramm planen. Aufgabegepäck/Kinderwagen prüfen."},
   {"date":"2027-02-06","city":"Phuket","area":"phuket","title":"Ankommen am Meer","morning":"Kata Beach oder Strand beim Hotel.","afternoon":"Mittagsschlaf und Pool.","evening":"Kurzer Abendspaziergang.","tip":"Badebedingungen vor Ort prüfen.","map":"Kata Beach Phuket"},
   {"date":"2027-02-07","city":"Phuket","area":"phuket","title":"Entspannter Strandtag","morning":"Karon Beach oder naher ruhiger Strand.","afternoon":"Pool und Mittagspause.","evening":"Gemütlicher Abend.","tip":"Mit Kind kurze Wege bevorzugen.","map":"Karon Beach Phuket"},
   {date:"2027-02-08",city:"Phuket",area:"phuket",title:"Strand & Pause",morning:"Kata Beach oder Strand direkt am Hotel, möglichst früh.",afternoon:"Pool und Mittagsschlaf.",evening:"Abendessen in Fussdistanz zur Unterkunft.",tip:"Wasserverhältnisse vor Ort prüfen, besonders mit Kleinkind.",map:"Kata Beach Phuket"},
   {date:"2027-02-09",city:"Phuket",area:"phuket",title:"Altstadt von Phuket",morning:"Old Phuket Town mit Cafés und kurzer Erkundung.",afternoon:"Zurück zum Hotel, Erholung und freies Spiel.",evening:"Freie Zeit.",tip:"Bei Hitze den Ausflug kurz halten.",map:"Old Phuket Town"},
   {date:"2027-02-10",city:"Phuket",area:"phuket",title:"Noch ein Strand, kein Stress",morning:"Nai Harn Beach oder ein anderer naher Strand.",afternoon:"Hotelpause; optional ein kurzer Aussichtspunkt vor Sonnenuntergang.",evening:"Entspannt essen gehen.",tip:"Statt langer Ausflüge den Standort des Hotels berücksichtigen.",map:"Nai Harn Beach Phuket"},
-  {"date":"2027-02-11","city":"Kuala Lumpur","area":"kuala-lumpur","travel":true,"title":"Phuket → Kuala Lumpur","morning":"Check-out und Flug HKT → KUL (offen).","afternoon":"Einreise Malaysia, Transfer ins Hotel, Pause.","evening":"Abendessen in Hotelnähe.","tip":"Kuala Lumpur ist Phuket zeitlich eine Stunde voraus."},
+  {"date":"2027-02-11","city":"Kuala Lumpur","area":"kuala-lumpur","travel":true,"title":"Phuket → Kuala Lumpur · AK819","morning":"Sehr früher Check-out und Flughafentransfer nach HKT. AirAsia AK819: Abflug um 08:15 Uhr (lokal), Airline-Bestätigung ausstehend.","afternoon":"Ankunft Kuala Lumpur (KUL) um 10:50 Uhr (Ortszeit). Einreise, Gepäck, Hoteltransfer und Check-in.","evening":"Ruhiger Start in Kuala Lumpur mit Abendessen in Hotelnähe.","tip":"Direktflug, 1 h 35 min, Economy. Wegen frühem Abflug den Transfer am Vortag organisieren. Zeitunterschied Thailand/Malaysia: +1 h."},
   {"date":"2027-02-12","city":"Kuala Lumpur","area":"kuala-lumpur","title":"KLCC & Aquaria","morning":"KLCC Park und Blick auf die Petronas Towers.","afternoon":"Aquaria KLCC optional, anschliessend Mittagsschlaf.","evening":"Kurzer Spaziergang am Abend.","tip":"Öffnungszeiten und Alterseignung prüfen.","map":"KLCC Park Kuala Lumpur"},
   {"date":"2027-02-13","city":"Kuala Lumpur","area":"kuala-lumpur","title":"Botanischer Garten","morning":"Perdana Botanical Gardens oder KL Bird Park.","afternoon":"Hotel- und Mittagspause.","evening":"Abendessen nach Lust und Laune.","tip":"Genügend Wasser und Schatten einplanen.","map":"Perdana Botanical Gardens Kuala Lumpur"},
   {"date":"2027-02-14","city":"Kuala Lumpur","area":"kuala-lumpur","title":"Kuala Lumpur entdecken","morning":"Merdeka Square und Cafés in der Umgebung.","afternoon":"Freier Nachmittag oder Indoor-Ausflug bei Regen.","evening":"Familienabendessen.","tip":"Nur ein Hauptziel pro Tag mit Kleinkind.","map":"Merdeka Square Kuala Lumpur"},
@@ -31,8 +31,8 @@ const BOOKING_ROWS = [
 {id:"hotel-bkk-extra",date:"04.02.–05.02.",label:"Bangkok · zusätzliche Nacht (Preis bekannt)",placeholder:"Bestätigung der 5. Nacht offen",seed:"Jasmine Grande Residence Suite · Verlängerung offen"},
 {id:"hotel-hkt",date:"05.02.–11.02.",label:"Hotel · Phuket (6 Nächte)",placeholder:"Hotelname"},
 {id:"hotel-kul",date:"11.02.–16.02.",label:"Hotel · Kuala Lumpur (5 Nächte)",placeholder:"Hotelname"},
-{id:"flight-bkk-hkt",date:"05.02.",label:"Bangkok → Phuket",placeholder:"Flugnummer / Airline"},
-{id:"flight-hkt-kul",date:"11.02.",label:"Phuket → Kuala Lumpur",placeholder:"Flugnummer / Airline"},
+{id:"flight-bkk-hkt",date:"05.02.",label:"FD3023 · Bangkok DMK → Phuket HKT",placeholder:"Flugnummer / Airline",seed:"Thai AirAsia · 17:10–18:35 · Direkt",defaultStatus:"Bestätigung ausstehend"},
+{id:"flight-hkt-kul",date:"11.02.",label:"AK819 · Phuket HKT → Kuala Lumpur KUL",placeholder:"Flugnummer / Airline",seed:"AirAsia · 08:15–10:50 · Direkt",defaultStatus:"Bestätigung ausstehend"},
 {id:"transfer-bkk",date:"31.01.",label:"BKK → Hotel Bangkok",placeholder:"Transferart"},
 {id:"transfer-bkk-out",date:"05.02.",label:"Bangkok Hotel → Flughafen",placeholder:"Transferart"},
 {id:"transfer-hkt-arr",date:"05.02.",label:"HKT → Hotel Phuket",placeholder:"Transferart"},
@@ -45,8 +45,7 @@ const COST_ITEMS = [
 {id:"bkk-extra",group:"Hotels",name:"Bangkok · 5. Nacht (Preisunterschied CHF 67.46, Zahlung offen)"},
 {id:"hkt",group:"Hotels",name:"Phuket · 6 Nächte"},
 {id:"kul",group:"Hotels",name:"Kuala Lumpur · 5 Nächte"},
-{id:"bkk-hkt",group:"Regionalflüge",name:"Bangkok → Phuket, 05.02."},
-{id:"hkt-kul",group:"Regionalflüge",name:"Phuket → Kuala Lumpur, 11.02."},
+{id:"asia-pair",group:"Regionalflüge",name:"AirAsia FD3023 + AK819 zusammen · Bestätigung ausstehend"},
 {id:"ground",group:"Transfers",name:"Flughafen- & Hoteltransfers"},
 {id:"food",group:"Alltag",name:"Essen und Getränke"},
 {id:"activities",group:"Alltag",name:"Eintritte & Aktivitäten"},
@@ -56,8 +55,8 @@ const COST_ITEMS = [
 const TASKS = [
 {id:"baggage",text:"Emirates-Freigepäck und Kleinkind-Regeln prüfen",priority:true},
 {id:"bkk-extra",text:"Jasmine-Verlängerung auf 5 Nächte und Zahlung bestätigen (neuer Gesamtpreis CHF 337.30)",priority:true},
-{id:"bkk-hkt",text:"Direktflug Bangkok → Phuket am 05.02. buchen",priority:true},
-{id:"hkt-kul",text:"Direktflug Phuket → Kuala Lumpur am 11.02. buchen",priority:true},
+{id:"bkk-hkt",text:"AirAsia FD3023 vom 05.02.: Airline-Bestätigung und Ticket prüfen",priority:true},
+{id:"hkt-kul",text:"AirAsia AK819 vom 11.02.: Airline-Bestätigung und Ticket prüfen",priority:true},
 {id:"hotels",text:"Hotel Phuket für 6 Nächte und Kuala Lumpur für 5 Nächte buchen",priority:true},
 {id:"children",text:"Babybett, Kinderstuhl, Verpflegung und Kinderwagen pro Hotel klären"},
 {id:"transfers",text:"Flughafentransfers und Kindersitz-Optionen abklären"},
@@ -74,6 +73,7 @@ const EUROPE_FLIGHT_COST=1388.49;
 const BANGKOK_HOTEL_COST=269.84;
 const BANGKOK_FIVE_NIGHT_QUOTE=337.30;
 const BANGKOK_EXTRA_NIGHT_QUOTE=67.46;
+const AIRASIA_BOTH_FLIGHTS_QUOTE=407.95;
 const CONFIRMED_FIXED_COSTS=EUROPE_FLIGHT_COST+BANGKOK_HOTEL_COST;
 const STORAGE_KEY="thailand2027-dashboard-v2";
 const oldCostNames={Phuket:"hkt","Kuala Lumpur":"kul","BKK-HKT":"bkk-hkt","HKT-KUL":"hkt-kul",Weitere:"other"};
@@ -106,13 +106,14 @@ function sanitise(source){
     const src=source.costs?.[item.id]||{};
     result.costs[item.id]={planned:decimal(src.planned),paid:decimal(src.paid)};
     if(item.id==="bkk-extra"&&result.costs[item.id].planned===null)result.costs[item.id].planned=BANGKOK_EXTRA_NIGHT_QUOTE;
+    if(item.id==="asia-pair"&&result.costs[item.id].planned===null)result.costs[item.id].planned=AIRASIA_BOTH_FLIGHTS_QUOTE;
   }
-  const allowed=["Offen","Angefragt","Reserviert","Gebucht","Bezahlt"];
+  const allowed=["Offen","Angefragt","Bestätigung ausstehend","Reserviert","Gebucht","Bezahlt"];
   for(const item of BOOKING_ROWS){
     const src=source.bookings?.[item.id]||{};
     result.bookings[item.id]={
-      name:typeof src.name==="string"?src.name.slice(0,180):(item.seed||""),
-      status:allowed.includes(src.status)?src.status:"Offen"
+      name:typeof src.name==="string"&&src.name.length?src.name.slice(0,180):(item.seed||""),
+      status:allowed.includes(src.status)&&!(item.defaultStatus&&src.status==="Offen"&&!src.name)?src.status:(item.defaultStatus||"Offen")
     };
   }
   for(const item of TASKS)result.checks[item.id]=source.checks?.[item.id]===true;
@@ -175,8 +176,8 @@ function renderDays(){
 }
 function renderBookings(){
   const html=BOOKING_ROWS.map(function(item){
-    const s=state.bookings[item.id]||{name:item.seed||"",status:"Offen"};
-    return '<tr><td>'+safeText(item.date)+'</td><td><strong>'+safeText(item.label)+'</strong></td><td><input class="field book" type="text" data-book-name="'+safeText(item.id)+'" maxlength="180" placeholder="'+safeText(item.placeholder)+'" value="'+safeText(s.name)+'" aria-label="Name '+safeText(item.label)+'"></td><td><select class="booking-status" data-book-status="'+safeText(item.id)+'" aria-label="Status '+safeText(item.label)+'">'+["Offen","Angefragt","Reserviert","Gebucht","Bezahlt"].map(function(opt){return '<option value="'+opt+'"'+(opt===s.status?" selected":"")+'>'+opt+'</option>'}).join("")+'</select></td></tr>';
+    const s=state.bookings[item.id]||{name:item.seed||"",status:item.defaultStatus||"Offen"};
+    return '<tr><td>'+safeText(item.date)+'</td><td><strong>'+safeText(item.label)+'</strong></td><td><input class="field book" type="text" data-book-name="'+safeText(item.id)+'" maxlength="180" placeholder="'+safeText(item.placeholder)+'" value="'+safeText(s.name)+'" aria-label="Name '+safeText(item.label)+'"></td><td><select class="booking-status" data-book-status="'+safeText(item.id)+'" aria-label="Status '+safeText(item.label)+'">'+["Offen","Angefragt","Bestätigung ausstehend","Reserviert","Gebucht","Bezahlt"].map(function(opt){return '<option value="'+opt+'"'+(opt===s.status?" selected":"")+'>'+opt+'</option>'}).join("")+'</select></td></tr>';
   }).join("");
   document.querySelector("#bookingsBody").innerHTML=html;
 }
@@ -372,7 +373,7 @@ document.querySelector("#bookingsBody").addEventListener("input",function(ev){
 });
 document.querySelector("#bookingsBody").addEventListener("change",function(ev){
   const id=ev.target.dataset?.bookStatus;
-  if(id&&BOOKING_ROWS.some(item=>item.id===id)&&["Offen","Angefragt","Reserviert","Gebucht","Bezahlt"].includes(ev.target.value)){state.bookings[id].status=ev.target.value;persist()}
+  if(id&&BOOKING_ROWS.some(item=>item.id===id)&&["Offen","Angefragt","Bestätigung ausstehend","Reserviert","Gebucht","Bezahlt"].includes(ev.target.value)){state.bookings[id].status=ev.target.value;persist()}
 });
 document.querySelector("#costRows").addEventListener("input",function(ev){
   const id=ev.target.dataset?.amount,kind=ev.target.dataset?.kind;
