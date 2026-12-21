@@ -2,7 +2,7 @@
 <html lang="de-CH">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#123f47">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <title>Geschützte Reiseübersicht</title>
@@ -23,7 +23,7 @@ button:hover{background:#046b60}button:disabled{opacity:.7;cursor:wait}
 #status{min-height:24px;margin:13px 0 0;font-size:.85rem;color:#a53c38}
 #status.info{color:#43756c}
 .bottom{font-size:.78rem;color:#7e9192;border-top:1px solid #e8f0ed;padding-top:19px;margin-top:22px;line-height:1.55}
-@media(max-width:460px){.card{padding:26px}}
+@media(max-width:460px){body{padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom))}.card{padding:25px}.logo{width:45px;height:45px}.tag{margin-top:21px}h1{font-size:1.85rem}}
 </style>
 </head>
 <body>
@@ -38,7 +38,7 @@ button:hover{background:#046b60}button:disabled{opacity:.7;cursor:wait}
 <button id="submit" type="submit">🔓 Reiseübersicht öffnen</button>
 <p id="status" role="status" aria-live="polite"></p>
 </form>
-<div class="bottom">Nach erfolgreicher Eingabe bleibt der Code <strong>6 Stunden auf diesem Gerät</strong> gespeichert. Danach ist eine erneute Eingabe nötig. Auf gemeinsam genutzten Geräten nicht verwenden.</div>
+<div class="bottom">Nach erfolgreicher Eingabe bleibt der Code <strong>6 Stunden auf diesem Gerät</strong> gespeichert. Danach ist eine erneute Eingabe nötig. Der Code liegt während dieser Zeit im Browserspeicher und ist dort nicht zusätzlich verschlüsselt. Auf gemeinsam genutzten Geräten nicht verwenden.</div>
 </main>
 <script>
 "use strict";
