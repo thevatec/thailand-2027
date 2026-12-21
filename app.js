@@ -1,10 +1,9 @@
 "use strict";
 
 const DESTINATIONS = [
-  {id:"bangkok",name:"Bangkok",flag:"🇹🇭",lat:13.7563,lon:100.5018,from:"01-31",to:"02-03"},
-  {id:"samui",name:"Koh Samui",flag:"🇹🇭",lat:9.5120,lon:100.0136,from:"02-04",to:"02-06"},
-  {id:"phuket",name:"Phuket",flag:"🇹🇭",lat:7.8804,lon:98.3923,from:"02-07",to:"02-11"},
-  {id:"kuala-lumpur",name:"Kuala Lumpur",flag:"🇲🇾",lat:3.1390,lon:101.6869,from:"02-12",to:"02-15"}
+{id:"bangkok",name:"Bangkok",flag:"🇹🇭",lat:13.7563,lon:100.5018,from:"01-31",to:"02-04"},
+{id:"phuket",name:"Phuket",flag:"🇹🇭",lat:7.8804,lon:98.3923,from:"02-05",to:"02-10"},
+{id:"kuala-lumpur",name:"Kuala Lumpur",flag:"🇲🇾",lat:3.1390,lon:101.6869,from:"02-11",to:"02-15"}
 ];
 
 const DAYS = [
@@ -12,69 +11,70 @@ const DAYS = [
   {date:"2027-01-31",city:"Bangkok",area:"bangkok",travel:true,title:"Ankommen statt Sightseeing",morning:"06:05 Ankunft Dubai, 08:55 Weiterflug EK370.",afternoon:"18:05 Ankunft am Flughafen Bangkok-Suvarnabhumi (BKK).",evening:"Transfer zur gebuchten Jasmine Grande Residence Suite, einchecken und ausruhen.",tip:"Einreise und Gepäckausgabe benötigen Zeit. Hotel-Transfer ab BKK noch organisieren."},
   {date:"2027-02-01",city:"Bangkok",area:"bangkok",title:"Sanft in Bangkok starten",morning:"Gemütlicher Spaziergang im Benjakitti Park, möglichst vor der Mittagshitze.",afternoon:"Hotelpause, Mittagsschlaf und Pool.",evening:"Optional ICONSIAM oder kurzer Spaziergang in der Umgebung.",tip:"Ersten vollen Tag bewusst locker halten.",map:"Benjakitti Park Bangkok"},
   {date:"2027-02-02",city:"Bangkok",area:"bangkok",title:"Tempel & Fluss erleben",morning:"Früh Wat Pho oder Wat Arun besuchen; nur einen Tempel als Hauptziel wählen.",afternoon:"Mittagspause im Hotel.",evening:"Kurze Bootsfahrt auf dem Chao Phraya nur wenn es für das Kind passt.",tip:"Religiöse Stätten erfordern passende Kleidung; Öffnungszeiten prüfen.",map:"Wat Pho Bangkok"},
-  {date:"2027-02-03",city:"Bangkok",area:"bangkok",title:"Grüne Oase oder Aquarium",morning:"Lumphini Park für einen entspannten Spaziergang.",afternoon:"Optional SEA LIFE Bangkok Ocean World als wetterunabhängige Alternative.",evening:"Koffer packen für die Weiterreise.",tip:"Nichts fix verplanen – Erholung vor dem nächsten Flug.",map:"Lumphini Park Bangkok"},
-  {date:"2027-02-04",city:"Koh Samui",area:"samui",travel:true,title:"Inselwechsel nach Koh Samui",morning:"Hotel-Checkout, Transfer zum noch zu buchenden Inlandsflug.",afternoon:"Flug Bangkok → Koh Samui und Transfer zum Hotel (noch offen).",evening:"Strandspaziergang oder nur ausruhen.",tip:"BKK versus DMK erst entscheiden, wenn der regionale Flug feststeht."},
-  {date:"2027-02-05",city:"Koh Samui",area:"samui",title:"Strandtag mit wenig Programm",morning:"Choeng Mon Beach: spielen und im Schatten entspannen.",afternoon:"Mittagsschlaf und Pool am Hotel.",evening:"Optional Bophut Fisherman's Village für Abendessen.",tip:"Sonnenschutz und Badebedingungen vor Ort beachten.",map:"Choeng Mon Beach Koh Samui"},
-  {date:"2027-02-06",city:"Koh Samui",area:"samui",title:"Insel geniessen",morning:"Ruhiger Strandvormittag an Maenam Beach oder beim Hotel.",afternoon:"Freier Nachmittag zum Ausruhen.",evening:"Letzter entspannter Abend auf Koh Samui.",tip:"Keine lange Boots- oder Inselhoppingtour als Pflichtprogramm mit Kleinkind.",map:"Maenam Beach Koh Samui"},
-  {date:"2027-02-07",city:"Phuket",area:"phuket",travel:true,title:"Weiterreise nach Phuket",morning:"Check-out und Anreise nach Phuket; Verbindung noch offen.",afternoon:"Ankunft und Hotel-Check-in in Phuket.",evening:"Ruhiges Abendessen in Hotelnähe.",tip:"Direktflug gegen Fähre + Strassentransfer nach tatsächlicher Tür-zu-Tür-Zeit vergleichen."},
+  {"date":"2027-02-03","city":"Bangkok","area":"bangkok","title":"Grüne Oase oder Aquarium","morning":"Lumphini Park für einen entspannten Spaziergang.","afternoon":"Optional SEA LIFE Bangkok als Regenalternative, danach Hotelpause.","evening":"Gemütlicher Abend ohne Packstress.","tip":"Weiterreise erst am 05.02.","map":"Lumphini Park Bangkok"},
+  {"date":"2027-02-04","city":"Bangkok","area":"bangkok","title":"Zusätzlicher Bangkok-Tag","morning":"Chinatown oder Spaziergang am Chao Phraya.","afternoon":"Hotelpause und freie Zeit.","evening":"Für den Flug nach Phuket am Folgetag packen.","tip":"ACHTUNG: Zusatznacht 04.–05.02. noch nicht gebucht. Die bezahlte Jasmine-Buchung endet 04.02.","map":"Chinatown Bangkok"},
+  {"date":"2027-02-05","city":"Phuket","area":"phuket","travel":true,"title":"Bangkok → Phuket","morning":"Hotel-Checkout, Flughafenfahrt und Flug nach Phuket (offen).","afternoon":"HKT-Ankunft, Transfer und Hotel-Check-in.","evening":"Entspannt essen, ausruhen.","tip":"BKK oder DMK anhand des ausgewählten Fluges wählen."},
+  {"date":"2027-02-06","city":"Phuket","area":"phuket","title":"Ankommen am Meer","morning":"Kata Beach oder Strand beim Hotel.","afternoon":"Mittagsschlaf und Pool.","evening":"Kurzer Abendspaziergang.","tip":"Badebedingungen vor Ort prüfen.","map":"Kata Beach Phuket"},
+  {"date":"2027-02-07","city":"Phuket","area":"phuket","title":"Entspannter Strandtag","morning":"Karon Beach oder naher ruhiger Strand.","afternoon":"Pool und Mittagspause.","evening":"Gemütlicher Abend.","tip":"Mit Kind kurze Wege bevorzugen.","map":"Karon Beach Phuket"},
   {date:"2027-02-08",city:"Phuket",area:"phuket",title:"Strand & Pause",morning:"Kata Beach oder Strand direkt am Hotel, möglichst früh.",afternoon:"Pool und Mittagsschlaf.",evening:"Abendessen in Fussdistanz zur Unterkunft.",tip:"Wasserverhältnisse vor Ort prüfen, besonders mit Kleinkind.",map:"Kata Beach Phuket"},
   {date:"2027-02-09",city:"Phuket",area:"phuket",title:"Altstadt von Phuket",morning:"Old Phuket Town mit Cafés und kurzer Erkundung.",afternoon:"Zurück zum Hotel, Erholung und freies Spiel.",evening:"Freie Zeit.",tip:"Bei Hitze den Ausflug kurz halten.",map:"Old Phuket Town"},
   {date:"2027-02-10",city:"Phuket",area:"phuket",title:"Noch ein Strand, kein Stress",morning:"Nai Harn Beach oder ein anderer naher Strand.",afternoon:"Hotelpause; optional ein kurzer Aussichtspunkt vor Sonnenuntergang.",evening:"Entspannt essen gehen.",tip:"Statt langer Ausflüge den Standort des Hotels berücksichtigen.",map:"Nai Harn Beach Phuket"},
-  {date:"2027-02-11",city:"Phuket",area:"phuket",title:"Reserve- und Lieblingstag",morning:"Lieblingsstrand wiederholen oder ganz frei lassen.",afternoon:"Optional Aquarium oder ein ruhiger Indoor-Ausflug bei Regen.",evening:"Packen für Kuala Lumpur.",tip:"Dieser Puffertag hilft bei schlechtem Wetter oder Müdigkeit."},
-  {date:"2027-02-12",city:"Kuala Lumpur",area:"kuala-lumpur",travel:true,title:"Von Phuket nach Malaysia",morning:"Flug Phuket → Kuala Lumpur (noch zu buchen).",afternoon:"Transfer ins Hotel, einchecken und ausruhen.",evening:"Leichtes Abendessen in der Nähe.",tip:"Einreise, Zeitzone und Gepäckregeln prüfen."},
-  {date:"2027-02-13",city:"Kuala Lumpur",area:"kuala-lumpur",title:"KLCC & Aquaria",morning:"KLCC Park und Blick auf die Petronas Twin Towers.",afternoon:"Aquaria KLCC als wetterunabhängige Option, danach Pause.",evening:"Optional kurze Runde an den beleuchteten Türmen.",tip:"Attraktionen nach Alter, Eignung und aktuellen Öffnungszeiten prüfen.",map:"KLCC Park Kuala Lumpur"},
-  {date:"2027-02-14",city:"Kuala Lumpur",area:"kuala-lumpur",title:"Gärten statt Hektik",morning:"Perdana Botanical Gardens oder KL Bird Park (eine Option wählen).",afternoon:"Hotel- und Mittagsschlafpause.",evening:"Freies Abendessen.",tip:"Für Tierparks ausreichend Zeit, Schatten und Trinkpausen einplanen.",map:"Perdana Botanical Gardens Kuala Lumpur"},
+  {"date":"2027-02-11","city":"Kuala Lumpur","area":"kuala-lumpur","travel":true,"title":"Phuket → Kuala Lumpur","morning":"Check-out und Flug HKT → KUL (offen).","afternoon":"Einreise Malaysia, Transfer ins Hotel, Pause.","evening":"Abendessen in Hotelnähe.","tip":"Kuala Lumpur ist Phuket zeitlich eine Stunde voraus."},
+  {"date":"2027-02-12","city":"Kuala Lumpur","area":"kuala-lumpur","title":"KLCC & Aquaria","morning":"KLCC Park und Blick auf die Petronas Towers.","afternoon":"Aquaria KLCC optional, anschliessend Mittagsschlaf.","evening":"Kurzer Spaziergang am Abend.","tip":"Öffnungszeiten und Alterseignung prüfen.","map":"KLCC Park Kuala Lumpur"},
+  {"date":"2027-02-13","city":"Kuala Lumpur","area":"kuala-lumpur","title":"Botanischer Garten","morning":"Perdana Botanical Gardens oder KL Bird Park.","afternoon":"Hotel- und Mittagspause.","evening":"Abendessen nach Lust und Laune.","tip":"Genügend Wasser und Schatten einplanen.","map":"Perdana Botanical Gardens Kuala Lumpur"},
+  {"date":"2027-02-14","city":"Kuala Lumpur","area":"kuala-lumpur","title":"Kuala Lumpur entdecken","morning":"Merdeka Square und Cafés in der Umgebung.","afternoon":"Freier Nachmittag oder Indoor-Ausflug bei Regen.","evening":"Familienabendessen.","tip":"Nur ein Hauptziel pro Tag mit Kleinkind.","map":"Merdeka Square Kuala Lumpur"},
   {date:"2027-02-15",city:"Kuala Lumpur",area:"kuala-lumpur",title:"Letzter entspannter Reisetag",morning:"Gemütliches Frühstück, Einkaufszentrum oder kurzer Stadtrundgang.",afternoon:"Packen und Transfer zum Flughafen für den nächsten Morgen planen.",evening:"Früh schlafen; der Rückflug startet am Folgetag um 10:15.",tip:"Nicht zu weit vom Hotel weggehen. Flughafentransfer fixieren."},
   {date:"2027-02-16",city:"Rückreise",area:"reise",travel:true,title:"Kuala Lumpur → Zürich",morning:"Früher Hotel-Checkout und rechtzeitig am KUL sein. 10:15 EK345 nach Dubai.",afternoon:"13:20 Ankunft DXB, Umstieg 2 h 35 min; 15:55 EK085 nach Zürich.",evening:"19:50 planmässige Ankunft in Zürich.",tip:"Mit Kind und aufgegebenem Gepäck genügend Transfer- und Flughafenpuffer vorsehen."}
 ];
 
 const BOOKING_ROWS = [
-  {id:"hotel-usm",date:"04.02.–07.02.",label:"Hotel · Koh Samui",placeholder:"Hotelname"},
-  {id:"hotel-hkt",date:"07.02.–12.02.",label:"Hotel · Phuket",placeholder:"Hotelname"},
-  {id:"hotel-kul",date:"12.02.–16.02.",label:"Hotel · Kuala Lumpur",placeholder:"Hotelname"},
-  {id:"flight-bkk-usm",date:"04.02.",label:"Bangkok → Koh Samui",placeholder:"Flugnummer / Verbindung"},
-  {id:"transfer-usm-hkt",date:"07.02.",label:"Koh Samui → Phuket",placeholder:"Flug / Fähre / Transfer"},
-  {id:"flight-hkt-kul",date:"12.02.",label:"Phuket → Kuala Lumpur",placeholder:"Flugnummer / Verbindung"},
-  {id:"transfer-bkk",date:"31.01.",label:"BKK → Hotel Bangkok",placeholder:"Transferart"},
-  {id:"transfer-kul",date:"16.02.",label:"Hotel Kuala Lumpur → KUL",placeholder:"Transferart"}
+{id:"hotel-bkk-extra",date:"04.02.–05.02.",label:"Bangkok · zusätzliche Nacht",placeholder:"Jasmine verlängern oder Hotel wählen"},
+{id:"hotel-hkt",date:"05.02.–11.02.",label:"Hotel · Phuket (6 Nächte)",placeholder:"Hotelname"},
+{id:"hotel-kul",date:"11.02.–16.02.",label:"Hotel · Kuala Lumpur (5 Nächte)",placeholder:"Hotelname"},
+{id:"flight-bkk-hkt",date:"05.02.",label:"Bangkok → Phuket",placeholder:"Flugnummer / Airline"},
+{id:"flight-hkt-kul",date:"11.02.",label:"Phuket → Kuala Lumpur",placeholder:"Flugnummer / Airline"},
+{id:"transfer-bkk",date:"31.01.",label:"BKK → Hotel Bangkok",placeholder:"Transferart"},
+{id:"transfer-bkk-out",date:"05.02.",label:"Bangkok Hotel → Flughafen",placeholder:"Transferart"},
+{id:"transfer-hkt-arr",date:"05.02.",label:"HKT → Hotel Phuket",placeholder:"Transferart"},
+{id:"transfer-hkt-out",date:"11.02.",label:"Phuket Hotel → HKT",placeholder:"Transferart"},
+{id:"transfer-kul-arr",date:"11.02.",label:"KUL → Hotel Kuala Lumpur",placeholder:"Transferart"},
+{id:"transfer-kul",date:"16.02.",label:"Hotel Kuala Lumpur → KUL",placeholder:"Transferart"}
 ];
 
 const COST_ITEMS = [
-  {id:"usm",group:"Hotels",name:"Koh Samui · 3 Nächte"},
-  {id:"hkt",group:"Hotels",name:"Phuket · 5 Nächte"},
-  {id:"kul",group:"Hotels",name:"Kuala Lumpur · 4 Nächte"},
-  {id:"bkk-usm",group:"Regionalreisen",name:"Bangkok → Koh Samui"},
-  {id:"usm-hkt",group:"Regionalreisen",name:"Koh Samui → Phuket"},
-  {id:"hkt-kul",group:"Regionalreisen",name:"Phuket → Kuala Lumpur"},
-  {id:"ground",group:"Transfers",name:"Flughafen- & Hoteltransfers"},
-  {id:"food",group:"Alltag",name:"Essen und Getränke"},
-  {id:"activities",group:"Alltag",name:"Eintritte & Aktivitäten"},
-  {id:"other",group:"Reserve",name:"Sonstige Kosten / Puffer"}
+{id:"bkk-extra",group:"Hotels",name:"Bangkok · zusätzliche Nacht 04.–05.02."},
+{id:"hkt",group:"Hotels",name:"Phuket · 6 Nächte"},
+{id:"kul",group:"Hotels",name:"Kuala Lumpur · 5 Nächte"},
+{id:"bkk-hkt",group:"Regionalflüge",name:"Bangkok → Phuket, 05.02."},
+{id:"hkt-kul",group:"Regionalflüge",name:"Phuket → Kuala Lumpur, 11.02."},
+{id:"ground",group:"Transfers",name:"Flughafen- & Hoteltransfers"},
+{id:"food",group:"Alltag",name:"Essen und Getränke"},
+{id:"activities",group:"Alltag",name:"Eintritte & Aktivitäten"},
+{id:"other",group:"Reserve",name:"Sonstige Kosten / Puffer"}
 ];
 
 const TASKS = [
-  {id:"baggage",text:"Emirates-Freigepäck und Kleinkind-Regeln auf den Tickets prüfen",priority:true},
-  {id:"route",text:"Koh Samui beibehalten oder Reise ohne Samui planen?",priority:true},
-  {id:"bkk-usm",text:"Regionalflug Bangkok → Koh Samui am 04.02. organisieren",priority:true},
-  {id:"usm-hkt",text:"Verbindung Koh Samui → Phuket am 07.02. festlegen",priority:true},
-  {id:"hkt-kul",text:"Flug Phuket → Kuala Lumpur am 12.02. buchen",priority:true},
-  {id:"hotels",text:"Die drei noch offenen Hotels buchen und Stornierungsregeln prüfen",priority:true},
-  {id:"children",text:"Babybett, Kinderstuhl, Verpflegung und Kinderwagen pro Hotel klären"},
-  {id:"transfers",text:"Flughafentransfers und Kindersitz-Optionen abklären"},
-  {id:"departure",text:"Frühen KUL-Flughafentransfer für den 16.02. sicherstellen",priority:true},
-  {id:"entry",text:"Einreisebestimmungen und Reisepassgültigkeit für Thailand und Malaysia offiziell prüfen"},
-  {id:"health",text:"Reiseapotheke, geeigneten Sonnenschutz und Beratung zu Reisegesundheit organisieren"},
-  {id:"insurance",text:"Reise- und Krankenversicherungsdeckung prüfen"},
-  {id:"money",text:"Budget für Verpflegung, Transporte, Eintritte und Reserve festlegen"},
-  {id:"offline",text:"Offline-Karten, eSIM/SIM und Notfallkontakte sicher vorbereiten"},
-  {id:"reconfirm",text:"Flugzeiten, Hotels und Transfers kurz vor Abreise nochmals prüfen"}
+{id:"baggage",text:"Emirates-Freigepäck und Kleinkind-Regeln prüfen",priority:true},
+{id:"bkk-extra",text:"Bangkok-Nacht 04.–05.02. buchen oder Jasmine-Reservierung verlängern",priority:true},
+{id:"bkk-hkt",text:"Direktflug Bangkok → Phuket am 05.02. buchen",priority:true},
+{id:"hkt-kul",text:"Direktflug Phuket → Kuala Lumpur am 11.02. buchen",priority:true},
+{id:"hotels",text:"Hotel Phuket für 6 Nächte und Kuala Lumpur für 5 Nächte buchen",priority:true},
+{id:"children",text:"Babybett, Kinderstuhl, Verpflegung und Kinderwagen pro Hotel klären"},
+{id:"transfers",text:"Flughafentransfers und Kindersitz-Optionen abklären"},
+{id:"departure",text:"Frühen KUL-Transfer für den 16.02. sicherstellen",priority:true},
+{id:"entry",text:"Einreisebestimmungen und Passgültigkeit offiziell prüfen"},
+{id:"health",text:"Reiseapotheke, Sonnenschutz und Reisegesundheit organisieren"},
+{id:"insurance",text:"Reise- und Krankenversicherungsdeckung prüfen"},
+{id:"money",text:"Budget für Verpflegung, Transporte, Eintritte und Reserve festlegen"},
+{id:"offline",text:"Offline-Karten, eSIM/SIM und Notfallkontakte vorbereiten"},
+{id:"reconfirm",text:"Flugzeiten, Hotels und Transfers kurz vor Abreise prüfen"}
 ];
 
 const EUROPE_FLIGHT_COST=1388.49;
 const BANGKOK_HOTEL_COST=269.84;
 const CONFIRMED_FIXED_COSTS=EUROPE_FLIGHT_COST+BANGKOK_HOTEL_COST;
 const STORAGE_KEY="thailand2027-dashboard-v2";
-const oldCostNames={"Koh Samui":"usm",Phuket:"hkt","Kuala Lumpur":"kul","BKK-USM":"bkk-usm","USM-HKT":"usm-hkt","HKT-KUL":"hkt-kul",Weitere:"other"};
+const oldCostNames={Phuket:"hkt","Kuala Lumpur":"kul","BKK-HKT":"bkk-hkt","HKT-KUL":"hkt-kul",Weitere:"other"};
 const WEATHER_CODE={0:["☀️","Sonnig"],1:["🌤️","Überwiegend klar"],2:["⛅","Teilweise bewölkt"],3:["☁️","Bewölkt"],45:["🌫️","Neblig"],48:["🌫️","Nebel"],51:["🌦️","Leichter Nieselregen"],53:["🌦️","Nieselregen"],55:["🌧️","Stärkerer Nieselregen"],61:["🌧️","Leichter Regen"],63:["🌧️","Regen"],65:["🌧️","Starker Regen"],80:["🌦️","Regenschauer"],81:["🌧️","Schauer"],82:["⛈️","Starke Schauer"],95:["⛈️","Gewitter"],96:["⛈️","Gewitter"],99:["⛈️","Gewitter"]};
 
 const money=new Intl.NumberFormat("de-CH",{style:"currency",currency:"CHF",minimumFractionDigits:2,maximumFractionDigits:2});
