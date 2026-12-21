@@ -20,11 +20,11 @@
 | Datum | Strecke | Status | Preis CHF |
 |---|---|---|---:|
 | 31.01. | Flughafen Bangkok (BKK) → Jasmine Grande Residence Suite | Offen | — |
-| 05.02. | Hotel Bangkok → Flughafen BKK oder DMK | Offen | — |
-| 05.02. | **Bangkok → Phuket (HKT), Flug** | Offen | — |
-| 05.02. | Flughafen Phuket → Hotel | Offen | — |
-| 11.02. | Hotel Phuket → Flughafen HKT | Offen | — |
-| 11.02. | **Phuket → Kuala Lumpur (KUL), Flug** | Offen | — |
+| 05.02. | Hotel Bangkok → **Flughafen DMK**, für AirAsia FD3023 um 17:10 | Offen | — |
+| 05.02. | **Thai AirAsia FD3023, DMK 17:10 → HKT 18:35** | **Airline-Bestätigung ausstehend** | **Gemeinsam mit AK819 CHF 407.95 (noch nicht als bezahlt bestätigt)** |
+| 05.02. | Flughafen Phuket (Ankunft 18:35) → Hotel | Offen | — |
+| 11.02. | **Früher Transfer:** Hotel Phuket → Flughafen HKT vor Abflug 08:15 | Offen | — |
+| 11.02. | **AirAsia AK819, HKT 08:15 → KUL 10:50** | **Airline-Bestätigung ausstehend** | **Im Gesamtpreis CHF 407.95 enthalten** |
 | 11.02. | Flughafen Kuala Lumpur → Hotel | Offen | — |
 | 16.02. | Hotel Kuala Lumpur → Flughafen KUL für Emirates-Flug um 10:15 | Offen | — |
 
