@@ -1,46 +1,42 @@
 # Reisekosten 2027
 
-Beträge in **CHF** für 2 Erwachsene und 1 Kleinkind. Offene Preise sind bewusst mit **—** markiert, nicht mit CHF 0.
+Alle Beträge in CHF für die gesamte Reisegruppe (2 Erwachsene und 1 Kleinkind). **Buchung bestätigt** bedeutet nicht automatisch **Zahlung nachgewiesen**.
 
-## Bezahlt / bestätigt
+## Bereits nachgewiesen bezahlt
 
-| Kategorie | Leistung | Betrag CHF | Status |
+| Posten | CHF | Status |
+|---|---:|---|
+| Emirates-Flüge GVA → BKK / KUL → ZRH | **1’388.49** | Bezahlt |
+| Jasmine Grande Residence Suite Bangkok, ursprünglich 4 Nächte | **269.84** | Bezahlt |
+| **Total bezahlt** | **1’658.33** | |
+
+## Weitere gebuchte Leistungen – Zahlung noch zu prüfen
+
+| Posten | CHF | Buchungsstatus | Zahlungsstatus |
+|---|---:|---|---|
+| Jasmine Grande Residence Suite, 5. Nacht vom 04.02. bis 05.02. (Mehrbetrag) | **67.46** | **Gebucht** | Nicht separat nachgewiesen |
+| AirAsia FD3023 + AK819 zusammen | **407.95** | **Beide Flüge bestätigt** | Nicht separat nachgewiesen |
+
+Die Bangkok-Buchung gilt jetzt für **5 Nächte, 31.01.–05.02.2027**, und kostet **CHF 337.30**: 5 × CHF 57.32 = CHF 286.60 plus CHF 50.70 Steuern. Zuvor waren CHF 269.84 für 4 Nächte als bezahlt nachgewiesen. Differenz **CHF 67.46**.
+
+Der AirAsia-Gesamtpreis **CHF 407.95** beinhaltet beide Flüge zusammen. Die aktualisierte Bestätigung weist den Buchungsstatus als **Confirmed** aus, nicht aber eindeutig eine endgültig erfolgte Zahlung.
+
+## Weiterhin offene Beträge
+
+| Kategorie | Zeitraum / Leistung | Budget CHF | Status |
 |---|---|---:|---|
-| Internationale Flüge | Emirates GVA–BKK / KUL–ZRH, 3 Reisende | **1’388.49** | Bezahlt |
-| Hotel Bangkok | Jasmine Grande Residence Suite, 31.01.–04.02., 4 Nächte | **269.84** | Bezahlt |
-| **Total bezahlt** | | **1’658.33** | |
+| Hotel | Phuket, **05.02.–11.02. (6 Nächte)** | — | Offen |
+| Hotel | Kuala Lumpur, **11.02.–16.02. (5 Nächte)** | — | Offen |
+| Transfers | Bangkok → DMK, HKT → Hotel, Phuket → HKT, KUL → Hotel und weitere | — | Offen |
+| Alltag | Essen, Getränke, Nahverkehr | — | Offen |
+| Aktivitäten | Ausflüge und Eintritte | — | Offen |
+| Reserve | Versicherungen, Gepäckzuschläge und Sonstiges | — | Offen |
 
-Aufschlüsselung Hotel Bangkok: CHF 57.32 × 4 = CHF 229.28 zuzüglich CHF 40.56 Steuern, total **CHF 269.84**.
+## Aktueller Kostenstand
 
-## Aktualisierter Preis für 5 Bangkok-Nächte
+- **Nachgewiesen bezahlt:** CHF **1’658.33**.
+- **Bekannter Gesamtbetrag inklusive bestätigter Buchungen (auch noch nicht nachgewiesen bezahlt): CHF 2’133.74**.
+- **Ausstehender Zahlungsnachweis:** CHF **67.46** für die fünfte Bangkok-Nacht und CHF **407.95** für beide AirAsia-Flüge.
+- **Noch unbekannt:** Hotels Phuket und Kuala Lumpur, Transfers, Verpflegung, Aktivitäten und allfällige weitere Ausgaben.
 
-Neue Preisaufstellung: CHF 57.32 × 5 = CHF **286.60**, plus CHF **50.70** Steuern = **CHF 337.30**. Bisher nachgewiesen bezahlt: **CHF 269.84** für 4 Nächte. **Differenz: CHF 67.46**. Die neue Preisaufstellung belegt noch nicht, dass die Verlängerung oder die zusätzliche Zahlung bereits erfolgt ist.
-
-## Noch offene Buchungen und geplante Ausgaben
-
-| Kategorie | Leistung | Budget CHF | Bezahlt CHF | Status |
-|---|---|---:|---:|---|
-| Hotel | **Bangkok, zusätzliche Nacht 04.–05.02.** | **67.46** | — | **Preis bekannt; Buchung und Zahlung noch zu bestätigen** |
-| Hotel | Phuket, **6 Nächte**, 05.–11.02. | — | — | Offen |
-| Hotel | Kuala Lumpur, **5 Nächte**, 11.–16.02. | — | — | Offen |
-| **Regionalflüge (2 gemeinsam)** | **AirAsia FD3023 am 05.02. (DMK–HKT) und AK819 am 11.02. (HKT–KUL)** | **407.95** | — | **Airline-Bestätigung und Bezahlung noch nicht nachgewiesen** |
-| Transfers | Flughafen- und Hoteltransfers | — | — | Offen |
-| Verpflegung | Essen und Getränke | — | — | Offen |
-| Aktivitäten | Eintritte, Ausflüge, Nahverkehr | — | — | Offen |
-| Reserve | Versicherungen, Gebühren, Reserve | — | — | Offen |
-
-**AirAsia-Hinweis:** CHF 407.95 ist der gezeigte **Gesamtpreis für beide Verbindungen**, nicht pro Person oder pro Flug. Im Screenshot steht die Airline-Bestätigung aus. Ob die Zahlung endgültig verbucht wurde, ist daraus nicht eindeutig ersichtlich.
-
-## Aktueller Stand
-
-- **Bestätigte Gesamtausgaben:** CHF **1’658.33**.
-- **Rechnerischer Durchschnitt pro Reisendem:** CHF **552.78** (keine tatsächliche Aufteilung nach Ticket/Person).
-- **Bekannter Planungsbetrag inkl. zusätzlicher Bangkok-Nacht und beider AirAsia-Flüge:** CHF **2’133.74**.
-- **Offene Zahlung:** CHF **67.46** für die fünfte Bangkok-Nacht, sofern die Umbuchung entsprechend bestätigt wird.
-- **Noch nicht als bezahlt bestätigt:** zusätzliche Bangkok-Nacht CHF 67.46 und die AirAsia-Flüge zusammen CHF 407.95.
-- **Noch unbekannte Beträge:** Hotels Phuket und Kuala Lumpur, Transfers und Lebenshaltung/Aktivitäten.
-- **Gesamtreisekosten:** wegen der noch offenen Positionen nicht bestimmbar.
-
-Buchungen bitte mit Gesamtpreis, Währung, Datum und Zahlungsstatus erfassen. Fremdwährungen nicht ohne belegten Umrechnungskurs oder effektive CHF-Belastung zu den bestätigten CHF-Kosten addieren.
-
-Die Website zeigt bestätigte Fixkosten und zusätzliche, **nur lokal im Browser** eingegebene Werte separat an.
+Die gesamten Reisekosten lassen sich noch nicht vollständig berechnen. Unbekannte Beträge werden **nicht** als CHF 0 behandelt. Zahlungen nur dann als bezahlt markieren, wenn dafür ein eindeutiger Beleg vorliegt. Auf der Website bearbeitete Budgetwerte werden lokal im Browser gespeichert.
