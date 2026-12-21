@@ -100,3 +100,6 @@
   .nav-shell{display:none!important}
   .footer{padding-bottom:25px}
 }
+
+.field[readonly]{background:#f3f7f5;color:#526965;border-color:#dde8e3}
+.booking-status:disabled{opacity:.8;background:#f0f6f3;color:#376d60;cursor:default}
