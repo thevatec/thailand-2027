@@ -221,7 +221,7 @@ function renderTasks(){
     urgent.map(item=>'<div class="checkitem" style="border:0;padding:8px 0"><span>◯</span><span class="small">'+safeText(item.text)+'</span></div>').join(""):
     '<p class="small muted">Alle dringenden Aufgaben abgehakt 🎉</p>';
 }
-function activateTab(id,focus){
+function activateTab(id,focus,scroll=true){
   if(!document.getElementById(id))return;
   document.querySelectorAll("[role=tab]").forEach(function(tab){
     const active=tab.dataset.tab===id;
@@ -233,6 +233,14 @@ function activateTab(id,focus){
   try{history.replaceState(null,"","#"+id)}catch(err){}
   if(id==="days"){renderDays();loadHistorical();loadForecast()}
   if(id==="weather"){loadHistorical();loadForecast()}
+  if(scroll){
+    requestAnimationFrame(function(){
+      const content=document.querySelector(".content");
+      if(!content)return;
+      const offset=window.matchMedia("(max-width:620px)").matches?12:82;
+      window.scrollTo({top:Math.max(0,content.getBoundingClientRect().top+window.scrollY-offset),behavior:"auto"});
+    });
+  }
 }
 function downloadJson(){
   const data=JSON.stringify(state,null,2);
@@ -241,8 +249,19 @@ function downloadJson(){
   document.body.append(link);link.click();link.remove();
   setTimeout(function(){URL.revokeObjectURL(url)},1000);
 }
+function enhanceTables(){
+  document.querySelectorAll(".tbl").forEach(function(table){
+    const headers=[...table.querySelectorAll("thead th")].map(th=>th.textContent.trim());
+    table.querySelectorAll("tbody tr").forEach(function(row){
+      [...row.querySelectorAll(":scope > td")].forEach(function(cell,index){
+        cell.setAttribute("data-label",headers[index]||"");
+      });
+    });
+  });
+}
 function refreshAll(){
   renderDays();renderBookings();renderCosts();renderTasks();
+  enhanceTables();
   document.querySelector("#generalNotes").value=state.generalNotes;
 }
 async function importJson(file){
@@ -393,9 +412,44 @@ document.querySelector("#clearData").addEventListener("click",function(){
   state=sanitise(freshState());persist();refreshAll();
   document.querySelector("#importResult").textContent="Lokale Daten wurden zurückgesetzt.";
 });
+const ACCESS_STORAGE_KEY="thailand2027-access-v1";
+function expireAccess(){
+  try{localStorage.removeItem(ACCESS_STORAGE_KEY)}catch(error){}
+  window.location.reload();
+}
+function readAccessExpiration(){
+  try{
+    const raw=localStorage.getItem(ACCESS_STORAGE_KEY);
+    if(!raw)return null;
+    const record=JSON.parse(raw);
+    if(typeof record?.code==="string"&&record.code.length>0&&Number.isFinite(record.expiresAt))return record.expiresAt;
+  }catch(error){}
+  return null;
+}
+const accessExpiration=readAccessExpiration();
+function verifyAccessExpiration(){
+  if(accessExpiration!==null){
+    const current=readAccessExpiration();
+    if(current===null||current<=Date.now()||current!==accessExpiration)expireAccess();
+  }
+}
+if(accessExpiration!==null){
+  window.setTimeout(verifyAccessExpiration,Math.max(0,accessExpiration-Date.now()+100));
+  document.addEventListener("visibilitychange",function(){if(!document.hidden)verifyAccessExpiration()});
+  window.addEventListener("pageshow",verifyAccessExpiration);
+}
+document.querySelector("#lockDashboard").addEventListener("click",expireAccess);
+document.addEventListener("focusin",function(event){
+  if(event.target.matches("input:not([type=checkbox]):not([type=radio]), textarea, select"))document.body.classList.add("keyboard-open");
+});
+document.addEventListener("focusout",function(){
+  window.setTimeout(function(){
+    if(!document.activeElement?.matches("input:not([type=checkbox]):not([type=radio]), textarea, select"))document.body.classList.remove("keyboard-open");
+  },120);
+});
 document.querySelector("#printPlan").addEventListener("click",()=>window.print());
 document.querySelector("#reloadWeather").addEventListener("click",()=>{loadHistorical(true);loadForecast(true)});
 refreshAll();
 renderTravelForecast();
 const initial=location.hash.slice(1);
-activateTab(["overview","days","bookings","budget","weather","tasks"].includes(initial)?initial:"overview",false);
+activateTab(["overview","days","bookings","budget","weather","tasks"].includes(initial)?initial:"overview",false,false);
