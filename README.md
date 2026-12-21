@@ -1,55 +1,49 @@
 # Thailand & Malaysia 2027
 
-**Neue Route:** Genf → Dubai → Bangkok → Phuket → Kuala Lumpur → Dubai → Zürich  
-**Reisezeit:** 30.01.–16.02.2027 · **16 Hotelnächte** · 2 Erwachsene und 1 Kleinkind  
-**Aufteilung:** **5 Nächte Bangkok + 6 Nächte Phuket + 5 Nächte Kuala Lumpur**.
+**Reisezeit:** 30. Januar bis 16. Februar 2027 · 2 Erwachsene und 1 Kleinkind  
+**Route:** Genf → Dubai → Bangkok → Phuket → Kuala Lumpur → Dubai → Zürich  
+**Übernachtungen:** 5 Nächte Bangkok + 6 Nächte Phuket + 5 Nächte Kuala Lumpur = **16 Nächte**.
 
-## Route und Status
+## Reise auf einen Blick
 
-| Ort | Anreise / Check-in | Abreise / Check-out | Nächte | Status |
+| Ort | Check-in | Check-out | Nächte | Buchungsstand |
 |---|---|---|---:|---|
-| Bangkok | 31.01.2027 | 05.02.2027 | **5** | 4 Nächte bezahlt; Preis für 5 Nächte CHF 337.30, Verlängerung/Zahlung offen |
-| Phuket | 05.02.2027 | 11.02.2027 | **6** | Hotel und Anreise offen |
-| Kuala Lumpur | 11.02.2027 | 16.02.2027 | **5** | Hotel und Anreise offen |
-| **Total** | | | **16** | |
+| Bangkok | 31.01.2027 | 05.02.2027 | 5 | **Jasmine Grande Residence Suite: bestätigt** · Preis CHF 337.30 |
+| Phuket | 05.02.2027 | 11.02.2027 | 6 | Hotel offen |
+| Kuala Lumpur | 11.02.2027 | 16.02.2027 | 5 | Hotel offen |
 
-**Neuer Preis für die gewünschte Verlängerung:** 5 × CHF 57.32 = CHF 286.60, Steuern CHF 50.70, **total CHF 337.30**. Das sind **CHF 67.46** mehr als die bisher bestätigte und bezahlte Buchung für vier Nächte (CHF 269.84). Aus der Preisaufstellung allein ist nicht ersichtlich, ob die Verlängerung bis **05.02.2027** verbindlich gebucht und bezahlt wurde. Deshalb sind diese zwei Punkte noch offen.
+## Flüge
 
-## Internationale Emirates-Flüge – bestätigt
-
-| Flug | Datum | Strecke | Abflug (lokal) | Ankunft (lokal) |
+| Datum | Flug | Strecke | Zeiten (lokal) | Buchungsstatus |
 |---|---|---|---|---|
-| EK084 | 30.01. | Genf (GVA) → Dubai (DXB) | 20:40 | 31.01. 06:05 |
-| EK370 | 31.01. | Dubai (DXB) → Bangkok (BKK) | 08:55 | 18:05 |
-| EK345 | 16.02. | Kuala Lumpur (KUL) → Dubai (DXB) | 10:15 | 13:20 |
-| EK085 | 16.02. | Dubai (DXB) → Zürich (ZRH) | 15:55 | 19:50 |
+| 30.–31.01. | Emirates EK084 | GVA → DXB | 20:40–06:05 (+1 Tag) | Bestätigt und bezahlt |
+| 31.01. | Emirates EK370 | DXB → BKK | 08:55–18:05 | Bestätigt und bezahlt |
+| **05.02.** | **Thai AirAsia FD3023** | **Bangkok DMK → Phuket HKT** | **17:10–18:35** | **Bestätigt** |
+| **11.02.** | **AirAsia AK819** | **Phuket HKT → Kuala Lumpur KUL** | **08:15–10:50** | **Bestätigt** |
+| 16.02. | Emirates EK345 | KUL → DXB | 10:15–13:20 | Bestätigt und bezahlt |
+| 16.02. | Emirates EK085 | DXB → ZRH | 15:55–19:50 | Bestätigt und bezahlt |
 
-Alle vier Flüge sind bestätigt und bezahlt. Economy Saver. Details in [FLUEGE.md](FLUEGE.md).
+Die beiden AirAsia-Flüge sind laut aktualisierter Buchungsübersicht **Confirmed / Scheduled**. Der gemeinsame Buchungspreis beträgt **CHF 407.95**, inklusive Steuern und Gebühren. Es gibt keine belegte Aufteilung je Flug. Der Zahlungsstatus ist separat zu prüfen.
 
-## Regionale AirAsia-Verbindungen – Airline-Bestätigung ausstehend
+**Wichtige Transferzeiten:** Am **05.02.** vom Bangkok-Hotel zum Flughafen **Don Mueang (DMK)**, nicht Suvarnabhumi (BKK). Die Ankunft in Phuket ist erst um **18:35**. Am **11.02.** startet AirAsia bereits um **08:15** ab Phuket; frühen Flughafentransfer organisieren. Der Emirates-Rückflug ab KUL ist am **16.02. um 10:15**.
 
-| Datum | Flug | Strecke | Zeiten (lokal) | Status |
-|---|---|---|---|---|
-| **Fr 05.02.2027** | **Thai AirAsia FD3023** | Bangkok Don Mueang (DMK) → Phuket (HKT) | 17:10–18:35, 1 h 25 min | **Airline-Bestätigung ausstehend** |
-| **Do 11.02.2027** | **AirAsia AK819** | Phuket (HKT) → Kuala Lumpur (KUL) | 08:15–10:50, 1 h 35 min | **Airline-Bestätigung ausstehend** |
+## Kosten
 
-Beide Verbindungen direkt, Economy. **Gesamtpreis für beide Flüge: CHF 407.95 inklusive Steuern und Gebühren.** Eine Aufteilung nach Segmenten ist nicht angegeben. Der Screenshot zeigt eine noch nicht von der Fluggesellschaft bestätigte Buchung; er belegt nicht eindeutig die endgültige Zahlungsverbuchung. Daher nicht als bezahlte/definitiv bestätigte Tickets zählen.
+| Leistung | CHF | Status |
+|---|---:|---|
+| Emirates-Flüge für alle Reisenden | 1’388.49 | Bezahlt |
+| Jasmine Grande Residence Suite, erste 4 Nächte | 269.84 | Bezahlt |
+| Jasmine Grande Residence Suite, zusätzliche 5. Nacht (Differenz) | 67.46 | Gebucht, Zahlung noch zu prüfen |
+| AirAsia FD3023 + AK819 zusammen | 407.95 | Bestätigt, Zahlung noch zu prüfen |
+| **Nachgewiesen bezahlt** | **1’658.33** | |
+| **Bekannte Gesamtkosten / Planungsbetrag** | **2’133.74** | Ohne noch unbekannte Ausgaben |
 
-**Praktische Hinweise:** Für den 05.02. ab Bangkok Flughafen **DMK** einplanen (nicht BKK). Am 11.02. ist der Phuket-Abflug bereits um **08:15**; frühen Transfer nach HKT organisieren. Aufgabegepäck- und Kleinkind-/Kinderwagenbestimmungen anhand der finalen Tickets prüfen.
+**Bangkok-Gesamtpreis für 5 Nächte:** 5 × CHF 57.32 = CHF 286.60 plus CHF 50.70 Steuern, **CHF 337.30**. Der Aufenthalt für alle fünf Nächte ist laut Nutzerangabe gebucht. Ob die zusätzlichen CHF 67.46 bereits bezahlt sind, ist noch nicht bestätigt.
 
-## Bestätigte Kosten
+Noch offen sind Hotels in Phuket und Kuala Lumpur, Transfers, Essen, Aktivitäten und eventuelle Zusatzkosten für Gepäck.
 
-| Posten | CHF |
-|---|---:|
-| Emirates, 3 Reisende | 1’388.49 |
-| Jasmine Grande Residence Suite, 31.01.–04.02. (4 Nächte) | 269.84 |
-| **Bereits bezahlt** | **1’658.33** |
-| **Bekannte Beträge inklusive 5. Bangkok-Nacht und AirAsia-Preis (Bestätigung offen)** | **2’133.74** |
+## Website & Datenschutz
 
-Im Planungsbetrag enthalten: zusätzliche Bangkok-Nacht CHF 67.46 (Zahlung nicht bestätigt) und beide AirAsia-Flüge zusammen CHF 407.95 (Airline- und Zahlungsbestätigung offen). Noch nicht beziffert: Hotels Phuket und Kuala Lumpur, Transfers, Verpflegung und Aktivitäten.
+[Geschützte Reiseübersicht über GitHub Pages](https://thevatec.github.io/thailand-2027/) · [Alle Flüge](FLUEGE.md) · [Hotels und Transfers](UNTERKUENFTE-UND-TRANSFERS.md) · [Kosten](KOSTEN.md) · [Offene Punkte](OFFENE-PUNKTE.md).
 
-## Website und Dokumentation
-
-Die [GitHub-Pages-Reiseübersicht](https://thevatec.github.io/thailand-2027/) ist durch eine statische verschlüsselte Code-Abfrage geschützt. Die Daten werden im Browser entschlüsselt. Persönliche Buchungsnummern, Passdaten und Kontaktangaben gehören weder in die Website noch in das Repository.
-
-Weitere Dateien: [Hotels & Transfers](UNTERKUENFTE-UND-TRANSFERS.md), [Kosten](KOSTEN.md), [Offene Punkte](OFFENE-PUNKTE.md). Änderungen an lokal eingegebenen Budgetdaten auf der Website werden nicht automatisch in GitHub gespeichert.
+Die Website wird verschlüsselt veröffentlicht. Passagiernamen, Ticketnummern, persönliche Buchungsreferenzen, PINs, Zahlungsdaten und Kontaktinformationen werden **nicht** im Repository oder auf der Website abgelegt. Eingaben im Reise-Dashboard bleiben lokal im Browser, bis sie exportiert werden.
