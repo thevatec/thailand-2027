@@ -1,7 +1,7 @@
 # Offene Punkte – Thailand und Malaysia 2027
 
 **Route:** Bangkok (5 Nächte) → Phuket (6 Nächte) → Kuala Lumpur (5 Nächte).  
-**Bereits bestätigt:** Emirates-Flüge, AirAsia FD3023 und AK819 sowie **Jasmine Grande Residence Suite für alle 5 Bangkok-Nächte**.
+**Bereits bestätigt:** Emirates-Flüge, AirAsia FD3023 und AK819 sowie die Hotels **Jasmine Grande Residence Suite (5 Nächte)** und **Wyndham Garden Phuket Kamala (6 Nächte)**.
 
 ## Bangkok – Buchung abgeschlossen
 
@@ -18,14 +18,16 @@
 - [ ] Abschliessenden Zahlungsnachweis für CHF 407.95 prüfen.
 - [ ] Online-Check-in, Freigepäck und Kinderwagen-/Kleinkindregeln prüfen.
 - [ ] Hoteltransfer zum Flughafen **DMK am 05.02.** organisieren.
-- [ ] **Frühen** Transfer zum Flughafen Phuket HKT am **11.02.** organisieren.
+- [ ] **Frühen** Transfer vom Wyndham Garden Phuket Kamala zum Flughafen Phuket HKT am **11.02.** organisieren.
 
 ## Noch zu buchen / organisieren
 
-- [ ] Hotel Phuket **05.02.–11.02.2027**, 6 Nächte.
+- [x] **Wyndham Garden Phuket Kamala** für **05.02.–11.02.2027**, 6 Nächte, gebucht. Gesamtpreis CHF 1’237.15.
+- [ ] Zahlungsstatus der Phuket-Hotelbuchung über CHF 1’237.15 prüfen.
+- [ ] Für die Suite mit Poolzugang Kinderbelegung, Babybett, Frühstück und Stornierung prüfen.
 - [ ] Hotel Kuala Lumpur **11.02.–16.02.2027**, 5 Nächte.
 - [ ] Transfer am 31.01. von BKK zum Hotel Bangkok organisieren.
-- [ ] Transfer HKT → Hotel am 05.02. nach Ankunft 18:35 organisieren.
+- [ ] Transfer vom Flughafen Phuket HKT → **Wyndham Garden Phuket Kamala** am 05.02. nach Ankunft 18:35 organisieren.
 - [ ] Transfer KUL → Hotel am 11.02. organisieren.
 - [ ] **Frühen Flughafentransfer KUL am 16.02.** für Emirates-Abflug 10:15 organisieren.
 
