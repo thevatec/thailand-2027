@@ -11,8 +11,9 @@
 
 ## Unterkünfte
 
-- [ ] Grande Centre Point Sukhumvit 55 in Bangkok prüfen; Preisnotiz «490» klären
-- [ ] Hotels für Koh Samui, Phuket und Kuala Lumpur auswählen
+- [x] Jasmine Grande Residence Suite Bangkok für 31.01.–04.02.2027 gebucht und bezahlt (CHF 269.84)
+- [ ] Hotels für Koh Samui, Phuket und Kuala Lumpur auswählen und buchen
+- [ ] Für Jasmine Grande Residence Suite: Babybett, Frühstück und Stornierungsbedingungen prüfen
 - [ ] Zimmerbelegung, Kinderbett, Frühstück und Stornierungsbedingungen prüfen
 - [ ] Preise und Zahlung in KOSTEN.md ergänzen
 
@@ -24,4 +25,4 @@
 - [ ] Flughafen- und Hoteltransfers planen
 - [ ] Nach jeder Buchung Status, Zeiten und tatsächlich bezahlte Kosten aktualisieren
 
-**Bereits entschieden:** Internationale Emirates-Flüge sind bestätigt. Die geplanten 16 Übernachtungen vom 31.01. bis 16.02. passen zu 4–3–5–4.
+**Bereits entschieden:** Internationale Emirates-Flüge und das Bangkok-Hotel sind bezahlt. Die geplanten 16 Übernachtungen vom 31.01. bis 16.02. passen zu 4–3–5–4.
