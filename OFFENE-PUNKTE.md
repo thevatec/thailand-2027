@@ -1,42 +1,31 @@
-# Offene Punkte – Thailand und Malaysia 2027
+# Offene Punkte – Südostasien 2027
 
-**Route:** Bangkok (5 Nächte) → Phuket (6 Nächte) → Kuala Lumpur (5 Nächte).  
-**Bereits bestätigt:** Emirates-Flüge, AirAsia FD3023 und AK819 sowie die Hotels **Jasmine Grande Residence Suite (5 Nächte)** und **Wyndham Garden Phuket Kamala (6 Nächte)**.
+**Route:** Bangkok 5 Nächte → Phuket 6 Nächte → Kuala Lumpur 5 Nächte.  
+**Buchungsstand:** **Alle sechs Flugsegmente und alle drei Hotels vollständig gebucht und bezahlt.**
 
-## Bangkok – Buchung abgeschlossen
+## Erledigte Buchungen
 
-- [x] Hotel Jasmine Grande Residence Suite für **31.01.–05.02.2027** gebucht.
-- [x] Preis für alle 5 Nächte bekannt: **CHF 337.30**.
-- [ ] Prüfen, ob der Mehrbetrag **CHF 67.46** gegenüber der ursprünglich bezahlten Vier-Nächte-Buchung bereits bezahlt wurde.
-- [ ] Babybett, Frühstück und Stornierungsbedingungen prüfen.
+- [x] Emirates-Flüge GVA → BKK / KUL → ZRH, **CHF 1’388.49 bezahlt**.
+- [x] Thai AirAsia FD3023 am 05.02., **DMK 17:10 → HKT 18:35**, gebucht und bezahlt.
+- [x] AirAsia AK819 am 11.02., **HKT 08:15 → KUL 10:50**, gebucht und bezahlt.
+- [x] Beide AirAsia-Flüge zusammen **CHF 407.95 bezahlt**.
+- [x] Jasmine Grande Residence Suite, **31.01.–05.02.2027**, fünf Nächte, **CHF 337.30 bezahlt**.
+- [x] Wyndham Garden Phuket Kamala, **05.02.–11.02.2027**, sechs Nächte, **CHF 1’237.15 bezahlt**.
+- [x] **Dorsett Kuala Lumpur**, **11.02.–16.02.2027**, fünf Nächte, Standard-Doppel-/Zweibettzimmer, **CHF 505.51 bezahlt**.
 
-## AirAsia – beide Flüge bestätigt
+## Offene Organisation
 
-- [x] **FD3023** am **05.02.2027**, Bangkok DMK 17:10 → Phuket HKT 18:35, bestätigt.
-- [x] **AK819** am **11.02.2027**, Phuket HKT 08:15 → Kuala Lumpur KUL 10:50, bestätigt.
-- [x] Gemeinsamer Buchungspreis **CHF 407.95** bekannt.
-- [ ] Abschliessenden Zahlungsnachweis für CHF 407.95 prüfen.
-- [ ] Online-Check-in, Freigepäck und Kinderwagen-/Kleinkindregeln prüfen.
-- [ ] Hoteltransfer zum Flughafen **DMK am 05.02.** organisieren.
-- [ ] **Frühen** Transfer vom Wyndham Garden Phuket Kamala zum Flughafen Phuket HKT am **11.02.** organisieren.
+- [ ] Flughafentransfer am **31.01.** von BKK zur Jasmine Grande Residence Suite organisieren.
+- [ ] Transfer am **05.02.** vom Bangkok-Hotel zum Flughafen **DMK** organisieren (nicht BKK).
+- [ ] Transfer am **05.02.** vom Flughafen Phuket **HKT** nach Kamala organisieren (Ankunft 18:35).
+- [ ] **Sehr frühen Transfer am 11.02.** vom Wyndham Garden Phuket Kamala zu HKT organisieren (AirAsia-Abflug 08:15).
+- [ ] Transfer am **11.02.** von KUL zum **Dorsett Kuala Lumpur, Jalan Imbi** organisieren.
+- [ ] **Sehr frühen Transfer am 16.02.** vom Dorsett zum Flughafen KUL organisieren (Emirates-Abflug 10:15).
+- [ ] In allen Hotels Kinderbett, Zimmerbelegung und allenfalls Frühstück klären.
+- [ ] Beim Dorsett klären, ob **Doppelbett oder Twin-Betten** vorgesehen sind. Frühstück ist nicht ausdrücklich als inklusive nachgewiesen.
+- [ ] Freigepäck, Kinderwagen-/Kleinkind-Bestimmungen und Online-Check-in der Fluggesellschaften prüfen.
+- [ ] Einreisebestimmungen, Passgültigkeit, Versicherungen und Reisegesundheit überprüfen.
+- [ ] Budget für Essen, Nahverkehr, Ausflüge, Eintritte und Reserve ergänzen.
+- [ ] Flugzeiten und Transfers kurz vor Abreise erneut kontrollieren.
 
-## Noch zu buchen / organisieren
-
-- [x] **Wyndham Garden Phuket Kamala** für **05.02.–11.02.2027**, 6 Nächte, gebucht. Gesamtpreis CHF 1’237.15.
-- [x] Wyndham Garden Phuket Kamala über **CHF 1’237.15 vollständig bezahlt**.
-- [ ] Für die Suite mit Poolzugang Kinderbelegung, Babybett, Frühstück und Stornierung prüfen.
-- [ ] **Grand Mercure Bukit Bintang CHF 407** vs. **Four Points Chinatown CHF 478** vs. **DoubleTree Hilton CHF 510** für **11.–16.02.2027**, jeweils inkl. Frühstück vergleichen; **keines gebucht**.
-- [ ] Zimmerkategorie, 2 Erwachsene + Kleinkind, Babybett, Endpreis und Stornierung klären; bei passendem Angebot buchen.
-- [ ] Transfer am 31.01. von BKK zum Hotel Bangkok organisieren.
-- [ ] Transfer vom Flughafen Phuket HKT → **Wyndham Garden Phuket Kamala** am 05.02. nach Ankunft 18:35 organisieren.
-- [ ] Transfer KUL → Hotel am 11.02. organisieren.
-- [ ] **Frühen Flughafentransfer KUL am 16.02.** für Emirates-Abflug 10:15 organisieren.
-
-## Reisevorbereitung
-
-- [ ] Emirates-Freigepäck und Kinderwagenbestimmungen auf Originaltickets prüfen.
-- [ ] Einreisebestimmungen, Versicherungen und Reisegesundheit kurz vor Abreise prüfen.
-- [ ] Kosten und Zahlungsstatus nach jeder Buchung aktualisieren.
-- [ ] Alle Flugzeiten und Check-in-Anforderungen nochmals vor Abreise prüfen.
-
-**Datenschutz:** Persönliche Buchungsnummern, PINs, Passagiernamen und Kontaktangaben nicht in GitHub speichern.
+**Alle Buchungen abgeschlossen.** Offene Transfers und Nebenkosten sind nicht in den bisher bezahlten **CHF 3’876.40** enthalten. Keine persönlichen Buchungsdaten im GitHub-Repository speichern.
