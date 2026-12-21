@@ -1,57 +1,50 @@
-# Südostasien-Reise 2027
+# Thailand & Malaysia 2027
 
-**Status:** Emirates-Flüge und Bangkok-Hotel bezahlt · übrige Hotels und regionale Transfers offen
+**Neue Route:** Genf → Dubai → Bangkok → Phuket → Kuala Lumpur → Dubai → Zürich  
+**Reisezeit:** 30.01.–16.02.2027 · **16 Hotelnächte** · 2 Erwachsene und 1 Kleinkind  
+**Aufteilung:** **5 Nächte Bangkok + 6 Nächte Phuket + 5 Nächte Kuala Lumpur**.
 
-**Reisende:** 2 Erwachsene + 1 Kleinkind  
-**Reisezeit:** 30. Januar bis 16. Februar 2027  
-**Route:** Genf → Dubai → Bangkok → Koh Samui → Phuket → Kuala Lumpur → Dubai → Zürich
+## Route und Status
 
-## Reise auf einen Blick
+| Ort | Anreise / Check-in | Abreise / Check-out | Nächte | Status |
+|---|---|---|---:|---|
+| Bangkok | 31.01.2027 | 05.02.2027 | **5** | 4 Nächte Jasmine bezahlt; Zusatznacht 04.–05.02. offen |
+| Phuket | 05.02.2027 | 11.02.2027 | **6** | Hotel und Anreise offen |
+| Kuala Lumpur | 11.02.2027 | 16.02.2027 | **5** | Hotel und Anreise offen |
+| **Total** | | | **16** | |
 
-| Zeitraum | Ort | Nächte | Status |
-|---|---|---:|---|
-| 30.–31.01. | Anreise via Dubai | Flug | ✅ Emirates bestätigt |
-| 31.01.–04.02. | Bangkok | 4 | ✅ Jasmine Grande Residence Suite bezahlt |
-| 04.02.–07.02. | Koh Samui | 3 | ⬜ Flug/Hotel offen |
-| 07.02.–12.02. | Phuket | 5 | ⬜ Transfer/Hotel offen |
-| 12.02.–16.02. | Kuala Lumpur | 4 | ⬜ Flug/Hotel offen |
-| 16.02. | Rückreise via Dubai nach Zürich | Flug | ✅ Emirates bestätigt |
+**Achtung:** Die bezahlte Jasmine Grande Residence Suite ist **vom 31.01. bis 04.02.2027** reserviert. Die neue fünfte Nacht **04.–05.02.2027 ist nicht gebucht**. Reservierung verlängern oder separate Unterkunft buchen. Die bestätigte Hotelbuchung wird nicht als automatisch verlängert dargestellt.
 
-Das Hotel in Bangkok ist bestätigt. Die übrigen Hotels und regionalen Verbindungen sind **Planungsdaten**. Die Aufteilung 4–3–5–4 ergibt 16 Nächte zwischen Ankunft in Bangkok und Rückflug aus Kuala Lumpur.
+## Internationale Emirates-Flüge – bestätigt
 
-## Bestätigte internationale Flüge
+| Flug | Datum | Strecke | Abflug (lokal) | Ankunft (lokal) |
+|---|---|---|---|---|
+| EK084 | 30.01. | Genf (GVA) → Dubai (DXB) | 20:40 | 31.01. 06:05 |
+| EK370 | 31.01. | Dubai (DXB) → Bangkok (BKK) | 08:55 | 18:05 |
+| EK345 | 16.02. | Kuala Lumpur (KUL) → Dubai (DXB) | 10:15 | 13:20 |
+| EK085 | 16.02. | Dubai (DXB) → Zürich (ZRH) | 15:55 | 19:50 |
 
-| Datum | Flug | Von | Nach | Abflug | Ankunft | Status |
-|---|---|---|---|---|---|---|
-| Sa 30.01. | EK084 | Genf (GVA) | Dubai (DXB) | 20:40 | So 31.01., 06:05 | Bestätigt |
-| So 31.01. | EK370 | Dubai (DXB) | Bangkok (BKK) | 08:55 | 18:05 | Bestätigt |
-| Di 16.02. | EK345 | Kuala Lumpur (KUL) | Dubai (DXB) | 10:15 | 13:20 | Bestätigt |
-| Di 16.02. | EK085 | Dubai (DXB) | Zürich (ZRH) | 15:55 | 19:50 | Bestätigt |
+Alle vier Flüge sind bestätigt und bezahlt. Economy Saver. Details in [FLUEGE.md](FLUEGE.md).
 
-Alle Uhrzeiten sind **Ortszeiten**. Tarif: **Economy Saver**. Umsteigezeiten: Dubai Hinflug **2 h 50 min**, Rückflug **2 h 35 min**.
+## Neue regionale Reiseverbindungen – noch offen
 
-## Budget
+- **05.02.2027:** Bangkok → Phuket (Flug, Flughafen BKK oder DMK noch offen).
+- **11.02.2027:** Phuket → Kuala Lumpur (Flug, noch offen).
 
-| Posten | CHF | Status |
-|---|---:|---|
-| Emirates-Gabelflug, 3 Reisende | **1’388.49** | ✅ Bestätigt |
-| Jasmine Grande Residence Suite Bangkok, 4 Nächte | **269.84** | ✅ Bezahlt |
-| Übrige Hotels | — | Offen |
-| Flüge/Transfers innerhalb Asiens | — | Offen |
-| Aktivitäten, Essen, Transport vor Ort | — | Offen |
-| **Bekannte Gesamtkosten** | **1’658.33** | Nur bestätigte Beträge |
+Es sind **noch keine konkreten regionalen Flüge gebucht**. Flugzeiten, Gepäckregeln und Transferzeiten sind zu prüfen.
 
-**Wichtig:** Die bekannten Kosten sind **nicht** das gesamte Reisebudget. Noch nicht bezifferte Ausgaben werden nicht als CHF 0 behandelt.
+## Bestätigte Kosten
 
-Mehr Details: [Flüge](FLUEGE.md) · [Hotels und Transfers](UNTERKUENFTE-UND-TRANSFERS.md) · [Kosten](KOSTEN.md) · [Offene Punkte](OFFENE-PUNKTE.md).
+| Posten | CHF |
+|---|---:|
+| Emirates, 3 Reisende | 1’388.49 |
+| Jasmine Grande Residence Suite, 31.01.–04.02. (4 Nächte) | 269.84 |
+| **Bereits bezahlt** | **1’658.33** |
 
-## Gebuchtes Hotel Bangkok
+Noch nicht inbegriffen: zusätzliche Bangkok-Nacht, Hotels Phuket und Kuala Lumpur, regionale Flüge, Transfers, Verpflegung und Aktivitäten.
 
-**Jasmine Grande Residence Suite Bangkok** · 4338 Rama IV Road, Phrakhanong, Klongtoey, Bangkok, 10110 Thailand  
-**Check-in:** 31.01.2027 · **Check-out:** 04.02.2027  
-**Zimmer:** 1 Junior-Suite mit Stadtblick · 4 Nächte · gebucht und bezahlt  
-**Preis:** 4 × CHF 57.32 = CHF 229.28 plus CHF 40.56 Steuern, **total CHF 269.84**.  
+## Website und Dokumentation
 
-## Datenschutz
+Die [GitHub-Pages-Reiseübersicht](https://thevatec.github.io/thailand-2027/) ist durch eine statische verschlüsselte Code-Abfrage geschützt. Die Daten werden im Browser entschlüsselt. Persönliche Buchungsnummern, Passdaten und Kontaktangaben gehören weder in die Website noch in das Repository.
 
-Keine Buchungsreferenzen, Ticketnummern, Passdaten, vollständigen Personennamen, Kontaktangaben, Kartenendziffern oder Vielfliegernummern in diesem Repository ablegen. Originaltickets und Buchungsbestätigungen sicher ausserhalb von GitHub aufbewahren.
+Weitere Dateien: [Hotels & Transfers](UNTERKUENFTE-UND-TRANSFERS.md), [Kosten](KOSTEN.md), [Offene Punkte](OFFENE-PUNKTE.md). Änderungen an lokal eingegebenen Budgetdaten auf der Website werden nicht automatisch in GitHub gespeichert.
