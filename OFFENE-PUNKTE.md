@@ -1,28 +1,33 @@
-# Offene Entscheidungen und nächste Schritte
+# Offene Punkte – Route Bangkok → Phuket → Kuala Lumpur
 
-## Priorität: Reiseanschlüsse
+**Entscheidung:** Drei Reiseziele, **5 Nächte Bangkok + 6 Nächte Phuket + 5 Nächte Kuala Lumpur**, insgesamt 16 Nächte. Die internationalen Emirates-Flüge und vier Bangkok-Hotelnächte sind bereits bezahlt.
 
-- [ ] Gepäckregeln von Emirates Economy Saver auf den ausgestellten Tickets prüfen
-- [ ] Prüfen, ob die Route Bangkok → Koh Samui → Phuket → Kuala Lumpur beibehalten wird
-- [ ] Flüge/Transfers Bangkok → Koh Samui für 04.02.2027 auswählen
-- [ ] Verbindung Koh Samui → Phuket für 07.02.2027 auswählen
-- [ ] Flug Phuket → Kuala Lumpur für 12.02.2027 auswählen
-- [ ] Ausreichend Zeit vor dem Emirates-Rückflug ab KUL am 16.02. um 10:15 einplanen
+## Dringend: zusätzlicher Hotelbedarf in Bangkok
 
-## Unterkünfte
+- [ ] Die Jasmine Grande Residence Suite ist **nur bis 04.02.2027 gebucht**. Eine **zusätzliche Nacht 04.–05.02.** reservieren oder bestehenden Aufenthalt verlängern.
+- [ ] Preis für diese Zusatznacht abklären und in [KOSTEN.md](KOSTEN.md) nachtragen.
+- [ ] Prüfen, ob beim gebuchten Hotel ein Kinderbett und Frühstück enthalten sind.
 
-- [x] Jasmine Grande Residence Suite Bangkok für 31.01.–04.02.2027 gebucht und bezahlt (CHF 269.84)
-- [ ] Hotels für Koh Samui, Phuket und Kuala Lumpur auswählen und buchen
-- [ ] Für Jasmine Grande Residence Suite: Babybett, Frühstück und Stornierungsbedingungen prüfen
-- [ ] Zimmerbelegung, Kinderbett, Frühstück und Stornierungsbedingungen prüfen
-- [ ] Preise und Zahlung in KOSTEN.md ergänzen
+## Neue regionale Flüge
 
-## Planung
+- [ ] Direktflug **Bangkok → Phuket am 05.02.2027** auswählen und buchen.
+- [ ] Geeigneten Abflughafen BKK oder DMK mit Anfahrtszeit, Flugpreis und Gepäck vergleichen.
+- [ ] Direktflug **Phuket → Kuala Lumpur am 11.02.2027** auswählen und buchen.
+- [ ] Bei den Flügen Gepäckmenge für Erwachsene, Kleinkind- und Kinderwagenregeln prüfen.
 
-- [ ] BKK oder DMK für den **regionalen** Weiterflug ab Bangkok vergleichen (internationale Emirates-Ankunft ist BKK)
-- [ ] Koh Samui beibehalten oder zugunsten von Phuket weglassen?
-- [ ] Superior- oder Deluxe-Zimmer anhand konkreter Hotelleistungen vergleichen
-- [ ] Flughafen- und Hoteltransfers planen
-- [ ] Nach jeder Buchung Status, Zeiten und tatsächlich bezahlte Kosten aktualisieren
+## Unterkünfte und Transfers
 
-**Bereits entschieden:** Internationale Emirates-Flüge und das Bangkok-Hotel sind bezahlt. Die geplanten 16 Übernachtungen vom 31.01. bis 16.02. passen zu 4–3–5–4.
+- [ ] Hotel in **Phuket vom 05.02. bis 11.02. (6 Nächte)** buchen.
+- [ ] Hotel in **Kuala Lumpur vom 11.02. bis 16.02. (5 Nächte)** buchen.
+- [ ] Flughafen-/Hoteltransfers für Bangkok, Phuket und Kuala Lumpur organisieren.
+- [ ] Rückflug ab KUL am **16.02. um 10:15** berücksichtigen; Flughafentransfer frühzeitig planen.
+- [ ] Kinderbett, Stornierungsbedingungen und Zimmerbelegung überall prüfen.
+
+## Weitere Vorbereitung
+
+- [ ] Emirates-Freigepäck und Kinderwagenbestimmungen auf den Originaltickets prüfen.
+- [ ] Einreisebestimmungen, Versicherungen und Reisegesundheit kurz vor Abreise prüfen.
+- [ ] Kosten nach jeder Buchung aktualisieren.
+- [ ] Flugzeiten und Hotels vor Abreise nochmals bestätigen.
+
+**Achtung:** Die Verlängerung der Bangkok-Hotelbuchung wurde durch die Reiseplanänderung nicht automatisch vorgenommen.
