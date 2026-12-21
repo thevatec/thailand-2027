@@ -1,50 +1,38 @@
-# Reisekosten
+# Reisekosten 2027
 
-Alle Beträge in **CHF**, soweit nicht anders angegeben. Offene Beträge bleiben leer (—), damit unbekannte Kosten nicht als Null erscheinen.
+Beträge in **CHF** für 2 Erwachsene und 1 Kleinkind. Offene Preise sind bewusst mit **—** markiert, nicht mit CHF 0.
 
-## Fixkosten
+## Bezahlt / bestätigt
 
-| Kategorie | Beschreibung | Gesamt CHF | Status |
+| Kategorie | Leistung | Betrag CHF | Status |
 |---|---|---:|---|
-| Internationale Flüge | Emirates Gabelflug GVA–BKK / KUL–ZRH, 3 Reisende | **1’388.49** | Bestätigt / bezahlt |
-| Hotel Bangkok | Jasmine Grande Residence Suite, 31.01.–04.02., Junior-Suite mit Stadtblick | **269.84** | Bestätigt / bezahlt |
+| Internationale Flüge | Emirates GVA–BKK / KUL–ZRH, 3 Reisende | **1’388.49** | Bezahlt |
+| Hotel Bangkok | Jasmine Grande Residence Suite, 31.01.–04.02., 4 Nächte | **269.84** | Bezahlt |
+| **Total bezahlt** | | **1’658.33** | |
 
-Emirates-Kosten gemäss Buchungsbestätigung:
+Aufschlüsselung Hotel Bangkok: CHF 57.32 × 4 = CHF 229.28 zuzüglich CHF 40.56 Steuern, total **CHF 269.84**.
 
-| Bestandteil | CHF |
-|---|---:|
-| Flugtarif | 544.00 |
-| Airline-Zuschläge | 684.00 |
-| Steuern und Gebühren | 160.49 |
-| **Total** | **1’388.49** |
+## Noch offene Buchungen und geplante Ausgaben
 
-Bangkok-Hotelpreis gemäss Buchung:
-
-| Bestandteil | CHF |
-|---|---:|
-| Zimmer, 4 × CHF 57.32 | 229.28 |
-| Steuern | 40.56 |
-| **Total** | **269.84** |
-
-## Weitere Kosten
-
-| Kategorie | Beschreibung | Budget CHF | Tatsächlich CHF | Status |
+| Kategorie | Leistung | Budget CHF | Bezahlt CHF | Status |
 |---|---|---:|---:|---|
-| Hotel | Koh Samui, 3 Nächte | — | — | Offen |
-| Hotel | Phuket, 5 Nächte | — | — | Offen |
-| Hotel | Kuala Lumpur, 4 Nächte | — | — | Offen |
-| Flug/Transfer | Bangkok → Koh Samui | — | — | Offen |
-| Flug/Transfer | Koh Samui → Phuket | — | — | Offen |
-| Flug/Transfer | Phuket → Kuala Lumpur | — | — | Offen |
+| Hotel | **Bangkok, zusätzliche Nacht 04.–05.02.** | — | — | **Nicht gebucht** |
+| Hotel | Phuket, **6 Nächte**, 05.–11.02. | — | — | Offen |
+| Hotel | Kuala Lumpur, **5 Nächte**, 11.–16.02. | — | — | Offen |
+| Regionalflug | Bangkok → Phuket, **05.02.** | — | — | Offen |
+| Regionalflug | Phuket → Kuala Lumpur, **11.02.** | — | — | Offen |
 | Transfers | Flughafen- und Hoteltransfers | — | — | Offen |
-| Vor Ort | Essen, Ausflüge, Nahverkehr | — | — | Offen |
-| Sonstiges | Versicherungen, Gebühren, Reserve | — | — | Offen |
+| Verpflegung | Essen und Getränke | — | — | Offen |
+| Aktivitäten | Eintritte, Ausflüge, Nahverkehr | — | — | Offen |
+| Reserve | Versicherungen, Gebühren, Reserve | — | — | Offen |
 
 ## Aktueller Stand
 
-- **Bestätigte Gesamtausgaben:** CHF **1’658.33**
-- **Rechnerischer Durchschnitt pro Reisendem:** CHF **552.78** (nur eine mathematische Aufteilung, **kein** tatsächlicher Ticketpreis pro Person)
-- **Noch nicht bezifferte Kosten:** übrige drei Hotels, regionale Flüge/Transfers und Ausgaben vor Ort
-- **Gesamtreisekosten:** noch **nicht bestimmbar**
+- **Bestätigte Gesamtausgaben:** CHF **1’658.33**.
+- **Rechnerischer Durchschnitt pro Reisendem:** CHF **552.78** (keine tatsächliche Aufteilung nach Ticket/Person).
+- **Offene Beträge:** zusätzliche Bangkok-Nacht, Phuket und Kuala Lumpur, zwei innerasiatische Flüge, Transfers und Lebenshaltung/Aktivitäten.
+- **Gesamtreisekosten:** wegen der noch offenen Positionen nicht bestimmbar.
 
-Neue Buchungen bitte mit **Betrag, Währung, Datum, Status (reserviert/bezahlt/storniert)** ergänzen. Fremdwährungen erst mit dokumentiertem Umrechnungskurs oder effektiv belastetem CHF-Betrag in die Summe aufnehmen.
+Buchungen bitte mit Gesamtpreis, Währung, Datum und Zahlungsstatus erfassen. Fremdwährungen nicht ohne belegten Umrechnungskurs oder effektive CHF-Belastung zu den bestätigten CHF-Kosten addieren.
+
+Die Website zeigt bestätigte Fixkosten und zusätzliche, **nur lokal im Browser** eingegebene Werte separat an.
