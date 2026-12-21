@@ -9,7 +9,7 @@ const DESTINATIONS = [
 
 const DAYS = [
   {date:"2027-01-30",city:"Anreise",area:"reise",travel:true,title:"Start in Genf",morning:"Anreise nach Genf organisieren und Reiseunterlagen prüfen.",afternoon:"Rechtzeitig am Flughafen GVA eintreffen; mit Kind genügend Puffer lassen.",evening:"20:40 Abflug mit Emirates EK084 nach Dubai.",tip:"Kein weiteres Programm einplanen."},
-  {date:"2027-01-31",city:"Bangkok",area:"bangkok",travel:true,title:"Ankommen statt Sightseeing",morning:"06:05 Ankunft Dubai, 08:55 Weiterflug EK370.",afternoon:"18:05 Ankunft am Flughafen Bangkok-Suvarnabhumi (BKK).",evening:"Transfer zum Hotel, leicht essen und früh schlafen.",tip:"Einreise und Gepäckausgabe benötigen Zeit. Hotel in der Nähe der geplanten Aktivitäten wählen."},
+  {date:"2027-01-31",city:"Bangkok",area:"bangkok",travel:true,title:"Ankommen statt Sightseeing",morning:"06:05 Ankunft Dubai, 08:55 Weiterflug EK370.",afternoon:"18:05 Ankunft am Flughafen Bangkok-Suvarnabhumi (BKK).",evening:"Transfer zur gebuchten Jasmine Grande Residence Suite, einchecken und ausruhen.",tip:"Einreise und Gepäckausgabe benötigen Zeit. Hotel-Transfer ab BKK noch organisieren."},
   {date:"2027-02-01",city:"Bangkok",area:"bangkok",title:"Sanft in Bangkok starten",morning:"Gemütlicher Spaziergang im Benjakitti Park, möglichst vor der Mittagshitze.",afternoon:"Hotelpause, Mittagsschlaf und Pool.",evening:"Optional ICONSIAM oder kurzer Spaziergang in der Umgebung.",tip:"Ersten vollen Tag bewusst locker halten.",map:"Benjakitti Park Bangkok"},
   {date:"2027-02-02",city:"Bangkok",area:"bangkok",title:"Tempel & Fluss erleben",morning:"Früh Wat Pho oder Wat Arun besuchen; nur einen Tempel als Hauptziel wählen.",afternoon:"Mittagspause im Hotel.",evening:"Kurze Bootsfahrt auf dem Chao Phraya nur wenn es für das Kind passt.",tip:"Religiöse Stätten erfordern passende Kleidung; Öffnungszeiten prüfen.",map:"Wat Pho Bangkok"},
   {date:"2027-02-03",city:"Bangkok",area:"bangkok",title:"Grüne Oase oder Aquarium",morning:"Lumphini Park für einen entspannten Spaziergang.",afternoon:"Optional SEA LIFE Bangkok Ocean World als wetterunabhängige Alternative.",evening:"Koffer packen für die Weiterreise.",tip:"Nichts fix verplanen – Erholung vor dem nächsten Flug.",map:"Lumphini Park Bangkok"},
@@ -29,7 +29,6 @@ const DAYS = [
 ];
 
 const BOOKING_ROWS = [
-  {id:"hotel-bkk",date:"31.01.–04.02.",label:"Hotel · Bangkok",placeholder:"Hotelname",seed:"Grande Centre Point Sukhumvit 55 (Kandidat)"},
   {id:"hotel-usm",date:"04.02.–07.02.",label:"Hotel · Koh Samui",placeholder:"Hotelname"},
   {id:"hotel-hkt",date:"07.02.–12.02.",label:"Hotel · Phuket",placeholder:"Hotelname"},
   {id:"hotel-kul",date:"12.02.–16.02.",label:"Hotel · Kuala Lumpur",placeholder:"Hotelname"},
@@ -41,7 +40,6 @@ const BOOKING_ROWS = [
 ];
 
 const COST_ITEMS = [
-  {id:"bkk",group:"Hotels",name:"Bangkok · 4 Nächte"},
   {id:"usm",group:"Hotels",name:"Koh Samui · 3 Nächte"},
   {id:"hkt",group:"Hotels",name:"Phuket · 5 Nächte"},
   {id:"kul",group:"Hotels",name:"Kuala Lumpur · 4 Nächte"},
@@ -60,7 +58,7 @@ const TASKS = [
   {id:"bkk-usm",text:"Regionalflug Bangkok → Koh Samui am 04.02. organisieren",priority:true},
   {id:"usm-hkt",text:"Verbindung Koh Samui → Phuket am 07.02. festlegen",priority:true},
   {id:"hkt-kul",text:"Flug Phuket → Kuala Lumpur am 12.02. buchen",priority:true},
-  {id:"hotels",text:"Alle vier Hotels buchen und Stornierungsregeln prüfen",priority:true},
+  {id:"hotels",text:"Die drei noch offenen Hotels buchen und Stornierungsregeln prüfen",priority:true},
   {id:"children",text:"Babybett, Kinderstuhl, Verpflegung und Kinderwagen pro Hotel klären"},
   {id:"transfers",text:"Flughafentransfers und Kindersitz-Optionen abklären"},
   {id:"departure",text:"Frühen KUL-Flughafentransfer für den 16.02. sicherstellen",priority:true},
@@ -73,8 +71,10 @@ const TASKS = [
 ];
 
 const EUROPE_FLIGHT_COST=1388.49;
+const BANGKOK_HOTEL_COST=269.84;
+const CONFIRMED_FIXED_COSTS=EUROPE_FLIGHT_COST+BANGKOK_HOTEL_COST;
 const STORAGE_KEY="thailand2027-dashboard-v2";
-const oldCostNames={Bangkok:"bkk","Koh Samui":"usm",Phuket:"hkt","Kuala Lumpur":"kul","BKK-USM":"bkk-usm","USM-HKT":"usm-hkt","HKT-KUL":"hkt-kul",Weitere:"other"};
+const oldCostNames={"Koh Samui":"usm",Phuket:"hkt","Kuala Lumpur":"kul","BKK-USM":"bkk-usm","USM-HKT":"usm-hkt","HKT-KUL":"hkt-kul",Weitere:"other"};
 const WEATHER_CODE={0:["☀️","Sonnig"],1:["🌤️","Überwiegend klar"],2:["⛅","Teilweise bewölkt"],3:["☁️","Bewölkt"],45:["🌫️","Neblig"],48:["🌫️","Nebel"],51:["🌦️","Leichter Nieselregen"],53:["🌦️","Nieselregen"],55:["🌧️","Stärkerer Nieselregen"],61:["🌧️","Leichter Regen"],63:["🌧️","Regen"],65:["🌧️","Starker Regen"],80:["🌦️","Regenschauer"],81:["🌧️","Schauer"],82:["⛈️","Starke Schauer"],95:["⛈️","Gewitter"],96:["⛈️","Gewitter"],99:["⛈️","Gewitter"]};
 
 const money=new Intl.NumberFormat("de-CH",{style:"currency",currency:"CHF",minimumFractionDigits:2,maximumFractionDigits:2});
@@ -191,7 +191,7 @@ function renderCosts(){
   updateCosts();
 }
 function updateCosts(){
-  let paid=EUROPE_FLIGHT_COST,planned=EUROPE_FLIGHT_COST,missing=0,withEstimate=0;
+  let paid=CONFIRMED_FIXED_COSTS,planned=CONFIRMED_FIXED_COSTS,missing=0,withEstimate=0;
   for(const item of COST_ITEMS){
     const cost=state.costs[item.id]||{};
     const plan=decimal(cost.planned),actual=decimal(cost.paid);
