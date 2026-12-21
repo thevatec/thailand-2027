@@ -158,7 +158,7 @@ function renderOverview(){
   const openTransfers=TRANSFERS.filter(item=>!transferIsConfirmed(item)).length;
   const completed=TASKS.filter(item=>state.checks[item.id]).length;
   document.querySelector("#prioritySummary").innerHTML=
-    '<strong>Als Nächstes:</strong> '+openTransfers+' von 6 Flughafentransfers noch nicht als gebucht markiert. '+(TASKS.length-completed)+' Vorbereitungspunkte offen.'+
+    '<strong>Als Nächstes:</strong> '+openTransfers+' von 6 Flughafentransfers noch nicht als gebucht markiert. '+(TASKS.length-completed)+' Vorbereitungspunkte offen.<br><span class="critical-hint">Besonders wichtig: 11.02. Abflug Phuket um 08:15 und 16.02. Abflug Kuala Lumpur um 10:15 – sehr frühe Hotelabholung organisieren.</span>'+
     '<div class="banner-actions"><button type="button" data-go="transfers">Transfers bearbeiten ↗</button><button type="button" data-go="vorbereitung">Checkliste öffnen ↗</button></div>';
 }
 
