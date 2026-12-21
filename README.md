@@ -50,6 +50,10 @@ Am **05.02.** startet FD3023 ab **DMK**, nicht BKK. In Phuket kommt die Familie 
 
 Buchungsreferenzen, PINs, Passagiernamen, Zahlungsdaten und Kontaktangaben dürfen weder auf der Website noch in GitHub gespeichert werden. Die statische Website wird verschlüsselt veröffentlicht und per Code entsperrt; manuell erfasste Budgetwerte bleiben lokal im Browser.
 
+## Reiseübersicht: alle Buchungen direkt sichtbar
+
+Auf der Startseite werden **alle sechs gebuchten und bezahlten Flugsegmente** (vier Emirates und zwei AirAsia) in chronologischer Reihenfolge mit Flugnummer, Strecke, Datum und Zeit angezeigt. Darüber sind **alle drei Hotels** mit Reisedaten, Zimmerkategorie und bezahltem Preis sichtbar. Die beiden regionalen Flüge werden nicht nur als Hinweis geführt. Die Buchungsansicht enthält die weiteren Details.
+
 ## Bedienung auf dem iPhone
 
 Die Seite hat auf kleinen Bildschirmen eine **feste untere Navigation** für Übersicht, Plan, Buchungen, Kosten, Wetter und Checkliste. Breite Tabellen werden als mobil lesbare Einträge mit Feldbezeichnungen angezeigt. Eingabefelder und Schaltflächen sind für Touch-Bedienung ausgelegt.
