@@ -18,7 +18,17 @@
 | Fr 05.02.2027 | Thai AirAsia **FD3023** | Bangkok **DMK** → Phuket **HKT** | **17:10** | **18:35** | 1 h 25 min |
 | Do 11.02.2027 | AirAsia **AK819** | Phuket **HKT** → Kuala Lumpur **KUL** | **08:15** | **10:50** | 1 h 35 min |
 
-Beide Direktflüge in Economy, von der Fluggesellschaft bestätigt. **Gemeinsamer Preis für beide Flüge CHF 407.95, vollständig bezahlt** (gemäss ausdrücklicher Nutzerbestätigung). Keine Preise pro Flug separat bekannt.
+Beide Direktflüge in Economy, von der Fluggesellschaft bestätigt. **Gemeinsamer Preis für beide Flüge CHF 407.95, vollständig bezahlt, inklusive gebuchtem Aufgabe- und Kabinengepäck** (gemäss Nutzerbestätigung). Keine Preise pro Flug separat bekannt.
+
+### Gebuchtes Gepäck bei beiden AirAsia-Flügen
+
+Je Flug (für alle Reisenden zusammen):
+
+- **2 aufgegebene Koffer, je maximal 25 kg** (total bis zu 50 kg Aufgabegepäck pro Flug).
+- **2 Kabinengepäckstücke, je maximal 5 kg**, Abmessungen **23 × 36 × 56 cm**.
+- **2 persönliche Gegenstände**, die unter den Vordersitz passen.
+
+Diese Gepäckstücke sind **bereits gebucht**. Die Aufteilung je Reisendem und Kinderwagen-/Kleinkind-Regeln bei AirAsia bei Bedarf auf der individuellen Buchung prüfen.
 
 **Hinweise:**
 - Am 05.02. liegt der Abflughafen in Bangkok bei **Don Mueang (DMK)**, nicht Suvarnabhumi (BKK). Hotel → DMK organisieren.
@@ -26,6 +36,6 @@ Beide Direktflüge in Economy, von der Fluggesellschaft bestätigt. **Gemeinsame
 - Am 11.02. frühzeitig vom Wyndham Garden Phuket Kamala zum Flughafen HKT aufbrechen (Abflug 08:15).
 - Thailand → Malaysia: Kuala Lumpur ist eine Stunde vor Phuket.
 - Am 16.02. rechtzeitig aus dem Dorsett Kuala Lumpur zum Flughafen KUL für den Emirates-Abflug um 10:15.
-- Freigepäck, Kinderwagen, Babyregelungen und Online-Check-in auf den Originaltickets prüfen.
+- Bei **Emirates** Freigepäck prüfen; bei **AirAsia** ist das oben dokumentierte Gepäck bestätigt. Kinderwagen-/Kleinkind-Regeln und Online-Check-in auf den Originaltickets prüfen.
 
 Buchungsreferenzen, PINs, Passagiernamen und Ticketnummern nicht in GitHub speichern.
