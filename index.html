@@ -2,107 +2,88 @@
 <html lang="de-CH">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light">
-<meta name="theme-color" content="#145863">
-<meta name="description" content="Übersicht über die Reise nach Thailand und Malaysia 2027 mit Flügen, Tagesplan, Hotels, Budget und Wetter.">
-<title>Thailand & Malaysia 2027 | Reisedashboard</title>
-<link rel="stylesheet" href="./styles.css">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123f47">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Geschützte Reiseübersicht</title>
+<style>
+:root{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#17353c;background:#eff6f3;font-synthesis:none}
+*{box-sizing:border-box}
+body{min-height:100svh;margin:0;display:grid;place-items:center;padding:22px;background:radial-gradient(circle at 10% 0%,#bde8de,transparent 42%),linear-gradient(150deg,#e7f2f0,#f8faf9)}
+.card{width:min(100%,430px);background:#fff;padding:36px;border-radius:24px;box-shadow:0 25px 75px #1641491c;border:1px solid #dcebe6}
+.logo{display:grid;place-items:center;width:52px;height:52px;font-size:25px;background:#e5f5ed;color:#0a776c;border-radius:15px}
+.tag{display:block;margin-top:29px;font-size:.73rem;letter-spacing:.15em;text-transform:uppercase;color:#087d70;font-weight:800}
+h1{font-size:clamp(1.8rem,5vw,2.3rem);letter-spacing:-.04em;line-height:1.17;margin:10px 0}
+p{color:#687c80;font-size:.92rem;line-height:1.6;margin:0 0 25px}
+label{display:block;color:#29484f;font-weight:700;font-size:.87rem;margin-bottom:9px}
+input{width:100%;height:50px;border:1px solid #c4d7d0;border-radius:11px;padding:0 14px;font:inherit;outline:none;letter-spacing:.08em}
+input:focus{border-color:#0a846f;box-shadow:0 0 0 3px #a3e9cf60}
+button{margin-top:14px;width:100%;height:50px;background:#087b70;border:0;color:white;border-radius:11px;font-weight:800;font-size:.96rem;cursor:pointer}
+button:hover{background:#046b60}button:disabled{opacity:.7;cursor:wait}
+#status{min-height:24px;margin:13px 0 0;font-size:.85rem;color:#a53c38}
+#status.info{color:#43756c}
+.bottom{font-size:.78rem;color:#7e9192;border-top:1px solid #e8f0ed;padding-top:19px;margin-top:22px;line-height:1.55}
+@media(max-width:460px){.card{padding:26px}}
+</style>
 </head>
 <body>
-<header class="hero">
-  <div class="wrap">
-    <div class="topline"><div class="brand"><span class="brand-symbol">✈</span> TRAVEL JOURNAL <span class="small">/ 2027</span></div><span class="top-tag">🔒 Ohne persönliche Buchungsdaten</span></div>
-    <div class="hero-content"><span class="eyebrow">Südostasien · Reiseübersicht</span><h1>Drei Orte.<br><em>Eine grosse Reise.</em></h1><p>Von Bangkok über Phuket bis Kuala Lumpur. Alle Flüge, Ideen, offenen Buchungen, Wetterdaten und Kosten an einem Ort.</p><div class="hero-chips"><span>📆 30. Jan – 16. Feb 2027</span><span>👨‍👩‍👧 2 Erwachsene + 1 Kleinkind</span><span>✈️ Emirates bestätigt</span></div></div>
-  </div>
-</header>
-<div class="nav-shell"><nav class="wrap tabs" role="tablist" aria-label="Reisebereiche">
-<button type="button" id="tab-overview" class="tab" role="tab" aria-selected="true" aria-controls="overview" data-tab="overview">🏡 Übersicht</button>
-<button type="button" id="tab-days" class="tab" role="tab" aria-selected="false" aria-controls="days" data-tab="days" tabindex="-1">🗓 Tagesplan</button>
-<button type="button" id="tab-bookings" class="tab" role="tab" aria-selected="false" aria-controls="bookings" data-tab="bookings" tabindex="-1">✈ Buchungen</button>
-<button type="button" id="tab-budget" class="tab" role="tab" aria-selected="false" aria-controls="budget" data-tab="budget" tabindex="-1">💰 Kosten</button>
-<button type="button" id="tab-weather" class="tab" role="tab" aria-selected="false" aria-controls="weather" data-tab="weather" tabindex="-1">☀ Wetter</button>
-<button type="button" id="tab-tasks" class="tab" role="tab" aria-selected="false" aria-controls="tasks" data-tab="tasks" tabindex="-1">✅ Checkliste</button>
-</nav></div>
-<main class="wrap content">
-  <section role="tabpanel" id="overview" aria-labelledby="tab-overview">
-    <div class="metric-grid">
-      <div class="metric"><span class="icon">🌴</span><span class="name">Aufenthalte</span><strong>3 Reiseziele</strong><span class="hint">16 Hotelnächte geplant</span></div>
-      <div class="metric"><span class="icon">✈️</span><span class="name">Internationale Flüge</span><strong>4 bestätigt</strong><span class="hint">Emirates Economy Saver</span></div>
-      <div class="metric"><span class="icon">💳</span><span class="name">Als bezahlt erfasst</span><strong id="overviewPaid">CHF 1’658.33</strong><span class="hint">Flüge und Hotel Bangkok bezahlt</span></div>
-      <div class="metric"><span class="icon">📌</span><span class="name">Offene Aufgaben</span><strong id="overviewTasks">–</strong><span class="hint">Prioritäten in der Checkliste</span></div>
-    </div>
-    <div class="stack">
-      <div class="section-heading"><div><h2>Die Reise auf einen Blick</h2><p>Gebucht sind die internationalen Emirates-Flüge sowie vier Nächte in Bangkok. Für die zwei AirAsia-Flüge liegt eine Buchung mit ausstehender Airline-Bestätigung vor. Die fünfte Bangkok-Nacht und Hotels in Phuket und Kuala Lumpur sind noch offen.</p></div><button type="button" class="btn secondary" data-go="days">Tagesplan ansehen ↗</button></div>
-      <div class="card"><div class="boxheading"><h3>Drei Stationen</h3><span class="status info">Variante 5–6–5</span></div><div class="dest-grid">
-        <div class="dest"><span class="flag">🇹🇭 🌇</span><h3>Bangkok</h3><div class="dates">31.01. – 05.02.</div><div class="duration">5 <span>Nächte</span></div><span class="status ok">4 Nächte bezahlt ✓</span><p class="tiny muted">5 Nächte angefragt/neu kalkuliert · Verlängerung und Restzahlung noch zu bestätigen</p></div>
-        <div class="dest"><span class="flag">🇹🇭 🌊</span><h3>Phuket</h3><div class="dates">05.02. – 11.02.</div><div class="duration">6 <span>Nächte</span></div><span class="status open">Hotel offen</span></div>
-        <div class="dest"><span class="flag">🇲🇾 🌆</span><h3>Kuala Lumpur</h3><div class="dates">11.02. – 16.02.</div><div class="duration">5 <span>Nächte</span></div><span class="status open">Hotel offen</span></div>
-      </div><div class="journey"><span>Genf</span><span class="arrow">→</span><span>Dubai</span><span class="arrow">→</span><span>Bangkok</span><span class="arrow">→</span><span>Phuket</span><span class="arrow">→</span><span>Kuala Lumpur</span><span class="arrow">→</span><span>Zürich</span></div></div>
-      <div class="alert warn">✈️ <strong>AirAsia-Buchung wartet auf Airline-Bestätigung:</strong> FD3023 am 05.02. (DMK 17:10 → HKT 18:35) und AK819 am 11.02. (HKT 08:15 → KUL 10:50). Gesamtpreis <strong>CHF 407.95</strong>; Zahlungsstatus nicht eindeutig bestätigt.</div>
-      <div class="grid2">
-        <div class="card"><div class="boxheading"><h3>✈️ Fix gebuchte Flüge</h3><span class="status ok">4 bestätigt</span></div><div class="flight-row"><div class="flight-num">EK084</div><div class="split-label"><span class="flight-route">Genf → Dubai</span><span class="flight-date">Sa 30.01. → So 31.01.</span></div><span class="flight-time">20:40 → 06:05</span><span class="status ok">✓</span></div><div class="flight-row"><div class="flight-num">EK370</div><div class="split-label"><span class="flight-route">Dubai → Bangkok</span><span class="flight-date">So 31.01.</span></div><span class="flight-time">08:55 → 18:05</span><span class="status ok">✓</span></div><div class="flight-row"><div class="flight-num">EK345</div><div class="split-label"><span class="flight-route">Kuala Lumpur → Dubai</span><span class="flight-date">Di 16.02.</span></div><span class="flight-time">10:15 → 13:20</span><span class="status ok">✓</span></div><div class="flight-row"><div class="flight-num">EK085</div><div class="split-label"><span class="flight-route">Dubai → Zürich</span><span class="flight-date">Di 16.02.</span></div><span class="flight-time">15:55 → 19:50</span><span class="status ok">✓</span></div><p class="hintline">Alle Zeiten sind lokal. Umstieg in Dubai: 2 h 50 min hin, 2 h 35 min zurück.</p><button type="button" class="btn secondary" data-go="bookings">Buchungen öffnen</button></div>
-        <div class="stack">
-          <div class="card"><div class="boxheading"><h3>🎯 Das ist als Nächstes wichtig</h3><span class="status open">Offen</span></div><div id="overviewNext" class="checklist"></div><button type="button" class="btn secondary" style="margin-top:13px" data-go="tasks">Alle Aufgaben ansehen</button></div>
-          <div class="card"><h3>👶 Entspannt mit Kleinkind</h3><p class="muted small">Maximal ein grösseres Ziel pro Tag, Morgen für Ausflüge, Mittag für Schlaf oder Hotelpause. An Flug- und Transfertagen keine weiteren fixen Programmpunkte.</p><div class="alert">💡 Der Tagesplan ist ein flexibler Vorschlag – keine reservierten Aktivitäten.</div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section role="tabpanel" id="days" aria-labelledby="tab-days" hidden>
-    <div class="section-heading"><div><h2>Dein möglicher Tagesplan</h2><p>18 Reisetage inklusive An- und Rückflug. Bewusst locker geplant, mit genügend Zeit für Pausen.</p></div><div class="toolbar"><label class="small" for="dayFilter">Ort</label><select id="dayFilter"><option value="all">Alle Tage</option><option value="bangkok">Bangkok</option><option value="phuket">Phuket</option><option value="kuala-lumpur">Kuala Lumpur</option><option value="reise">Reisetage</option></select><button class="btn ghost" type="button" id="printPlan">🖨 Drucken</button></div></div>
-    <div class="alert" style="margin-bottom:18px">☀️ Aktivitäten am besten morgens starten. Wetterhinweise sind historische Einordnungen, bis die echte Prognose für 2027 verfügbar ist. Individuelle Tagesnotizen bleiben nur in deinem Browser.</div>
-    <div id="dayList" class="day-list"></div>
-  </section>
-  <section role="tabpanel" id="bookings" aria-labelledby="tab-bookings" hidden>
-    <div class="section-heading"><div><h2>Flüge & Unterkünfte</h2><p>Bestätigte Emirates-Flüge, vier bezahlte Bangkok-Nächte und neuer Hotelpreis für fünf Nächte. Verlängerung und Zahlung der fünften Nacht noch zu bestätigen.</p></div></div>
-    <div class="stack"><div class="card"><div class="boxheading"><h3>Emirates · fest gebucht</h3><span class="status ok">Bezahlt · CHF 1’388.49</span></div><div class="table-scroll"><table class="tbl"><thead><tr><th>Datum</th><th>Flug</th><th>Strecke</th><th>Abflug lokal</th><th>Ankunft lokal</th><th>Flugzeug</th></tr></thead><tbody><tr><td>Sa 30.01.</td><td><strong>EK084</strong></td><td>GVA → DXB</td><td>20:40</td><td>So 31.01., 06:05</td><td>B777-300ER</td></tr><tr><td>So 31.01.</td><td><strong>EK370</strong></td><td>DXB → BKK</td><td>08:55</td><td>18:05</td><td>B777-300ER</td></tr><tr><td>Di 16.02.</td><td><strong>EK345</strong></td><td>KUL → DXB</td><td>10:15</td><td>13:20</td><td>A350-900</td></tr><tr><td>Di 16.02.</td><td><strong>EK085</strong></td><td>DXB → ZRH</td><td>15:55</td><td>19:50</td><td>A380-800</td></tr></tbody></table></div><p class="hintline">Economy Saver · 2 Erwachsene und 1 Kleinkind · Buchung und Zahlungsbeleg sind bestätigt. Buchungsreferenz, Ticketnummern und Namen sind absichtlich nicht gespeichert. Freigepäck auf Originaltickets prüfen.</p></div>
-    <div class="card"><div class="boxheading"><h3>✈️ AirAsia · Fluggesellschaft bestätigt noch nicht</h3><span class="status open">Bestätigung ausstehend</span></div>
-      <div class="table-scroll"><table class="tbl"><thead><tr><th>Datum</th><th>Flug</th><th>Strecke</th><th>Abflug</th><th>Ankunft</th><th>Status</th></tr></thead><tbody>
-      <tr><td>Fr 05.02.</td><td><strong>FD3023</strong></td><td>Bangkok Don Mueang (DMK) → Phuket (HKT)</td><td>17:10</td><td>18:35</td><td><span class="status open">Ausstehend</span></td></tr>
-      <tr><td>Do 11.02.</td><td><strong>AK819</strong></td><td>Phuket (HKT) → Kuala Lumpur (KUL)</td><td>08:15</td><td>10:50</td><td><span class="status open">Ausstehend</span></td></tr>
-      </tbody></table></div>
-      <p class="small">Beide direkt · Economy · zusammen <strong>CHF 407.95</strong> inklusive Steuern und Gebühren. Der Preis gilt für beide Flüge insgesamt; eine Aufteilung pro Flug ist nicht bekannt.</p>
-      <div class="alert warn">⚠️ <strong>Noch keine bestätigten Flugtickets:</strong> Die Buchungsplattform wartet auf Airline-Bestätigung. Ob die Zahlung bereits definitiv verbucht wurde, geht aus dem Screenshot nicht eindeutig hervor. Am 11.02. früh zum Flughafen Phuket aufbrechen; am 05.02. nach der Abendankunft in Phuket genügend Zeit für den Hoteltransfer einplanen.</div>
-      <p class="hintline">Persönliche Kundenreferenz, PIN und Kontaktangaben sind bewusst nicht auf der Website enthalten.</p>
-    </div>
-    <div class="card"><div class="boxheading"><h3>🏨 Bangkok · Jasmine Grande Residence Suite</h3><span class="status ok">4 Nächte bezahlt</span></div>
-      <div class="grid2 equal">
-        <div><p class="small"><strong>Bisher bezahlt: 31. Januar – 4. Februar 2027</strong><br>Neu geplanter Aufenthalt bis 5. Februar · Junior-Suite mit Stadtblick · 1 Zimmer</p><p class="small muted">4338 Rama IV Road, Phrakhanong, Klongtoey, Bangkok, 10110 Thailand</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Jasmine%20Grande%20Residence%20Suite%20Bangkok%204338%20Rama%20IV%20Road" target="_blank" rel="noopener noreferrer">📍 Hotel auf der Karte öffnen ↗</a></div>
-        <div><div class="totalbox"><small>Bisher bezahlt · 4 Nächte</small><strong>CHF 269.84</strong><p>Neuer 5-Nächte-Preis: CHF 337.30<br>Zusätzlicher Betrag: CHF 67.46 (Zahlung offen)</p></div></div>
-      </div><div class="alert warn" style="margin-top:15px">💳 <strong>Neuer Preis für 5 Nächte:</strong> CHF 337.30 (5 × CHF 57.32 = CHF 286.60, Steuern CHF 50.70). Differenz zu den bereits bezahlten vier Nächten: <strong>CHF 67.46</strong>. Die vorliegenden Angaben bestätigen den Preis, aber noch nicht ausdrücklich die Verlängerung oder Bezahlung. Bitte prüfen, ob die neue Buchung tatsächlich bis zum 05.02. bestätigt ist.</div><p class="hintline">Buchungsnummer und Name des Gasts werden aus Datenschutzgründen nicht veröffentlicht. Frühstück, Babybett und Stornierungsbedingungen sind nicht bestätigt.</p>
-    </div>
-    <div class="card"><div class="boxheading"><h3>🏨 Weitere Hotels & regionale Verbindungen</h3><span class="status open">Status lokal bearbeiten</span></div><div class="table-scroll"><table class="tbl"><thead><tr><th>Wann</th><th>Buchung</th><th>Hotel / Verbindung</th><th>Status</th></tr></thead><tbody id="bookingsBody"></tbody></table></div><p class="hintline">Der Buchungsstatus und Hotelname werden nur in diesem Browser gespeichert. Keine Reservierungsnummern, Namen, Pass- oder Zahlungsdaten eingeben.</p></div>
-    <div class="alert warn">⚠️ Besonders wichtig: Der Emirates-Rückflug startet am <strong>16.02. um 10:15 in Kuala Lumpur</strong>. Den Flughafentransfer früh genug organisieren; am Rückflugtag keine weiteren Aktivitäten einplanen.</div>
-    </div>
-  </section>
-  <section role="tabpanel" id="budget" aria-labelledby="tab-budget" hidden>
-    <div class="section-heading"><div><h2>Kosten im Griff</h2><p>Budget und tatsächlich bezahlte Ausgaben separat erfassen. Alle Beträge in CHF und als Gesamtbeträge für die Reisegruppe.</p></div></div>
-    <div class="stack">
-      <div class="summary-split"><div class="totalbox"><small>💳 Als bezahlt erfasst</small><strong id="budgetPaid">CHF 1’658.33</strong><p>Emirates und Bangkok-Hotel bezahlt</p></div><div class="totalbox"><small>📊 Bekannter Planungsbetrag</small><strong id="budgetPlanned">CHF 2’133.74</strong><p>Inklusive offener Bangkok-Nacht und AirAsia-Angebot (noch nicht bestätigt)</p></div><div class="totalbox"><small>👪 Bezahlt / 3 Reisende</small><strong id="budgetPerPerson">CHF 552.78</strong><p>Rechnerischer Durchschnitt; kein Ticketpreis pro Person</p></div></div>
-      <div class="card"><div class="boxheading"><h3>Ausgaben nach Kategorie</h3><span class="status info" id="budgetOpen">Offene Preise</span></div><div class="table-scroll"><table class="tbl"><thead><tr><th>Kategorie</th><th>Leistung</th><th class="right">Budget CHF</th><th class="right">Bezahlt CHF</th></tr></thead><tbody><tr><td>Internationale Flüge</td><td>Emirates für alle 3 Reisenden</td><td class="right"><strong>1’388.49</strong></td><td class="right"><strong>1’388.49</strong></td></tr><tr><td>Hotel Bangkok</td><td>Jasmine Grande Residence Suite · Junior-Suite, 4 Nächte inkl. Steuern</td><td class="right"><strong>269.84</strong></td><td class="right"><strong>269.84</strong></td></tr></tbody><tbody id="costRows"></tbody></table></div><div class="divider"></div><div class="bar"><span id="costCoverage" style="width:0%"></span></div><p class="hintline" id="costHint">Fehlende Beträge bleiben offen – nicht als null Franken eingerechnet.</p></div>
-      <div class="card"><div class="boxheading"><h3>💾 Sicherung & Übernahme</h3><span class="status neutral">Nur dieses Gerät</span></div><p class="small muted">Änderungen werden automatisch lokal im Browser gespeichert. Bei einem anderen Gerät oder beim Löschen von Browserdaten gehen sie sonst verloren. Exportiere regelmässig die Daten als JSON und importiere sie auf dem anderen Gerät.</p><div class="toolbar"><button class="btn" type="button" id="exportData">⬇ Daten exportieren</button><button class="btn secondary" type="button" id="importTrigger">⬆ Daten importieren</button><input type="file" id="importFile" accept=".json,application/json" hidden><button class="btn danger" type="button" id="clearData">Lokale Eingaben löschen</button></div><p id="importResult" class="hintline" aria-live="polite"></p></div>
-      <div class="alert warn">💡 <strong>Wichtig:</strong> Ausgefüllte Felder bedeuten keine automatische Aktualisierung des GitHub-Repositories. Die öffentliche Website hat bewusst kein Benutzerkonto und kein Schreibrecht auf GitHub. Für langfristige Dokumentation Backup exportieren oder die privaten Markdown-Dateien in GitHub aktualisieren.</div>
-    </div>
-  </section>
-  <section role="tabpanel" id="weather" aria-labelledby="tab-weather" hidden>
-    <div class="section-heading"><div><h2>Wetter & Reisezeit</h2><p>Wetterdaten von Open-Meteo. Historische Beobachtungen, aktuelle Mess-/Modelldaten und Reiseprognosen sind klar getrennt.</p></div><button class="btn secondary" type="button" id="reloadWeather">↻ Aktualisieren</button></div>
-    <div class="stack">
-      <div class="weather-warn">🌤️ <strong>Keine erfundene Prognose:</strong> Verlässliche Vorhersagen für Januar/Februar 2027 sind erst kurz vor der Reise verfügbar (bis ungefähr 16 Tage). Bis dahin helfen historische Daten nur bei der Einschätzung – sie sagen das Wetter nicht voraus.</div>
-      <div class="card"><div class="boxheading"><h3>📅 Historisches Wetter in deiner Reisezeit</h3><span class="status info">Vergleich 2023–2026</span></div><div id="historicalWeather" class="weather-grid"><p class="muted small">Historische Daten werden geladen …</p></div><p class="hintline">Durchschnitt der Tageshöchst-/Tiefsttemperaturen und Anteil der Tage mit mindestens 1 mm Niederschlag, jeweils in den entsprechenden Reisedaten früherer Jahre. Das sind keine Prognosen für 2027.</p></div>
-      <div class="card"><div class="boxheading"><h3>🔮 Prognose für deine Reisetage</h3><span class="status open">Erst kurz vor Abreise</span></div><div id="travelWeather" class="small muted">Es werden keine langfristigen Prognosen erfunden.</div></div>
-      <div class="card"><div class="boxheading"><h3>📡 Aktuelles Wetter an den Reisezielen</h3><span class="status neutral">Nicht das Reisewetter</span></div><div id="currentWeather" class="weather-grid"><p class="muted small">Live-Daten werden geladen …</p></div><p class="hintline">Diese Daten beziehen sich auf die aktuellen lokalen Wetterverhältnisse, nicht auf Januar/Februar 2027. Eine automatische Aktualisierung erfolgt beim Öffnen der Wetteransicht oder über den Button.</p></div>
-      <p class="footnote">Daten: <a href="https://open-meteo.com/en/docs" target="_blank" rel="noopener noreferrer">Open-Meteo Forecast API</a> und <a href="https://open-meteo.com/en/docs/historical-weather-api" target="_blank" rel="noopener noreferrer">Historical Weather API</a>. Internetverbindung erforderlich; bei Ausfall bleiben die Angaben als nicht verfügbar markiert.</p>
-    </div>
-  </section>
-  <section role="tabpanel" id="tasks" aria-labelledby="tab-tasks" hidden>
-    <div class="section-heading"><div><h2>Alles vor der Abreise</h2><p>Praktische Vorbereitung statt nur Sehenswürdigkeiten. Hake ab, was du erledigt hast.</p></div></div>
-    <div class="grid2 equal"><div class="card"><div class="boxheading"><h3>✅ Checkliste</h3><span class="status info" id="taskProgress">0 erledigt</span></div><div class="bar"><span id="taskProgressBar"></span></div><div id="taskList" class="checklist" style="margin-top:15px"></div></div>
-      <div class="stack"><div class="card"><h3>📝 Allgemeine Reise-Notizen</h3><label class="small muted" for="generalNotes">Nur nicht sensible Informationen notieren</label><textarea id="generalNotes" rows="8" placeholder="Beispiele: Kinderwagen mitnehmen, Zimmer mit Babybett, Reiseapotheke prüfen …"></textarea><p class="hintline">Speicherung ausschliesslich im Browser. Keine Passnummern, Reservierungsnummern, Kontaktdaten oder Zahlungsinformationen eingeben.</p></div><div class="card"><h3>🔍 Was oft vergessen geht</h3><ul class="small muted" style="line-height:1.9;padding-left:20px"><li>Regionale Flüge: Anzahl Gepäckstücke, Freigepäck und Kleinkind-Regeln prüfen.</li><li>Babybett / Kinderwagen / Klimaanlage / Waschmöglichkeiten in Hotels prüfen.</li><li>Direktflüge Bangkok → Phuket und Phuket → Kuala Lumpur inklusive Gepäck prüfen.</li><li>Einreise- und Gesundheitsanforderungen kurz vor Abreise anhand offizieller Quellen prüfen.</li><li>Flugpläne und Termine rechtzeitig erneut bestätigen; keine Live-Verfügbarkeitsanzeige.</li></ul></div></div>
-    </div>
-  </section>
+<main class="card">
+<div class="logo" aria-hidden="true">✈️</div>
+<span class="tag">Privates Reisejournal</span>
+<h1>Thailand & Malaysia 2027</h1>
+<p>Diese Reiseübersicht ist verschlüsselt. Gib deinen Zugangscode ein, um die Informationen anzuzeigen.</p>
+<form id="unlock">
+<label for="passcode">Zugangscode</label>
+<input id="passcode" type="password" placeholder="Code eingeben" required autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="100" autofocus>
+<button id="submit" type="submit">🔓 Reiseübersicht öffnen</button>
+<p id="status" role="status" aria-live="polite"></p>
+</form>
+<div class="bottom">Der Code wird nicht gespeichert. Bei jedem Neuladen wird die Übersicht erneut gesperrt.</div>
 </main>
-<footer class="footer wrap">Thailand & Malaysia 2027 · Vorschlagsplanung · Keine Buchungsnummern oder Namen · Stand der Reisedaten: Dezember 2026</footer>
-<script src="./app.js" defer></script>
+<script>
+"use strict";
+const form=document.querySelector("#unlock");
+const input=document.querySelector("#passcode");
+const button=document.querySelector("#submit");
+const status=document.querySelector("#status");
+function fromBase64(value){
+  return Uint8Array.from(atob(value),character=>character.charCodeAt(0));
+}
+form.addEventListener("submit",async event=>{
+  event.preventDefault();
+  const passcode=input.value;
+  if(!passcode)return;
+  status.className="info";
+  status.textContent="Reiseübersicht wird entschlüsselt …";
+  button.disabled=true;
+  try{
+    if(!globalThis.crypto?.subtle)throw new Error("Diese Browserversion unterstützt die Verschlüsselung nicht.");
+    const response=await fetch("./protected.json",{cache:"no-store"});
+    if(!response.ok)throw new Error("Die verschlüsselten Reisedaten sind nicht erreichbar.");
+    const payload=await response.json();
+    if(payload.version!==1||!Number.isInteger(payload.iterations)||payload.iterations<100000||payload.iterations>2000000)throw new Error("Ungültiges Datenformat.");
+    const passwordBytes=new TextEncoder().encode(passcode);
+    const material=await crypto.subtle.importKey("raw",passwordBytes,"PBKDF2",false,["deriveKey"]);
+    const key=await crypto.subtle.deriveKey({name:"PBKDF2",salt:fromBase64(payload.salt),iterations:payload.iterations,hash:"SHA-256"},material,{name:"AES-GCM",length:256},false,["decrypt"]);
+    let plain;
+    try{
+      plain=await crypto.subtle.decrypt({name:"AES-GCM",iv:fromBase64(payload.iv)},key,fromBase64(payload.data));
+    }catch(error){
+      throw new Error("Code nicht korrekt. Bitte erneut versuchen.");
+    }
+    const html=new TextDecoder().decode(plain);
+    input.value="";
+    document.open();
+    document.write(html);
+    document.close();
+  }catch(error){
+    status.className="";
+    status.textContent=error.message||"Die Reiseübersicht konnte nicht geöffnet werden.";
+    button.disabled=false;
+    input.focus();
+    input.select();
+  }
+});
+</script>
 </body>
 </html>
