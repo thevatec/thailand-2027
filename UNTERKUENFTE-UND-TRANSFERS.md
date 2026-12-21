@@ -5,7 +5,7 @@
 | Ort | Check-in | Check-out | Nächte | Hotel | Status | CHF |
 |---|---|---|---:|---|---|---:|
 | Bangkok | 31.01.2027 | 04.02.2027 | 4 | **Jasmine Grande Residence Suite Bangkok** · Junior-Suite mit Stadtblick | **Gebucht / bezahlt** | **269.84** |
-| Bangkok | 04.02.2027 | 05.02.2027 | 1 | Jasmine verlängern oder weitere Unterkunft | **Nicht gebucht** | — |
+| Bangkok | 04.02.2027 | 05.02.2027 | 1 | Jasmine Grande Residence Suite (Verlängerung) | **Preis genannt; Bestätigung/Zahlung offen** | **67.46 (Differenz)** |
 | Phuket | 05.02.2027 | 11.02.2027 | 6 | Noch nicht ausgewählt | Nicht gebucht | — |
 | Kuala Lumpur | 11.02.2027 | 16.02.2027 | 5 | Noch nicht ausgewählt | Nicht gebucht | — |
 
@@ -13,7 +13,7 @@
 **Preis:** CHF 57.32 × 4 Nächte = CHF 229.28, plus Steuern CHF 40.56, **total CHF 269.84**.  
 **Zimmer:** Junior-Suite, Stadtblick; 1 Zimmer.
 
-**Achtung:** Die gebuchte Jasmine-Reservierung endet am **04.02.**, während die neue Weiterreise nach Phuket am **05.02.** geplant ist. Zusätzliche Übernachtung **04.–05.02.** muss noch organisiert werden. Bis dahin ist sie weder gebucht noch bezahlt.
+**Neue Preisaufstellung für insgesamt 5 Nächte (31.01.–05.02.):** 5 × CHF 57.32 = CHF 286.60 plus CHF 50.70 Steuern, total **CHF 337.30**. Bisher nachgewiesen bezahlt sind CHF 269.84 für 4 Nächte. Die Differenz beträgt **CHF 67.46**. Die neue Preisaufstellung bestätigt für sich allein noch nicht die geänderte Reservierung und Bezahlung. Beides muss noch überprüft werden.
 
 ## Transfers und regionale Verbindungen
 
