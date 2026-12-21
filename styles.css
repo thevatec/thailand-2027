@@ -15,7 +15,7 @@
   :root{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   body{overflow-x:hidden}
   .wrap{width:calc(100% - 24px)}
-  .hero{padding:18px 0 51px}
+  .hero{padding:calc(18px + env(safe-area-inset-top)) 0 51px}
   .hero-content{padding-top:25px}
   .hero h1{font-size:clamp(2rem,8.8vw,2.35rem);line-height:1.09}
   .hero p{font-size:.89rem}
