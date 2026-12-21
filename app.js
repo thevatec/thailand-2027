@@ -29,7 +29,7 @@ const DAYS = [
 
 const BOOKING_ROWS = [
 {id:"hotel-bkk-extra",date:"04.02.–05.02.",label:"Bangkok · zusätzliche Nacht (Preis bekannt)",placeholder:"Bestätigung der 5. Nacht offen",seed:"Jasmine Grande Residence Suite · 5 Nächte gebucht",defaultStatus:"Gebucht",confirmed:true},
-{id:"hotel-kul",date:"11.02.–16.02.",label:"Hotel · Kuala Lumpur (5 Nächte)",placeholder:"Hotelname",seed:"Four Points by Sheraton Chinatown · Angebot CHF 478 inkl. Frühstück, nicht gebucht"},
+{id:"hotel-kul",date:"11.02.–16.02.",label:"Hotel · Kuala Lumpur (5 Nächte)",placeholder:"Hotelname",seed:"Grand Mercure Bukit Bintang · Angebot CHF 407 inkl. Frühstück, nicht gebucht"},
 {id:"flight-bkk-hkt",date:"05.02.",label:"FD3023 · Bangkok DMK → Phuket HKT",placeholder:"Flugnummer / Airline",seed:"Thai AirAsia · 17:10–18:35 · Direkt",defaultStatus:"Gebucht",confirmed:true},
 {id:"flight-hkt-kul",date:"11.02.",label:"AK819 · Phuket HKT → Kuala Lumpur KUL",placeholder:"Flugnummer / Airline",seed:"AirAsia · 08:15–10:50 · Direkt",defaultStatus:"Gebucht",confirmed:true},
 {id:"transfer-bkk",date:"31.01.",label:"BKK → Hotel Bangkok",placeholder:"Transferart"},
@@ -42,7 +42,7 @@ const BOOKING_ROWS = [
 
 const COST_ITEMS = [
 {id:"bkk-extra",group:"Hotels",name:"Bangkok · 5. Nacht gebucht (Mehrpreis CHF 67.46, Zahlung noch unbestätigt)"},
-{id:"kul",group:"Hotels",name:"Four Points Chinatown · Angebot 5 Nächte inkl. Frühstück (nicht gebucht)"},
+{id:"kul",group:"Hotels",name:"Grand Mercure Bukit Bintang · Angebot 5 Nächte inkl. Frühstück (nicht gebucht)"},
 {id:"asia-pair",group:"Regionalflüge",name:"AirAsia FD3023 + AK819 zusammen · Buchung bestätigt, Zahlung noch unbestätigt"},
 {id:"ground",group:"Transfers",name:"Flughafen- & Hoteltransfers"},
 {id:"food",group:"Alltag",name:"Essen und Getränke"},
@@ -55,7 +55,7 @@ const TASKS = [
 {id:"bkk-extra",text:"Zahlungsbeleg für 5 Bangkok-Nächte kontrollieren (Gesamtpreis CHF 337.30)",priority:true},
 {id:"bkk-hkt",text:"AirAsia FD3023 vom 05.02.: Check-in, Gepäck und Kinderwagen klären",priority:true},
 {id:"hkt-kul",text:"AirAsia AK819 vom 11.02.: frühen Transfer und Check-in organisieren",priority:true},
-{id:"hotels",text:"Four Points CHF 478 vs. DoubleTree CHF 510, beide mit Frühstück (11.–16.02.) vergleichen; Zimmer und Endpreis prüfen",priority:true},
+{id:"hotels",text:"Grand Mercure CHF 407 vs. Four Points CHF 478 vs. DoubleTree CHF 510 inkl. Frühstück (11.–16.02.) vergleichen; Zimmer und Endpreis prüfen",priority:true},
 {id:"phuket-payment",text:"Wyndham Garden Phuket Kamala: Stornierungsbedingungen, Babybett, Frühstück und Kinderbelegung prüfen"},
 {id:"children",text:"Babybett, Kinderstuhl, Verpflegung und Kinderwagen pro Hotel klären"},
 {id:"transfers",text:"Flughafentransfers und Kindersitz-Optionen abklären"},
@@ -74,8 +74,8 @@ const BANGKOK_FIVE_NIGHT_QUOTE=337.30;
 const BANGKOK_EXTRA_NIGHT_QUOTE=67.46;
 const AIRASIA_BOTH_FLIGHTS_QUOTE=407.95;
 const PHUKET_HOTEL_BOOKED_PRICE=1237.15;
-const KUALA_LUMPUR_CANDIDATE_QUOTE=478;
-const KUALA_LUMPUR_PREVIOUS_QUOTE=510;
+const KUALA_LUMPUR_CANDIDATE_QUOTE=407;
+const KUALA_LUMPUR_PREVIOUS_QUOTES=[478,510];
 const CONFIRMED_FIXED_COSTS=EUROPE_FLIGHT_COST+BANGKOK_HOTEL_COST+PHUKET_HOTEL_BOOKED_PRICE;
 const STORAGE_KEY="thailand2027-dashboard-v2";
 const oldCostNames={Phuket:"hkt","Kuala Lumpur":"kul","BKK-HKT":"bkk-hkt","HKT-KUL":"hkt-kul",Weitere:"other"};
@@ -109,13 +109,13 @@ function sanitise(source){
     result.costs[item.id]={planned:decimal(src.planned),paid:decimal(src.paid)};
     if(item.id==="bkk-extra"&&result.costs[item.id].planned===null)result.costs[item.id].planned=BANGKOK_EXTRA_NIGHT_QUOTE;
     if(item.id==="asia-pair"&&result.costs[item.id].planned===null)result.costs[item.id].planned=AIRASIA_BOTH_FLIGHTS_QUOTE;
-    if(item.id==="kul"&&(result.costs[item.id].planned===null||result.costs[item.id].planned===KUALA_LUMPUR_PREVIOUS_QUOTE))result.costs[item.id].planned=KUALA_LUMPUR_CANDIDATE_QUOTE;
+    if(item.id==="kul"&&(result.costs[item.id].planned===null||KUALA_LUMPUR_PREVIOUS_QUOTES.includes(result.costs[item.id].planned)))result.costs[item.id].planned=KUALA_LUMPUR_CANDIDATE_QUOTE;
   }
   const allowed=["Offen","Angefragt","Bestätigung ausstehend","Reserviert","Gebucht","Bezahlt"];
   for(const item of BOOKING_ROWS){
     const src=source.bookings?.[item.id]||{};
     result.bookings[item.id]={
-      name:typeof src.name==="string"&&src.name.length&&!src.name.startsWith("DoubleTree by Hilton Kuala Lumpur · Angebot CHF 510")?src.name.slice(0,180):(item.seed||""),
+      name:typeof src.name==="string"&&src.name.length&&!src.name.startsWith("DoubleTree by Hilton Kuala Lumpur · Angebot CHF 510")&&!src.name.startsWith("Four Points by Sheraton Chinatown · Angebot CHF 478")?src.name.slice(0,180):(item.seed||""),
       status:item.confirmed&&src.status!=="Bezahlt"?"Gebucht":allowed.includes(src.status)&&!(item.defaultStatus&&src.status==="Offen"&&!src.name)?src.status:(item.defaultStatus||"Offen")
     };
   }
