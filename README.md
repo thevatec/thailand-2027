@@ -50,14 +50,25 @@ Am **05.02.** startet FD3023 ab **DMK**, nicht BKK. In Phuket kommt die Familie 
 
 Buchungsreferenzen, PINs, Passagiernamen, Zahlungsdaten und Kontaktangaben dürfen weder auf der Website noch in GitHub gespeichert werden. Die statische Website wird verschlüsselt veröffentlicht und per Code entsperrt; manuell erfasste Budgetwerte bleiben lokal im Browser.
 
-## Reiseübersicht: alle Buchungen direkt sichtbar
+## Reisedossier: klar und iPhone-tauglich
 
-Auf der Startseite werden **alle sechs gebuchten und bezahlten Flugsegmente** (vier Emirates und zwei AirAsia) in chronologischer Reihenfolge mit Flugnummer, Strecke, Datum und Zeit angezeigt. Darüber sind **alle drei Hotels** mit Reisedaten, Zimmerkategorie und bezahltem Preis sichtbar. Die beiden regionalen Flüge werden nicht nur als Hinweis geführt. Die Buchungsansicht enthält die weiteren Details.
+Die Website ist als **digitales Reisebüro-Dossier** aufgebaut. Sie zeigt nur Informationen, die für die bereits gebuchte Reise relevant sind:
 
-## Bedienung auf dem iPhone
+1. **Reise:** Alle sechs bezahlten Flugsegmente (vier Emirates, zwei AirAsia) und drei Hotels in chronologischer beziehungsweise Destinationen-Reihenfolge. Flugzeiten sind Ortszeiten; Bangkok BKK und DMK sind verschiedene Flughäfen.
+2. **Transfers:** Sechs erforderliche Flughafenfahrten mit Route in Google Maps, Anbieter-/Abholzeitnotiz und Buchungsstatus. Die sehr frühen Abflüge am 11.02. in Phuket und 16.02. ab KUL sind hervorgehoben. Geeigneter Kindersitz und Fahrzeuggrösse sind explizit zu bestätigen.
+3. **Vorbereitung:** Individuell abharkbare Aufgaben, offizielle Thailand Digital Arrival Card (TDAC) und Malaysia Digital Arrival Card (MDAC) mit frühesten Zeitfenstern, Gepäck, Versicherungen und Notfallnummern.
+4. **Kosten:** Fest bezahlte CHF 3’876.40 für alle Flüge und Hotels, getrennt von noch nicht bekannten, selbst editierbaren Nebenkosten.
 
-Die Seite hat auf kleinen Bildschirmen eine **feste untere Navigation** für Übersicht, Plan, Buchungen, Kosten, Wetter und Checkliste. Breite Tabellen werden als mobil lesbare Einträge mit Feldbezeichnungen angezeigt. Eingabefelder und Schaltflächen sind für Touch-Bedienung ausgelegt.
+Entfernt sind spekulative Tagesprogramme, aktuelle/historische Wetterblöcke, mehrfache Wiederholungen derselben Buchungen und die umfangreichen Tabellen. Auf dem iPhone sind die vier Bereiche über eine **feste Navigation unten** erreichbar.
 
-Nach erfolgreicher Eingabe wird der **Zugangscode für sechs Stunden in localStorage** auf dem verwendeten Gerät gespeichert; die Seite entsperrt sich während dieser Zeit automatisch. Nach Ablauf wird die gespeicherte Freigabe gelöscht und der Code muss erneut eingegeben werden, auch beim Zurückkehren in eine offene Seite. Der Button **«Sperren»** löscht die Freigabe sofort und lädt die geschützte Startseite.
+Die Eingaben für Transfers, Checkliste, Notizen und Zusatzkosten werden weiterhin unter `thailand2027-dashboard-v2` im lokalen Browser gespeichert. Bereits vorhandene Transfer- und Nebenkosteneingaben bleiben erhalten. Export und Import von JSON-Backups sind möglich. Die bestätigten Buchungen sind nicht editierbar und können nicht versehentlich doppelt eingerechnet werden.
 
-**Sicherheitshinweis:** Der gespeicherte Code liegt während der sechs Stunden lokal im Browser **ohne zusätzliche Verschlüsselung**. Auf fremden oder gemeinsam genutzten Geräten die Seite anschliessend explizit sperren. Der Code wird nicht an einen Authentifizierungsserver übertragen, sondern nur lokal zur Entschlüsselung der veröffentlichten AES-GCM-Daten verwendet. Persönliche Buchungsdaten nicht in GitHub ablegen.
+Nach erfolgreicher Eingabe wird der **Zugangscode sechs Stunden in localStorage** des jeweiligen Geräts gehalten. Innerhalb dieser Zeit kann die Seite automatisch entschlüsselt werden. Nach Ablauf oder über den Button **«Sperren»** wird die Freigabe gelöscht. Der Code liegt in diesem Zeitraum lokal **im Klartext** vor; auf gemeinsam genutzten Geräten deshalb immer sperren. Die veröffentlichten Reisedaten bleiben mit AES-GCM verschlüsselt.
+
+## Offizielle Einreiseformulare
+
+- Thailand TDAC: https://tdac.immigration.go.th/arrival-card/ – innerhalb 3 Tagen vor Ankunft 31.01.2027 (vorgesehen 29.–31.01.2027).
+- Malaysia MDAC: https://imigresen-online.imi.gov.my/mdac/main – innerhalb 3 Tagen vor Ankunft 11.02.2027 (vorgesehen 09.–11.02.2027), sofern keine Ausnahme gilt.
+- Einreise- und Visaregeln vor Abreise für **jede Passnationalität**, auch für das Kleinkind, neu prüfen. Die Website ersetzt keine amtliche Einreiseauskunft.
+
+Keine Namen, PINs, Passnummern, Buchungsreferenzen oder Zahlungsinformationen im Repository speichern.
