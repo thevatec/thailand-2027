@@ -4,8 +4,9 @@
 
 ## Dringend: zusätzlicher Hotelbedarf in Bangkok
 
-- [ ] Die Jasmine Grande Residence Suite ist **nur bis 04.02.2027 gebucht**. Eine **zusätzliche Nacht 04.–05.02.** reservieren oder bestehenden Aufenthalt verlängern.
-- [ ] Preis für diese Zusatznacht abklären und in [KOSTEN.md](KOSTEN.md) nachtragen.
+- [ ] **Bestätigung prüfen:** Ist die Jasmine Grande Residence Suite jetzt verbindlich für **31.01.–05.02.2027 (5 Nächte)** reserviert?
+- [x] **Neuer Preis bekannt:** CHF 337.30 total für 5 Nächte, Differenz CHF 67.46 zur bisher bezahlten Buchung.
+- [ ] **Zahlung prüfen:** Sind die zusätzlichen CHF 67.46 bereits bezahlt oder nur angekündigt?
 - [ ] Prüfen, ob beim gebuchten Hotel ein Kinderbett und Frühstück enthalten sind.
 
 ## Neue regionale Flüge
