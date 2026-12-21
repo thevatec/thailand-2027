@@ -49,3 +49,11 @@ Am **05.02.** startet FD3023 ab **DMK**, nicht BKK. In Phuket kommt die Familie 
 [Geschützte Reiseübersicht öffnen](https://thevatec.github.io/thailand-2027/) · [Flüge](FLUEGE.md) · [Hotels und Transfers](UNTERKUENFTE-UND-TRANSFERS.md) · [Kosten](KOSTEN.md) · [Offene Aufgaben](OFFENE-PUNKTE.md).
 
 Buchungsreferenzen, PINs, Passagiernamen, Zahlungsdaten und Kontaktangaben dürfen weder auf der Website noch in GitHub gespeichert werden. Die statische Website wird verschlüsselt veröffentlicht und per Code entsperrt; manuell erfasste Budgetwerte bleiben lokal im Browser.
+
+## Bedienung auf dem iPhone
+
+Die Seite hat auf kleinen Bildschirmen eine **feste untere Navigation** für Übersicht, Plan, Buchungen, Kosten, Wetter und Checkliste. Breite Tabellen werden als mobil lesbare Einträge mit Feldbezeichnungen angezeigt. Eingabefelder und Schaltflächen sind für Touch-Bedienung ausgelegt.
+
+Nach erfolgreicher Eingabe wird der **Zugangscode für sechs Stunden in localStorage** auf dem verwendeten Gerät gespeichert; die Seite entsperrt sich während dieser Zeit automatisch. Nach Ablauf wird die gespeicherte Freigabe gelöscht und der Code muss erneut eingegeben werden, auch beim Zurückkehren in eine offene Seite. Der Button **«Sperren»** löscht die Freigabe sofort und lädt die geschützte Startseite.
+
+**Sicherheitshinweis:** Der gespeicherte Code liegt während der sechs Stunden lokal im Browser **ohne zusätzliche Verschlüsselung**. Auf fremden oder gemeinsam genutzten Geräten die Seite anschliessend explizit sperren. Der Code wird nicht an einen Authentifizierungsserver übertragen, sondern nur lokal zur Entschlüsselung der veröffentlichten AES-GCM-Daten verwendet. Persönliche Buchungsdaten nicht in GitHub ablegen.
