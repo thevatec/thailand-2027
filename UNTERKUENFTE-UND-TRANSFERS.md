@@ -33,4 +33,4 @@ Adresse: **172 Jalan Imbi, Kuala Lumpur, 55100 Malaysia**. Ein **Standard-Doppel
 | 11.02. | Flughafen Kuala Lumpur **KUL** → **Dorsett Kuala Lumpur, Jalan Imbi** | Transfer offen |
 | 16.02. | **Dorsett Kuala Lumpur** → Flughafen **KUL** | **Sehr früher Transfer offen** (Emirates um 10:15) |
 
-Die zwei AirAsia-Flüge kosten **CHF 407.95 zusammen**, vollständig bezahlt. Bei allen Hotels Kinderbett, Zimmerbelegung, Frühstück und Stornierungsbedingungen prüfen. Keine Namen, Buchungsreferenzen, PINs oder Zahlungsdaten auf der Reise-Website beziehungsweise im Repository speichern.
+Die zwei AirAsia-Flüge kosten **CHF 407.95 zusammen**, vollständig bezahlt. Auf **beiden Flügen** sind jeweils **2 aufgegebene Koffer à maximal 25 kg**, **2 Kabinengepäckstücke à maximal 5 kg (23 × 36 × 56 cm)** und **2 persönliche Gegenstände** gebucht. Bei allen Hotels Kinderbett, Zimmerbelegung, Frühstück und Stornierungsbedingungen prüfen. Keine Namen, Buchungsreferenzen, PINs oder Zahlungsdaten auf der Reise-Website beziehungsweise im Repository speichern.
