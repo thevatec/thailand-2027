@@ -9,7 +9,7 @@
 | Ort | Check-in | Check-out | Nächte | Buchungsstand |
 |---|---|---|---:|---|
 | Bangkok | 31.01.2027 | 05.02.2027 | 5 | **Jasmine Grande Residence Suite: bestätigt** · Preis CHF 337.30 |
-| Phuket | 05.02.2027 | 11.02.2027 | 6 | **Wyndham Garden Phuket Kamala gebucht** · CHF 1’237.15 · Zahlung noch zu prüfen |
+| Phuket | 05.02.2027 | 11.02.2027 | 6 | **Wyndham Garden Phuket Kamala gebucht und bezahlt** · CHF 1’237.15 |
 | Kuala Lumpur | 11.02.2027 | 16.02.2027 | 5 | Hotel offen |
 
 ## Flüge
@@ -35,13 +35,13 @@ Die beiden AirAsia-Flüge sind laut aktualisierter Buchungsübersicht **Confirme
 | Jasmine Grande Residence Suite, erste 4 Nächte | 269.84 | Bezahlt |
 | Jasmine Grande Residence Suite, zusätzliche 5. Nacht (Differenz) | 67.46 | Gebucht, Zahlung noch zu prüfen |
 | AirAsia FD3023 + AK819 zusammen | 407.95 | Bestätigt, Zahlung noch zu prüfen |
-| Wyndham Garden Phuket Kamala, Suite mit Poolzugang, 6 Nächte | 1’237.15 | Gebucht, Zahlung noch zu prüfen |
-| **Nachgewiesen bezahlt** | **1’658.33** | |
+| Wyndham Garden Phuket Kamala, Suite mit Poolzugang, 6 Nächte | 1’237.15 | **Gebucht und bezahlt** |
+| **Nachgewiesen bezahlt** | **2’895.48** | |
 | **Bekannte Gesamtkosten / Planungsbetrag** | **3’370.89** | Ohne noch unbekannte Ausgaben |
 
 **Bangkok-Gesamtpreis für 5 Nächte:** 5 × CHF 57.32 = CHF 286.60 plus CHF 50.70 Steuern, **CHF 337.30**. Der Aufenthalt für alle fünf Nächte ist laut Nutzerangabe gebucht. Ob die zusätzlichen CHF 67.46 bereits bezahlt sind, ist noch nicht bestätigt.
 
-Das Hotel in Phuket ist für 05.02.–11.02.2027 bestätigt: **Wyndham Garden Phuket Kamala**, 188 Moo 3, Kamala, Phuket 83150, Thailand. Eine Suite mit **1 King-Bett, Schlafsofa und Poolzugang**, insgesamt CHF 1’237.15 (Zimmer CHF 1’042.25, Steuern CHF 194.90). Es liegt ein Gesamtpreis vor, aber keine ausdrückliche Zahlungsbestätigung.
+Das Hotel in Phuket ist für 05.02.–11.02.2027 bestätigt: **Wyndham Garden Phuket Kamala**, 188 Moo 3, Kamala, Phuket 83150, Thailand. Eine Suite mit **1 King-Bett, Schlafsofa und Poolzugang**, insgesamt CHF 1’237.15 (Zimmer CHF 1’042.25, Steuern CHF 194.90). Die Zahlung von CHF 1’237.15 wurde vom Nutzer ausdrücklich bestätigt.
 
 Noch offen sind das Hotel in Kuala Lumpur, Transfers, Essen, Aktivitäten und eventuelle Zusatzkosten für Gepäck.
 
