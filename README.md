@@ -23,7 +23,7 @@
 | 16.02. | Emirates EK345 | Kuala Lumpur (KUL) → Dubai (DXB) | 10:15–13:20 |
 | 16.02. | Emirates EK085 | Dubai (DXB) → Zürich (ZRH) | 15:55–19:50 |
 
-Emirates: **CHF 1’388.49** für die gesamte Gruppe. AirAsia: **CHF 407.95** für beide Regionalflüge zusammen. Beide Fluggruppen sind laut Nutzerangabe vollständig bezahlt.
+Emirates: **CHF 1’388.49** für die gesamte Gruppe. AirAsia: **CHF 407.95** für beide Regionalflüge zusammen. Beide Fluggruppen sind laut Nutzerangabe vollständig bezahlt. **Bei beiden AirAsia-Flügen sind jeweils 2 aufgegebene Koffer à 25 kg, 2 Kabinengepäckstücke à 5 kg (23 × 36 × 56 cm) und 2 persönliche Gegenstände bereits gebucht.**
 
 ## Kostenstand
 
@@ -38,7 +38,7 @@ Emirates: **CHF 1’388.49** für die gesamte Gruppe. AirAsia: **CHF 407.95** f�
 
 Die **CHF 337.30** für Bangkok enthalten auch die fünfte Nacht; die früheren vier Nächte (CHF 269.84) und die Differenz (CHF 67.46) werden nicht nochmals separat addiert. Die früher verglichenen Kuala-Lumpur-Hotelangebote (Grand Mercure, Four Points, DoubleTree) sind durch das **gebuchte Dorsett Kuala Lumpur** ersetzt.
 
-**Noch offen:** Transfers, Gepäck-/Kinderwagenbedingungen und Hotel-Kinderbett, Einreisebestimmungen sowie Budget für Essen, Ausflüge, Nahverkehr und Reserve. Die Gesamtreisekosten sind somit noch nicht vollständig bekannt.
+**Noch offen:** Transfers, Emirates-Gepäckbedingungen, Kinderwagen-/Kleinkind-Regeln, Hotel-Kinderbett, Einreisebestimmungen sowie Budget für Essen, Ausflüge, Nahverkehr und Reserve. Die Gesamtreisekosten sind somit noch nicht vollständig bekannt.
 
 ## Praktische Hinweise
 
