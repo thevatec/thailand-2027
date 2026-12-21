@@ -1,65 +1,93 @@
 <!doctype html>
 <html lang="de-CH">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101e33"><title>Thailand & Malaysia 2027 · Reiseübersicht</title>
-<style>
-:root{font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#17263b;background:#f3f6fa}*{box-sizing:border-box}body{margin:0}header{background:linear-gradient(120deg,#10213b,#17586b);color:white;padding:45px max(24px,calc((100vw - 1100px)/2)) 38px}header h1{font-size:clamp(2rem,5vw,3.4rem);margin:8px 0}header p{color:#d5e6ed;margin:0}.eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;font-weight:700;color:#a7dbe6}.wrap{max-width:1100px;margin:auto;padding:24px 18px 80px}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:-42px}.stat,.panel{background:white;border-radius:18px;padding:22px;box-shadow:0 8px 25px #10213b0b}.stat small{display:block;color:#60738a;margin-bottom:8px}.stat strong{font-size:1.5rem}.panel{margin-top:22px}h2{margin:0 0 18px;font-size:1.35rem}h3{margin:0 0 9px}p{line-height:1.55}.muted{color:#64758a}.pill{display:inline-block;border-radius:100px;padding:5px 10px;font-size:.77rem;font-weight:700;background:#eaf4ff;color:#1b5b90}.pill.ok{background:#e5f7ed;color:#197047}.pill.wait{background:#fff3dd;color:#936007}.timeline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.stop{padding:18px;border:1px solid #e4eaf0;border-radius:14px}.stop b{display:block;margin:8px 0;font-size:1.1rem}.stop small{color:#64758a}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:650px}th{text-align:left;color:#62738a;font-size:.79rem;letter-spacing:.03em;background:#f5f8fb}td,th{padding:13px 12px;border-bottom:1px solid #e8edf3}td:last-child,th:last-child{text-align:right}.route{font-weight:700}details{border:1px solid #e5ebf1;border-radius:12px;padding:15px;margin-top:10px}summary{font-weight:700;cursor:pointer}.notice{background:#f2f8fc;border-left:4px solid #2481a3;padding:14px 18px;border-radius:8px}.money{font-variant-numeric:tabular-nums}.split{display:grid;grid-template-columns:1fr 1fr;gap:20px}.progress{height:9px;background:#e8eef4;border-radius:9px;overflow:hidden;margin:12px 0}.progress span{display:block;width:20%;height:100%;background:#198c80}.check{list-style:none;padding:0;margin:0}.check li{padding:11px 0;border-bottom:1px solid #e9eef2}.check li:before{content:"○";color:#a87820;margin-right:12px}.links a{color:#12607f;margin-right:18px}footer{text-align:center;color:#6b7a89;padding:25px}a{color:#12607f}input{width:100%;max-width:170px;border:1px solid #cbd7e2;border-radius:8px;padding:9px;font:inherit}button{background:#155d72;color:white;border:0;border-radius:9px;padding:11px 15px;cursor:pointer;font-weight:700}button.secondary{background:#e8eff5;color:#244052}.controls{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.note{font-size:.88rem;color:#64758a}.cost-table td:last-child{min-width:155px} @media(max-width:800px){.stats{grid-template-columns:repeat(2,1fr)}.timeline{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}}@media(max-width:480px){.stats{margin-top:-25px}.stat{padding:16px}.stat strong{font-size:1.2rem}.timeline{grid-template-columns:1fr}header{padding:35px 20px 55px}}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#145863">
+<meta name="description" content="Übersicht über die Reise nach Thailand und Malaysia 2027 mit Flügen, Tagesplan, Hotels, Budget und Wetter.">
+<title>Thailand & Malaysia 2027 | Reisedashboard</title>
+<link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-<header><div class="eyebrow">Reiseplan · 2027</div><h1>Thailand & Malaysia 🌴</h1><p>30. Januar – 16. Februar 2027 · 2 Erwachsene + 1 Kleinkind</p></header>
-<main class="wrap">
-<div class="stats">
-<div class="stat"><small>Reisedauer</small><strong>18 Kalendertage</strong></div>
-<div class="stat"><small>Übernachtungen</small><strong>16 Nächte</strong></div>
-<div class="stat"><small>Internationale Flüge</small><strong>4 bestätigt ✓</strong></div>
-<div class="stat"><small>Bekannte Kosten</small><strong class="money" id="knownTop">CHF 1’388.49</strong></div>
-</div>
-<section class="panel"><h2>Reiseroute</h2><div class="timeline">
-<div class="stop"><span class="pill wait">Hotel offen</span><b>🇹🇭 Bangkok</b><small>31.01. – 04.02. · 4 Nächte</small></div>
-<div class="stop"><span class="pill wait">Offen</span><b>🏝️ Koh Samui</b><small>04.02. – 07.02. · 3 Nächte</small></div>
-<div class="stop"><span class="pill wait">Offen</span><b>🌊 Phuket</b><small>07.02. – 12.02. · 5 Nächte</small></div>
-<div class="stop"><span class="pill wait">Offen</span><b>🇲🇾 Kuala Lumpur</b><small>12.02. – 16.02. · 4 Nächte</small></div>
-</div><p class="note">Die Daten für die vier Aufenthalte sind geplant, nicht gebucht. Die internationalen Flüge sind fix.</p></section>
-<section class="panel"><h2>✈️ Bestätigte Emirates-Flüge</h2><p><span class="pill ok">Bestätigt</span> Economy Saver · Gabelflug Genf → Bangkok / Kuala Lumpur → Zürich · Alle Zeiten lokal</p>
-<div class="table-wrap"><table><thead><tr><th>Datum</th><th>Flug</th><th>Strecke</th><th>Abflug</th><th>Ankunft</th><th>Flugzeug</th></tr></thead><tbody>
-<tr><td>Sa, 30.01.</td><td><b>EK084</b></td><td class="route">GVA → DXB</td><td>20:40</td><td>So, 31.01. 06:05</td><td>B777-300ER</td></tr>
-<tr><td>So, 31.01.</td><td><b>EK370</b></td><td class="route">DXB → BKK</td><td>08:55</td><td>18:05</td><td>B777-300ER</td></tr>
-<tr><td>Di, 16.02.</td><td><b>EK345</b></td><td class="route">KUL → DXB</td><td>10:15</td><td>13:20</td><td>A350-900</td></tr>
-<tr><td>Di, 16.02.</td><td><b>EK085</b></td><td class="route">DXB → ZRH</td><td>15:55</td><td>19:50</td><td>A380-800</td></tr>
-</tbody></table></div><p class="note">Umstieg Dubai: Hinreise 2 h 50 min · Rückreise 2 h 35 min. Gepäckmenge gemäss Ticket separat prüfen.</p>
-<details><summary>Weitere Fluginformationen</summary><p>Hinreise gesamt: 15 h 25 min. Rückreise gesamt: 16 h 35 min. Ankunft Bangkok: 31.01. um 18:05. Rückkehr Zürich: 16.02. um 19:50.</p><p>Persönliche Buchungsreferenz, Ticketnummern und Sitzplätze sind bewusst nicht öffentlich auf dieser Seite gespeichert.</p></details></section>
-<section class="panel"><h2>🏨 Hotels und regionale Verbindungen</h2><div class="table-wrap"><table><thead><tr><th>Ort</th><th>Check-in</th><th>Check-out</th><th>Nächte</th><th>Unterkunft</th><th>Status</th></tr></thead><tbody>
-<tr><td>Bangkok</td><td>31.01.</td><td>04.02.</td><td>4</td><td>Grande Centre Point Sukhumvit 55 (Kandidat)</td><td><span class="pill wait">Offen</span></td></tr>
-<tr><td>Koh Samui</td><td>04.02.</td><td>07.02.</td><td>3</td><td>Noch nicht ausgewählt</td><td><span class="pill wait">Offen</span></td></tr>
-<tr><td>Phuket</td><td>07.02.</td><td>12.02.</td><td>5</td><td>Noch nicht ausgewählt</td><td><span class="pill wait">Offen</span></td></tr>
-<tr><td>Kuala Lumpur</td><td>12.02.</td><td>16.02.</td><td>4</td><td>Noch nicht ausgewählt</td><td><span class="pill wait">Offen</span></td></tr>
-</tbody></table></div><p class="note">Frühere Bangkok-Preisnotiz «490» ohne bestätigte Währung/Leistungsumfang – nicht ins Budget eingerechnet.</p>
-<div class="split"><div><h3>Regionale Flüge / Transfers</h3><ul class="check"><li>04.02. Bangkok → Koh Samui</li><li>07.02. Koh Samui → Phuket</li><li>12.02. Phuket → Kuala Lumpur</li></ul></div><div><h3>Flughafen- und Hoteltransfers</h3><ul class="check"><li>31.01. Flughafen BKK → Hotel</li><li>04.02. Hotel → Weiterreise</li><li>07.02. Ankunft Phuket → Hotel</li><li>12.02. Ankunft KUL → Hotel</li><li>16.02. Hotel → Flughafen KUL</li></ul></div></div></section>
-<section class="panel"><h2>💰 Reisekosten im Überblick</h2><p class="notice">Die Emirates-Buchung für 3 Reisende kostet <b>CHF 1’388.49</b>. Unbekannte Kosten sind keine Nullbeträge und werden nicht als vollständig ausgegeben.</p>
-<div class="table-wrap"><table class="cost-table"><thead><tr><th>Kategorie</th><th>Beschreibung</th><th>Betrag CHF</th></tr></thead><tbody>
-<tr><td>Flüge</td><td>Emirates (bezahlt, alle 3 Reisenden)</td><td class="money"><b>1’388.49</b></td></tr>
-<tr><td>Hotels</td><td>Bangkok · 4 Nächte</td><td><input data-cost="Bangkok" type="number" min="0" step=".01" placeholder="Offen" aria-label="Kosten Hotel Bangkok"></td></tr>
-<tr><td>Hotels</td><td>Koh Samui · 3 Nächte</td><td><input data-cost="Koh Samui" type="number" min="0" step=".01" placeholder="Offen" aria-label="Kosten Hotel Koh Samui"></td></tr>
-<tr><td>Hotels</td><td>Phuket · 5 Nächte</td><td><input data-cost="Phuket" type="number" min="0" step=".01" placeholder="Offen" aria-label="Kosten Hotel Phuket"></td></tr>
-<tr><td>Hotels</td><td>Kuala Lumpur · 4 Nächte</td><td><input data-cost="Kuala Lumpur" type="number" min="0" step=".01" placeholder="Offen" aria-label="Kosten Hotel Kuala Lumpur"></td></tr>
-<tr><td>Regionalflüge</td><td>Bangkok → Koh Samui</td><td><input data-cost="BKK-USM" type="number" min="0" step=".01" placeholder="Offen" aria-label="Kosten Bangkok Koh Samui"></td></tr>
-<tr><td>Regionaltransfer</td><td>Koh Samui → Phuket</td><td><input data-cost="USM-HKT" type="number" min="0" step=".01" placeholder="Offen" aria-label="Kosten Koh Samui Phuket"></td></tr>
-<tr><td>Regionalflüge</td><td>Phuket → Kuala Lumpur</td><td><input data-cost="HKT-KUL" type="number" min="0" step=".01" placeholder="Offen" aria-label="Kosten Phuket Kuala Lumpur"></td></tr>
-<tr><td>Weitere Kosten</td><td>Transfers, Essen, Aktivitäten und Sonstiges</td><td><input data-cost="Weitere" type="number" min="0" step=".01" placeholder="Offen" aria-label="Weitere Kosten"></td></tr>
-</tbody></table></div>
-<div class="split"><div class="stat"><small>Erfasste Gesamtkosten</small><strong class="money" id="total">CHF 1’388.49</strong><p class="note" id="costStatus">9 Kostenpositionen noch offen</p></div><div class="stat"><small>Rechnerisch pro Reisendem (3)</small><strong class="money" id="perPerson">CHF 462.83</strong><p class="note">Nur rechnerischer Durchschnitt, keine individuellen Ticketpreise</p></div></div>
-<div class="controls"><button id="export">Budget als JSON exportieren</button><button class="secondary" id="reset">Lokale Eingaben löschen</button></div><p class="note">Eingaben werden nur in diesem Browser gespeichert, nicht automatisch in GitHub synchronisiert. Für eine dauerhafte gemeinsame Übersicht müssen die bestätigten Beträge in der privaten GitHub-Kostenübersicht übernommen werden. Keine sensiblen Buchungsdaten eingeben.</p></section>
-<section class="panel"><h2>📋 Nächste Entscheidungen</h2><ul class="check"><li>Hotels und Zimmer für 2 Erwachsene und Kleinkind buchen</li><li>Regionale Flüge inklusive Aufgabegepäck vergleichen</li><li>Koh Samui beibehalten oder mehr Zeit auf Phuket verbringen?</li><li>Bangkok: BKK oder DMK für den Weiterflug?</li><li>Alle Transfers und Kinderbett-/Frühstücksoptionen klären</li></ul></section>
-<section class="panel"><h2>Datenschutz</h2><p class="muted">Diese Seite enthält keine Namen, Buchungsreferenzen oder Kontaktangaben. Private Buchungsdetails und die weiteren Reisedokumente bleiben ausserhalb der veröffentlichten Website im privaten Repository.</p></section>
-</main><footer>Thailand & Malaysia 2027 · Persönliche Reiseplanung · Keine Live-Flugdaten</footer>
-<script>
-const fields=[...document.querySelectorAll('[data-cost]')];
-const format=value=>'CHF '+value.toLocaleString('de-CH',{minimumFractionDigits:2,maximumFractionDigits:2});
-try{const saved=JSON.parse(localStorage.getItem('thailand2027-costs')||'{}');fields.forEach(f=>{if(Object.hasOwn(saved,f.dataset.cost))f.value=saved[f.dataset.cost]})}catch{}
-function update(){let total=1388.49,open=0;const values={};fields.forEach(f=>{if(f.value.trim()===''){open++;return}const n=Number(f.value);if(!Number.isFinite(n)||n<0){open++;return}total+=n;values[f.dataset.cost]=f.value});document.querySelector('#total').textContent=format(total);document.querySelector('#knownTop').textContent=format(total);document.querySelector('#perPerson').textContent=format(total/3);document.querySelector('#costStatus').textContent=open?open+' Kostenpositionen noch offen':'Alle Kostenpositionen erfasst';try{localStorage.setItem('thailand2027-costs',JSON.stringify(values))}catch{}}
-fields.forEach(f=>f.addEventListener('input',update));update();
-document.querySelector('#reset').addEventListener('click',()=>{if(confirm('Alle lokal eingegebenen Kosten löschen?')){fields.forEach(f=>f.value='');update()}});
-document.querySelector('#export').addEventListener('click',()=>{const costs=Object.fromEntries(fields.map(f=>[f.dataset.cost,f.value===''?null:Number(f.value)]));const payload={reise:'Thailand & Malaysia 2027',waehrung:'CHF',emirates:1388.49,kosten:costs};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='thailand-2027-budget.json';a.click();URL.revokeObjectURL(url)});
-</script></body></html>
+<header class="hero">
+  <div class="wrap">
+    <div class="topline"><div class="brand"><span class="brand-symbol">✈</span> TRAVEL JOURNAL <span class="small">/ 2027</span></div><span class="top-tag">🔒 Ohne persönliche Buchungsdaten</span></div>
+    <div class="hero-content"><span class="eyebrow">Südostasien · Reiseübersicht</span><h1>Vier Orte.<br><em>Eine grosse Reise.</em></h1><p>Von Bangkok über die Inseln bis Kuala Lumpur. Alle Flüge, Ideen, offenen Buchungen, Wetterdaten und Kosten an einem Ort.</p><div class="hero-chips"><span>📆 30. Jan – 16. Feb 2027</span><span>👨‍👩‍👧 2 Erwachsene + 1 Kleinkind</span><span>✈️ Emirates bestätigt</span></div></div>
+  </div>
+</header>
+<div class="nav-shell"><nav class="wrap tabs" role="tablist" aria-label="Reisebereiche">
+<button type="button" id="tab-overview" class="tab" role="tab" aria-selected="true" aria-controls="overview" data-tab="overview">🏡 Übersicht</button>
+<button type="button" id="tab-days" class="tab" role="tab" aria-selected="false" aria-controls="days" data-tab="days" tabindex="-1">🗓 Tagesplan</button>
+<button type="button" id="tab-bookings" class="tab" role="tab" aria-selected="false" aria-controls="bookings" data-tab="bookings" tabindex="-1">✈ Buchungen</button>
+<button type="button" id="tab-budget" class="tab" role="tab" aria-selected="false" aria-controls="budget" data-tab="budget" tabindex="-1">💰 Kosten</button>
+<button type="button" id="tab-weather" class="tab" role="tab" aria-selected="false" aria-controls="weather" data-tab="weather" tabindex="-1">☀ Wetter</button>
+<button type="button" id="tab-tasks" class="tab" role="tab" aria-selected="false" aria-controls="tasks" data-tab="tasks" tabindex="-1">✅ Checkliste</button>
+</nav></div>
+<main class="wrap content">
+  <section role="tabpanel" id="overview" aria-labelledby="tab-overview">
+    <div class="metric-grid">
+      <div class="metric"><span class="icon">🌴</span><span class="name">Aufenthalte</span><strong>4 Reiseziele</strong><span class="hint">16 Hotelnächte geplant</span></div>
+      <div class="metric"><span class="icon">✈️</span><span class="name">Internationale Flüge</span><strong>4 bestätigt</strong><span class="hint">Emirates Economy Saver</span></div>
+      <div class="metric"><span class="icon">💳</span><span class="name">Als bezahlt erfasst</span><strong id="overviewPaid">CHF 1’388.49</strong><span class="hint">Weitere Ausgaben lokal ergänzen</span></div>
+      <div class="metric"><span class="icon">📌</span><span class="name">Offene Aufgaben</span><strong id="overviewTasks">–</strong><span class="hint">Prioritäten in der Checkliste</span></div>
+    </div>
+    <div class="stack">
+      <div class="section-heading"><div><h2>Die Reise auf einen Blick</h2><p>Fest gebucht ist der internationale Hin- und Rückflug. Die Aufenthalte und regionalen Strecken sind noch Planung.</p></div><button type="button" class="btn secondary" data-go="days">Tagesplan ansehen ↗</button></div>
+      <div class="card"><div class="boxheading"><h3>Vier Stationen</h3><span class="status info">Variante 4–3–5–4</span></div><div class="dest-grid">
+        <div class="dest"><span class="flag">🇹🇭 🌇</span><h3>Bangkok</h3><div class="dates">31.01. – 04.02.</div><div class="duration">4 <span>Nächte</span></div><span class="status open">Hotel offen</span></div>
+        <div class="dest"><span class="flag">🇹🇭 🥥</span><h3>Koh Samui</h3><div class="dates">04.02. – 07.02.</div><div class="duration">3 <span>Nächte</span></div><span class="status open">Hotel offen</span></div>
+        <div class="dest"><span class="flag">🇹🇭 🌊</span><h3>Phuket</h3><div class="dates">07.02. – 12.02.</div><div class="duration">5 <span>Nächte</span></div><span class="status open">Hotel offen</span></div>
+        <div class="dest"><span class="flag">🇲🇾 🌆</span><h3>Kuala Lumpur</h3><div class="dates">12.02. – 16.02.</div><div class="duration">4 <span>Nächte</span></div><span class="status open">Hotel offen</span></div>
+      </div><div class="journey"><span>Genf</span><span class="arrow">→</span><span>Dubai</span><span class="arrow">→</span><span>Bangkok</span><span class="arrow">→</span><span>Samui</span><span class="arrow">→</span><span>Phuket</span><span class="arrow">→</span><span>Kuala Lumpur</span><span class="arrow">→</span><span>Zürich</span></div></div>
+      <div class="grid2">
+        <div class="card"><div class="boxheading"><h3>✈️ Fix gebuchte Flüge</h3><span class="status ok">4 bestätigt</span></div><div class="flight-row"><div class="flight-num">EK084</div><div class="split-label"><span class="flight-route">Genf → Dubai</span><span class="flight-date">Sa 30.01. → So 31.01.</span></div><span class="flight-time">20:40 → 06:05</span><span class="status ok">✓</span></div><div class="flight-row"><div class="flight-num">EK370</div><div class="split-label"><span class="flight-route">Dubai → Bangkok</span><span class="flight-date">So 31.01.</span></div><span class="flight-time">08:55 → 18:05</span><span class="status ok">✓</span></div><div class="flight-row"><div class="flight-num">EK345</div><div class="split-label"><span class="flight-route">Kuala Lumpur → Dubai</span><span class="flight-date">Di 16.02.</span></div><span class="flight-time">10:15 → 13:20</span><span class="status ok">✓</span></div><div class="flight-row"><div class="flight-num">EK085</div><div class="split-label"><span class="flight-route">Dubai → Zürich</span><span class="flight-date">Di 16.02.</span></div><span class="flight-time">15:55 → 19:50</span><span class="status ok">✓</span></div><p class="hintline">Alle Zeiten sind lokal. Umstieg in Dubai: 2 h 50 min hin, 2 h 35 min zurück.</p><button type="button" class="btn secondary" data-go="bookings">Buchungen öffnen</button></div>
+        <div class="stack">
+          <div class="card"><div class="boxheading"><h3>🎯 Das ist als Nächstes wichtig</h3><span class="status open">Offen</span></div><div id="overviewNext" class="checklist"></div><button type="button" class="btn secondary" style="margin-top:13px" data-go="tasks">Alle Aufgaben ansehen</button></div>
+          <div class="card"><h3>👶 Entspannt mit Kleinkind</h3><p class="muted small">Maximal ein grösseres Ziel pro Tag, Morgen für Ausflüge, Mittag für Schlaf oder Hotelpause. An Flug- und Transfertagen keine weiteren fixen Programmpunkte.</p><div class="alert">💡 Der Tagesplan ist ein flexibler Vorschlag – keine reservierten Aktivitäten.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section role="tabpanel" id="days" aria-labelledby="tab-days" hidden>
+    <div class="section-heading"><div><h2>Dein möglicher Tagesplan</h2><p>18 Reisetage inklusive An- und Rückflug. Bewusst locker geplant, mit genügend Zeit für Pausen.</p></div><div class="toolbar"><label class="small" for="dayFilter">Ort</label><select id="dayFilter"><option value="all">Alle Tage</option><option value="bangkok">Bangkok</option><option value="samui">Koh Samui</option><option value="phuket">Phuket</option><option value="kuala-lumpur">Kuala Lumpur</option><option value="reise">Reisetage</option></select><button class="btn ghost" type="button" id="printPlan">🖨 Drucken</button></div></div>
+    <div class="alert" style="margin-bottom:18px">☀️ Aktivitäten am besten morgens starten. Wetterhinweise sind historische Einordnungen, bis die echte Prognose für 2027 verfügbar ist. Individuelle Tagesnotizen bleiben nur in deinem Browser.</div>
+    <div id="dayList" class="day-list"></div>
+  </section>
+  <section role="tabpanel" id="bookings" aria-labelledby="tab-bookings" hidden>
+    <div class="section-heading"><div><h2>Flüge & Unterkünfte</h2><p>Bestätigte Emirates-Flüge und eine bearbeitbare Liste der noch offenen Buchungen.</p></div></div>
+    <div class="stack"><div class="card"><div class="boxheading"><h3>Emirates · fest gebucht</h3><span class="status ok">Bezahlt · CHF 1’388.49</span></div><div class="table-scroll"><table class="tbl"><thead><tr><th>Datum</th><th>Flug</th><th>Strecke</th><th>Abflug lokal</th><th>Ankunft lokal</th><th>Flugzeug</th></tr></thead><tbody><tr><td>Sa 30.01.</td><td><strong>EK084</strong></td><td>GVA → DXB</td><td>20:40</td><td>So 31.01., 06:05</td><td>B777-300ER</td></tr><tr><td>So 31.01.</td><td><strong>EK370</strong></td><td>DXB → BKK</td><td>08:55</td><td>18:05</td><td>B777-300ER</td></tr><tr><td>Di 16.02.</td><td><strong>EK345</strong></td><td>KUL → DXB</td><td>10:15</td><td>13:20</td><td>A350-900</td></tr><tr><td>Di 16.02.</td><td><strong>EK085</strong></td><td>DXB → ZRH</td><td>15:55</td><td>19:50</td><td>A380-800</td></tr></tbody></table></div><p class="hintline">Economy Saver · 2 Erwachsene und 1 Kleinkind · Buchung und Zahlungsbeleg sind bestätigt. Buchungsreferenz, Ticketnummern und Namen sind absichtlich nicht gespeichert. Freigepäck auf Originaltickets prüfen.</p></div>
+    <div class="card"><div class="boxheading"><h3>🏨 Hotels & regionale Verbindungen</h3><span class="status open">Status lokal bearbeiten</span></div><div class="table-scroll"><table class="tbl"><thead><tr><th>Wann</th><th>Buchung</th><th>Hotel / Verbindung</th><th>Status</th></tr></thead><tbody id="bookingsBody"></tbody></table></div><p class="hintline">Der Buchungsstatus und Hotelname werden nur in diesem Browser gespeichert. Keine Reservierungsnummern, Namen, Pass- oder Zahlungsdaten eingeben.</p></div>
+    <div class="alert warn">⚠️ Besonders wichtig: Der Emirates-Rückflug startet am <strong>16.02. um 10:15 in Kuala Lumpur</strong>. Den Flughafentransfer früh genug organisieren; am Rückflugtag keine weiteren Aktivitäten einplanen.</div>
+    </div>
+  </section>
+  <section role="tabpanel" id="budget" aria-labelledby="tab-budget" hidden>
+    <div class="section-heading"><div><h2>Kosten im Griff</h2><p>Budget und tatsächlich bezahlte Ausgaben separat erfassen. Alle Beträge in CHF und als Gesamtbeträge für die Reisegruppe.</p></div></div>
+    <div class="stack">
+      <div class="summary-split"><div class="totalbox"><small>💳 Als bezahlt erfasst</small><strong id="budgetPaid">CHF 1’388.49</strong><p>Enthält den bestätigten Emirates-Flug</p></div><div class="totalbox"><small>📊 Bekannter Planungsbetrag</small><strong id="budgetPlanned">CHF 1’388.49</strong><p>Nur bereits eingegebene Beträge</p></div><div class="totalbox"><small>👪 Bezahlt / 3 Reisende</small><strong id="budgetPerPerson">CHF 462.83</strong><p>Rechnerischer Durchschnitt; kein Ticketpreis pro Person</p></div></div>
+      <div class="card"><div class="boxheading"><h3>Ausgaben nach Kategorie</h3><span class="status info" id="budgetOpen">Offene Preise</span></div><div class="table-scroll"><table class="tbl"><thead><tr><th>Kategorie</th><th>Leistung</th><th class="right">Budget CHF</th><th class="right">Bezahlt CHF</th></tr></thead><tbody><tr><td>Internationale Flüge</td><td>Emirates für alle 3 Reisenden</td><td class="right"><strong>1’388.49</strong></td><td class="right"><strong>1’388.49</strong></td></tr></tbody><tbody id="costRows"></tbody></table></div><div class="divider"></div><div class="bar"><span id="costCoverage" style="width:0%"></span></div><p class="hintline" id="costHint">Fehlende Beträge bleiben offen – nicht als null Franken eingerechnet.</p></div>
+      <div class="card"><div class="boxheading"><h3>💾 Sicherung & Übernahme</h3><span class="status neutral">Nur dieses Gerät</span></div><p class="small muted">Änderungen werden automatisch lokal im Browser gespeichert. Bei einem anderen Gerät oder beim Löschen von Browserdaten gehen sie sonst verloren. Exportiere regelmässig die Daten als JSON und importiere sie auf dem anderen Gerät.</p><div class="toolbar"><button class="btn" type="button" id="exportData">⬇ Daten exportieren</button><button class="btn secondary" type="button" id="importTrigger">⬆ Daten importieren</button><input type="file" id="importFile" accept=".json,application/json" hidden><button class="btn danger" type="button" id="clearData">Lokale Eingaben löschen</button></div><p id="importResult" class="hintline" aria-live="polite"></p></div>
+      <div class="alert warn">💡 <strong>Wichtig:</strong> Ausgefüllte Felder bedeuten keine automatische Aktualisierung des GitHub-Repositories. Die öffentliche Website hat bewusst kein Benutzerkonto und kein Schreibrecht auf GitHub. Für langfristige Dokumentation Backup exportieren oder die privaten Markdown-Dateien in GitHub aktualisieren.</div>
+    </div>
+  </section>
+  <section role="tabpanel" id="weather" aria-labelledby="tab-weather" hidden>
+    <div class="section-heading"><div><h2>Wetter & Reisezeit</h2><p>Wetterdaten von Open-Meteo. Historische Beobachtungen, aktuelle Mess-/Modelldaten und Reiseprognosen sind klar getrennt.</p></div><button class="btn secondary" type="button" id="reloadWeather">↻ Aktualisieren</button></div>
+    <div class="stack">
+      <div class="weather-warn">🌤️ <strong>Keine erfundene Prognose:</strong> Verlässliche Vorhersagen für Januar/Februar 2027 sind erst kurz vor der Reise verfügbar (bis ungefähr 16 Tage). Bis dahin helfen historische Daten nur bei der Einschätzung – sie sagen das Wetter nicht voraus.</div>
+      <div class="card"><div class="boxheading"><h3>📅 Historisches Wetter in deiner Reisezeit</h3><span class="status info">Vergleich 2023–2026</span></div><div id="historicalWeather" class="weather-grid"><p class="muted small">Historische Daten werden geladen …</p></div><p class="hintline">Durchschnitt der Tageshöchst-/Tiefsttemperaturen und Anteil der Tage mit mindestens 1 mm Niederschlag, jeweils in den entsprechenden Reisedaten früherer Jahre. Das sind keine Prognosen für 2027.</p></div>
+      <div class="card"><div class="boxheading"><h3>🔮 Prognose für deine Reisetage</h3><span class="status open">Erst kurz vor Abreise</span></div><div id="travelWeather" class="small muted">Es werden keine langfristigen Prognosen erfunden.</div></div>
+      <div class="card"><div class="boxheading"><h3>📡 Aktuelles Wetter an den Reisezielen</h3><span class="status neutral">Nicht das Reisewetter</span></div><div id="currentWeather" class="weather-grid"><p class="muted small">Live-Daten werden geladen …</p></div><p class="hintline">Diese Daten beziehen sich auf die aktuellen lokalen Wetterverhältnisse, nicht auf Januar/Februar 2027. Eine automatische Aktualisierung erfolgt beim Öffnen der Wetteransicht oder über den Button.</p></div>
+      <p class="footnote">Daten: <a href="https://open-meteo.com/en/docs" target="_blank" rel="noopener noreferrer">Open-Meteo Forecast API</a> und <a href="https://open-meteo.com/en/docs/historical-weather-api" target="_blank" rel="noopener noreferrer">Historical Weather API</a>. Internetverbindung erforderlich; bei Ausfall bleiben die Angaben als nicht verfügbar markiert.</p>
+    </div>
+  </section>
+  <section role="tabpanel" id="tasks" aria-labelledby="tab-tasks" hidden>
+    <div class="section-heading"><div><h2>Alles vor der Abreise</h2><p>Praktische Vorbereitung statt nur Sehenswürdigkeiten. Hake ab, was du erledigt hast.</p></div></div>
+    <div class="grid2 equal"><div class="card"><div class="boxheading"><h3>✅ Checkliste</h3><span class="status info" id="taskProgress">0 erledigt</span></div><div class="bar"><span id="taskProgressBar"></span></div><div id="taskList" class="checklist" style="margin-top:15px"></div></div>
+      <div class="stack"><div class="card"><h3>📝 Allgemeine Reise-Notizen</h3><label class="small muted" for="generalNotes">Nur nicht sensible Informationen notieren</label><textarea id="generalNotes" rows="8" placeholder="Beispiele: Kinderwagen mitnehmen, Zimmer mit Babybett, Reiseapotheke prüfen …"></textarea><p class="hintline">Speicherung ausschliesslich im Browser. Keine Passnummern, Reservierungsnummern, Kontaktdaten oder Zahlungsinformationen eingeben.</p></div><div class="card"><h3>🔍 Was oft vergessen geht</h3><ul class="small muted" style="line-height:1.9;padding-left:20px"><li>Regionale Flüge: Anzahl Gepäckstücke, Freigepäck und Kleinkind-Regeln prüfen.</li><li>Babybett / Kinderwagen / Klimaanlage / Waschmöglichkeiten in Hotels prüfen.</li><li>Beim Wechsel Koh Samui → Phuket die tatsächliche Tür-zu-Tür-Reisezeit vergleichen.</li><li>Einreise- und Gesundheitsanforderungen kurz vor Abreise anhand offizieller Quellen prüfen.</li><li>Flugpläne und Termine rechtzeitig erneut bestätigen; keine Live-Verfügbarkeitsanzeige.</li></ul></div></div>
+    </div>
+  </section>
+</main>
+<footer class="footer wrap">Thailand & Malaysia 2027 · Vorschlagsplanung · Keine Buchungsnummern oder Namen · Stand der Reisedaten: Dezember 2026</footer>
+<script src="./app.js" defer></script>
+</body>
+</html>
