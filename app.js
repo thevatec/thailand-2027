@@ -29,7 +29,6 @@ const DAYS = [
 
 const BOOKING_ROWS = [
 {id:"hotel-bkk-extra",date:"04.02.–05.02.",label:"Bangkok · zusätzliche Nacht (Preis bekannt)",placeholder:"Bestätigung der 5. Nacht offen",seed:"Jasmine Grande Residence Suite · 5 Nächte gebucht",defaultStatus:"Gebucht",confirmed:true},
-{id:"hotel-hkt",date:"05.02.–11.02.",label:"Wyndham Garden Phuket Kamala · 6 Nächte",placeholder:"Hotelname",seed:"Suite · King-Bett und Schlafsofa · Poolzugang",defaultStatus:"Gebucht",confirmed:true},
 {id:"hotel-kul",date:"11.02.–16.02.",label:"Hotel · Kuala Lumpur (5 Nächte)",placeholder:"Hotelname"},
 {id:"flight-bkk-hkt",date:"05.02.",label:"FD3023 · Bangkok DMK → Phuket HKT",placeholder:"Flugnummer / Airline",seed:"Thai AirAsia · 17:10–18:35 · Direkt",defaultStatus:"Gebucht",confirmed:true},
 {id:"flight-hkt-kul",date:"11.02.",label:"AK819 · Phuket HKT → Kuala Lumpur KUL",placeholder:"Flugnummer / Airline",seed:"AirAsia · 08:15–10:50 · Direkt",defaultStatus:"Gebucht",confirmed:true},
