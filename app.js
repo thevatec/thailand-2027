@@ -42,7 +42,6 @@ const BOOKING_ROWS = [
 
 const COST_ITEMS = [
 {id:"bkk-extra",group:"Hotels",name:"Bangkok · 5. Nacht gebucht (Mehrpreis CHF 67.46, Zahlung noch unbestätigt)"},
-{id:"hkt",group:"Hotels",name:"Wyndham Garden Phuket Kamala · 6 Nächte · gebucht, Zahlung offen"},
 {id:"kul",group:"Hotels",name:"Kuala Lumpur · 5 Nächte"},
 {id:"asia-pair",group:"Regionalflüge",name:"AirAsia FD3023 + AK819 zusammen · Buchung bestätigt, Zahlung noch unbestätigt"},
 {id:"ground",group:"Transfers",name:"Flughafen- & Hoteltransfers"},
@@ -57,7 +56,7 @@ const TASKS = [
 {id:"bkk-hkt",text:"AirAsia FD3023 vom 05.02.: Check-in, Gepäck und Kinderwagen klären",priority:true},
 {id:"hkt-kul",text:"AirAsia AK819 vom 11.02.: frühen Transfer und Check-in organisieren",priority:true},
 {id:"hotels",text:"Hotel Kuala Lumpur für 5 Nächte buchen",priority:true},
-{id:"phuket-payment",text:"Wyndham Garden Phuket Kamala: Zahlung CHF 1’237.15 und Stornierungsbedingungen prüfen"},
+{id:"phuket-payment",text:"Wyndham Garden Phuket Kamala: Stornierungsbedingungen, Babybett, Frühstück und Kinderbelegung prüfen"},
 {id:"children",text:"Babybett, Kinderstuhl, Verpflegung und Kinderwagen pro Hotel klären"},
 {id:"transfers",text:"Flughafentransfers und Kindersitz-Optionen abklären"},
 {id:"departure",text:"Frühen KUL-Transfer für den 16.02. sicherstellen",priority:true},
@@ -75,7 +74,7 @@ const BANGKOK_FIVE_NIGHT_QUOTE=337.30;
 const BANGKOK_EXTRA_NIGHT_QUOTE=67.46;
 const AIRASIA_BOTH_FLIGHTS_QUOTE=407.95;
 const PHUKET_HOTEL_BOOKED_PRICE=1237.15;
-const CONFIRMED_FIXED_COSTS=EUROPE_FLIGHT_COST+BANGKOK_HOTEL_COST;
+const CONFIRMED_FIXED_COSTS=EUROPE_FLIGHT_COST+BANGKOK_HOTEL_COST+PHUKET_HOTEL_BOOKED_PRICE;
 const STORAGE_KEY="thailand2027-dashboard-v2";
 const oldCostNames={Phuket:"hkt","Kuala Lumpur":"kul","BKK-HKT":"bkk-hkt","HKT-KUL":"hkt-kul",Weitere:"other"};
 const WEATHER_CODE={0:["☀️","Sonnig"],1:["🌤️","Überwiegend klar"],2:["⛅","Teilweise bewölkt"],3:["☁️","Bewölkt"],45:["🌫️","Neblig"],48:["🌫️","Nebel"],51:["🌦️","Leichter Nieselregen"],53:["🌦️","Nieselregen"],55:["🌧️","Stärkerer Nieselregen"],61:["🌧️","Leichter Regen"],63:["🌧️","Regen"],65:["🌧️","Starker Regen"],80:["🌦️","Regenschauer"],81:["🌧️","Schauer"],82:["⛈️","Starke Schauer"],95:["⛈️","Gewitter"],96:["⛈️","Gewitter"],99:["⛈️","Gewitter"]};
@@ -108,7 +107,6 @@ function sanitise(source){
     result.costs[item.id]={planned:decimal(src.planned),paid:decimal(src.paid)};
     if(item.id==="bkk-extra"&&result.costs[item.id].planned===null)result.costs[item.id].planned=BANGKOK_EXTRA_NIGHT_QUOTE;
     if(item.id==="asia-pair"&&result.costs[item.id].planned===null)result.costs[item.id].planned=AIRASIA_BOTH_FLIGHTS_QUOTE;
-    if(item.id==="hkt")result.costs[item.id].planned=PHUKET_HOTEL_BOOKED_PRICE;
   }
   const allowed=["Offen","Angefragt","Bestätigung ausstehend","Reserviert","Gebucht","Bezahlt"];
   for(const item of BOOKING_ROWS){
