@@ -8,12 +8,12 @@
 
 | Ort | Anreise / Check-in | Abreise / Check-out | Nächte | Status |
 |---|---|---|---:|---|
-| Bangkok | 31.01.2027 | 05.02.2027 | **5** | 4 Nächte Jasmine bezahlt; Zusatznacht 04.–05.02. offen |
+| Bangkok | 31.01.2027 | 05.02.2027 | **5** | 4 Nächte bezahlt; Preis für 5 Nächte CHF 337.30, Verlängerung/Zahlung offen |
 | Phuket | 05.02.2027 | 11.02.2027 | **6** | Hotel und Anreise offen |
 | Kuala Lumpur | 11.02.2027 | 16.02.2027 | **5** | Hotel und Anreise offen |
 | **Total** | | | **16** | |
 
-**Achtung:** Die bezahlte Jasmine Grande Residence Suite ist **vom 31.01. bis 04.02.2027** reserviert. Die neue fünfte Nacht **04.–05.02.2027 ist nicht gebucht**. Reservierung verlängern oder separate Unterkunft buchen. Die bestätigte Hotelbuchung wird nicht als automatisch verlängert dargestellt.
+**Neuer Preis für die gewünschte Verlängerung:** 5 × CHF 57.32 = CHF 286.60, Steuern CHF 50.70, **total CHF 337.30**. Das sind **CHF 67.46** mehr als die bisher bestätigte und bezahlte Buchung für vier Nächte (CHF 269.84). Aus der Preisaufstellung allein ist nicht ersichtlich, ob die Verlängerung bis **05.02.2027** verbindlich gebucht und bezahlt wurde. Deshalb sind diese zwei Punkte noch offen.
 
 ## Internationale Emirates-Flüge – bestätigt
 
@@ -40,8 +40,9 @@ Es sind **noch keine konkreten regionalen Flüge gebucht**. Flugzeiten, Gepäckr
 | Emirates, 3 Reisende | 1’388.49 |
 | Jasmine Grande Residence Suite, 31.01.–04.02. (4 Nächte) | 269.84 |
 | **Bereits bezahlt** | **1’658.33** |
+| **Bekannte Beträge inklusive 5. Bangkok-Nacht (noch nicht bezahlt bestätigt)** | **1’725.79** |
 
-Noch nicht inbegriffen: zusätzliche Bangkok-Nacht, Hotels Phuket und Kuala Lumpur, regionale Flüge, Transfers, Verpflegung und Aktivitäten.
+Im Planungsbetrag enthalten: zusätzliche Bangkok-Nacht CHF 67.46 (Zahlung nicht bestätigt). Noch nicht beziffert: Hotels Phuket und Kuala Lumpur, regionale Flüge, Transfers, Verpflegung und Aktivitäten.
 
 ## Website und Dokumentation
 
