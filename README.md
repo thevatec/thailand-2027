@@ -10,7 +10,7 @@
 |---|---|---|---:|---|
 | Bangkok | 31.01.2027 | 05.02.2027 | 5 | **Jasmine Grande Residence Suite: bestätigt** · Preis CHF 337.30 |
 | Phuket | 05.02.2027 | 11.02.2027 | 6 | **Wyndham Garden Phuket Kamala gebucht und bezahlt** · CHF 1’237.15 |
-| Kuala Lumpur | 11.02.2027 | 16.02.2027 | 5 | Hotel offen |
+| Kuala Lumpur | 11.02.2027 | 16.02.2027 | 5 | **DoubleTree by Hilton Kuala Lumpur** · Angebot CHF 510 inkl. Frühstück · **noch nicht gebucht** |
 
 ## Flüge
 
@@ -37,13 +37,16 @@ Die beiden AirAsia-Flüge sind laut aktualisierter Buchungsübersicht **Confirme
 | AirAsia FD3023 + AK819 zusammen | 407.95 | Bestätigt, Zahlung noch zu prüfen |
 | Wyndham Garden Phuket Kamala, Suite mit Poolzugang, 6 Nächte | 1’237.15 | **Gebucht und bezahlt** |
 | **Nachgewiesen bezahlt** | **2’895.48** | |
-| **Bekannte Gesamtkosten / Planungsbetrag** | **3’370.89** | Ohne noch unbekannte Ausgaben |
+| DoubleTree by Hilton Kuala Lumpur · 5 Nächte inkl. Frühstück (nur Angebot) | 510.00 | **Nicht gebucht / nicht bezahlt** |
+| **Bekannte Kosten und Hotelangebot zusammen** | **3’880.89** | Noch kein vollständiges Reisebudget |
 
 **Bangkok-Gesamtpreis für 5 Nächte:** 5 × CHF 57.32 = CHF 286.60 plus CHF 50.70 Steuern, **CHF 337.30**. Der Aufenthalt für alle fünf Nächte ist laut Nutzerangabe gebucht. Ob die zusätzlichen CHF 67.46 bereits bezahlt sind, ist noch nicht bestätigt.
 
 Das Hotel in Phuket ist für 05.02.–11.02.2027 bestätigt: **Wyndham Garden Phuket Kamala**, 188 Moo 3, Kamala, Phuket 83150, Thailand. Eine Suite mit **1 King-Bett, Schlafsofa und Poolzugang**, insgesamt CHF 1’237.15 (Zimmer CHF 1’042.25, Steuern CHF 194.90). Die Zahlung von CHF 1’237.15 wurde vom Nutzer ausdrücklich bestätigt.
 
-Noch offen sind das Hotel in Kuala Lumpur, Transfers, Essen, Aktivitäten und eventuelle Zusatzkosten für Gepäck.
+Für **Kuala Lumpur (11.–16.02.2027)** liegt ein Angebot über **CHF 510.00 für fünf Nächte inklusive Frühstück** im **DoubleTree by Hilton Kuala Lumpur**, The Intermark, 348 Jalan Tun Razak, 50400 Kuala Lumpur, vor. **Noch keine Buchung.** Zimmerkategorie, Belegung für 2 Erwachsene und Kleinkind, Gebühren sowie Stornierungsbedingungen noch prüfen.
+
+Noch offen sind die tatsächliche Hotelbuchung in Kuala Lumpur, Transfers, Essen, Aktivitäten und eventuelle Zusatzkosten für Gepäck.
 
 ## Website & Datenschutz
 
