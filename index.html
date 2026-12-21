@@ -16,7 +16,7 @@ body{min-height:100svh;margin:0;display:grid;place-items:center;padding:22px;bac
 h1{font-size:clamp(1.8rem,5vw,2.3rem);letter-spacing:-.04em;line-height:1.17;margin:10px 0}
 p{color:#687c80;font-size:.92rem;line-height:1.6;margin:0 0 25px}
 label{display:block;color:#29484f;font-weight:700;font-size:.87rem;margin-bottom:9px}
-input{width:100%;height:50px;border:1px solid #c4d7d0;border-radius:11px;padding:0 14px;font:inherit;outline:none;letter-spacing:.08em}
+input{width:100%;min-height:52px;border:1px solid #c4d7d0;border-radius:11px;padding:0 14px;font:inherit;font-size:16px;outline:none;letter-spacing:.08em}
 input:focus{border-color:#0a846f;box-shadow:0 0 0 3px #a3e9cf60}
 button{margin-top:14px;width:100%;height:50px;background:#087b70;border:0;color:white;border-radius:11px;font-weight:800;font-size:.96rem;cursor:pointer}
 button:hover{background:#046b60}button:disabled{opacity:.7;cursor:wait}
@@ -34,27 +34,44 @@ button:hover{background:#046b60}button:disabled{opacity:.7;cursor:wait}
 <p>Diese Reiseübersicht ist verschlüsselt. Gib deinen Zugangscode ein, um die Informationen anzuzeigen.</p>
 <form id="unlock">
 <label for="passcode">Zugangscode</label>
-<input id="passcode" type="password" placeholder="Code eingeben" required autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="100" autofocus>
+<input id="passcode" type="password" placeholder="Code eingeben" required autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="100" enterkeyhint="go">
 <button id="submit" type="submit">🔓 Reiseübersicht öffnen</button>
 <p id="status" role="status" aria-live="polite"></p>
 </form>
-<div class="bottom">Der Code wird nicht gespeichert. Bei jedem Neuladen wird die Übersicht erneut gesperrt.</div>
+<div class="bottom">Nach erfolgreicher Eingabe bleibt der Code <strong>6 Stunden auf diesem Gerät</strong> gespeichert. Danach ist eine erneute Eingabe nötig. Auf gemeinsam genutzten Geräten nicht verwenden.</div>
 </main>
 <script>
 "use strict";
+const ACCESS_KEY="thailand2027-access-v1";
+const ACCESS_DURATION_MS=6*60*60*1000;
 const form=document.querySelector("#unlock");
 const input=document.querySelector("#passcode");
 const button=document.querySelector("#submit");
 const status=document.querySelector("#status");
+
 function fromBase64(value){
   return Uint8Array.from(atob(value),character=>character.charCodeAt(0));
 }
-form.addEventListener("submit",async event=>{
-  event.preventDefault();
-  const passcode=input.value;
+function forgetSavedCode(){
+  try{localStorage.removeItem(ACCESS_KEY)}catch(error){}
+}
+function readSavedCode(){
+  try{
+    const raw=localStorage.getItem(ACCESS_KEY);
+    if(!raw)return null;
+    const saved=JSON.parse(raw);
+    if(typeof saved.code==="string"&&saved.code.length>0&&Number.isFinite(saved.expiresAt)&&saved.expiresAt>Date.now()&&saved.expiresAt<=Date.now()+ACCESS_DURATION_MS)return saved;
+  }catch(error){}
+  forgetSavedCode();
+  return null;
+}
+function saveCode(code){
+  try{localStorage.setItem(ACCESS_KEY,JSON.stringify({code,expiresAt:Date.now()+ACCESS_DURATION_MS}))}catch(error){}
+}
+async function unlock(passcode,fromStorage=false){
   if(!passcode)return;
   status.className="info";
-  status.textContent="Reiseübersicht wird entschlüsselt …";
+  status.textContent=fromStorage?"Gespeicherten Zugang prüfen …":"Reiseübersicht wird entschlüsselt …";
   button.disabled=true;
   try{
     if(!globalThis.crypto?.subtle)throw new Error("Diese Browserversion unterstützt die Verschlüsselung nicht.");
@@ -69,21 +86,31 @@ form.addEventListener("submit",async event=>{
     try{
       plain=await crypto.subtle.decrypt({name:"AES-GCM",iv:fromBase64(payload.iv)},key,fromBase64(payload.data));
     }catch(error){
-      throw new Error("Code nicht korrekt. Bitte erneut versuchen.");
+      throw new Error(fromStorage?"Gespeicherter Zugang ungültig. Bitte den Code erneut eingeben.":"Code nicht korrekt. Bitte erneut versuchen.");
     }
-    const html=new TextDecoder().decode(plain);
+    const decodedHtml=new TextDecoder().decode(plain);
+    if(!fromStorage)saveCode(passcode);
     input.value="";
     document.open();
-    document.write(html);
+    document.write(decodedHtml);
     document.close();
   }catch(error){
+    if(fromStorage)forgetSavedCode();
     status.className="";
     status.textContent=error.message||"Die Reiseübersicht konnte nicht geöffnet werden.";
     button.disabled=false;
-    input.focus();
-    input.select();
+    if(!fromStorage){
+      input.focus();
+      input.select();
+    }
   }
+}
+form.addEventListener("submit",event=>{
+  event.preventDefault();
+  unlock(input.value);
 });
+const saved=readSavedCode();
+if(saved)unlock(saved.code,true);
 </script>
 </body>
 </html>
