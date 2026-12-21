@@ -12,11 +12,15 @@ Beträge in **CHF** für 2 Erwachsene und 1 Kleinkind. Offene Preise sind bewuss
 
 Aufschlüsselung Hotel Bangkok: CHF 57.32 × 4 = CHF 229.28 zuzüglich CHF 40.56 Steuern, total **CHF 269.84**.
 
+## Aktualisierter Preis für 5 Bangkok-Nächte
+
+Neue Preisaufstellung: CHF 57.32 × 5 = CHF **286.60**, plus CHF **50.70** Steuern = **CHF 337.30**. Bisher nachgewiesen bezahlt: **CHF 269.84** für 4 Nächte. **Differenz: CHF 67.46**. Die neue Preisaufstellung belegt noch nicht, dass die Verlängerung oder die zusätzliche Zahlung bereits erfolgt ist.
+
 ## Noch offene Buchungen und geplante Ausgaben
 
 | Kategorie | Leistung | Budget CHF | Bezahlt CHF | Status |
 |---|---|---:|---:|---|
-| Hotel | **Bangkok, zusätzliche Nacht 04.–05.02.** | — | — | **Nicht gebucht** |
+| Hotel | **Bangkok, zusätzliche Nacht 04.–05.02.** | **67.46** | — | **Preis bekannt; Buchung und Zahlung noch zu bestätigen** |
 | Hotel | Phuket, **6 Nächte**, 05.–11.02. | — | — | Offen |
 | Hotel | Kuala Lumpur, **5 Nächte**, 11.–16.02. | — | — | Offen |
 | Regionalflug | Bangkok → Phuket, **05.02.** | — | — | Offen |
@@ -30,7 +34,9 @@ Aufschlüsselung Hotel Bangkok: CHF 57.32 × 4 = CHF 229.28 zuzüglich CHF 40.56
 
 - **Bestätigte Gesamtausgaben:** CHF **1’658.33**.
 - **Rechnerischer Durchschnitt pro Reisendem:** CHF **552.78** (keine tatsächliche Aufteilung nach Ticket/Person).
-- **Offene Beträge:** zusätzliche Bangkok-Nacht, Phuket und Kuala Lumpur, zwei innerasiatische Flüge, Transfers und Lebenshaltung/Aktivitäten.
+- **Bekannter Planungsbetrag inkl. zusätzlicher Bangkok-Nacht:** CHF **1’725.79**.
+- **Offene Zahlung:** CHF **67.46** für die fünfte Bangkok-Nacht, sofern die Umbuchung entsprechend bestätigt wird.
+- **Noch unbekannte Beträge:** Phuket und Kuala Lumpur, zwei innerasiatische Flüge, Transfers und Lebenshaltung/Aktivitäten.
 - **Gesamtreisekosten:** wegen der noch offenen Positionen nicht bestimmbar.
 
 Buchungen bitte mit Gesamtpreis, Währung, Datum und Zahlungsstatus erfassen. Fremdwährungen nicht ohne belegten Umrechnungskurs oder effektive CHF-Belastung zu den bestätigten CHF-Kosten addieren.
