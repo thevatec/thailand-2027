@@ -12,7 +12,7 @@ const DAYS = [
   {date:"2027-02-01",city:"Bangkok",area:"bangkok",title:"Sanft in Bangkok starten",morning:"Gemütlicher Spaziergang im Benjakitti Park, möglichst vor der Mittagshitze.",afternoon:"Hotelpause, Mittagsschlaf und Pool.",evening:"Optional ICONSIAM oder kurzer Spaziergang in der Umgebung.",tip:"Ersten vollen Tag bewusst locker halten.",map:"Benjakitti Park Bangkok"},
   {date:"2027-02-02",city:"Bangkok",area:"bangkok",title:"Tempel & Fluss erleben",morning:"Früh Wat Pho oder Wat Arun besuchen; nur einen Tempel als Hauptziel wählen.",afternoon:"Mittagspause im Hotel.",evening:"Kurze Bootsfahrt auf dem Chao Phraya nur wenn es für das Kind passt.",tip:"Religiöse Stätten erfordern passende Kleidung; Öffnungszeiten prüfen.",map:"Wat Pho Bangkok"},
   {"date":"2027-02-03","city":"Bangkok","area":"bangkok","title":"Grüne Oase oder Aquarium","morning":"Lumphini Park für einen entspannten Spaziergang.","afternoon":"Optional SEA LIFE Bangkok als Regenalternative, danach Hotelpause.","evening":"Gemütlicher Abend ohne Packstress.","tip":"Weiterreise erst am 05.02.","map":"Lumphini Park Bangkok"},
-  {"date":"2027-02-04","city":"Bangkok","area":"bangkok","title":"Zusätzlicher Bangkok-Tag","morning":"Chinatown oder Spaziergang am Chao Phraya.","afternoon":"Hotelpause und freie Zeit.","evening":"Für den Flug nach Phuket am Folgetag packen.","tip":"ACHTUNG: Zusatznacht 04.–05.02. noch nicht gebucht. Die bezahlte Jasmine-Buchung endet 04.02.","map":"Chinatown Bangkok"},
+  {"date":"2027-02-04","city":"Bangkok","area":"bangkok","title":"Zusätzlicher Bangkok-Tag","morning":"Chinatown oder Spaziergang am Chao Phraya.","afternoon":"Hotelpause und freie Zeit.","evening":"Für den Flug nach Phuket am Folgetag packen.","tip":"Preis für 5 Nächte liegt vor (CHF 337.30). Die Verlängerung und Zahlung der 5. Nacht sind noch nicht ausdrücklich bestätigt.","map":"Chinatown Bangkok"},
   {"date":"2027-02-05","city":"Phuket","area":"phuket","travel":true,"title":"Bangkok → Phuket","morning":"Hotel-Checkout, Flughafenfahrt und Flug nach Phuket (offen).","afternoon":"HKT-Ankunft, Transfer und Hotel-Check-in.","evening":"Entspannt essen, ausruhen.","tip":"BKK oder DMK anhand des ausgewählten Fluges wählen."},
   {"date":"2027-02-06","city":"Phuket","area":"phuket","title":"Ankommen am Meer","morning":"Kata Beach oder Strand beim Hotel.","afternoon":"Mittagsschlaf und Pool.","evening":"Kurzer Abendspaziergang.","tip":"Badebedingungen vor Ort prüfen.","map":"Kata Beach Phuket"},
   {"date":"2027-02-07","city":"Phuket","area":"phuket","title":"Entspannter Strandtag","morning":"Karon Beach oder naher ruhiger Strand.","afternoon":"Pool und Mittagspause.","evening":"Gemütlicher Abend.","tip":"Mit Kind kurze Wege bevorzugen.","map":"Karon Beach Phuket"},
@@ -28,7 +28,7 @@ const DAYS = [
 ];
 
 const BOOKING_ROWS = [
-{id:"hotel-bkk-extra",date:"04.02.–05.02.",label:"Bangkok · zusätzliche Nacht",placeholder:"Jasmine verlängern oder Hotel wählen"},
+{id:"hotel-bkk-extra",date:"04.02.–05.02.",label:"Bangkok · zusätzliche Nacht (Preis bekannt)",placeholder:"Bestätigung der 5. Nacht offen",seed:"Jasmine Grande Residence Suite · Verlängerung offen"},
 {id:"hotel-hkt",date:"05.02.–11.02.",label:"Hotel · Phuket (6 Nächte)",placeholder:"Hotelname"},
 {id:"hotel-kul",date:"11.02.–16.02.",label:"Hotel · Kuala Lumpur (5 Nächte)",placeholder:"Hotelname"},
 {id:"flight-bkk-hkt",date:"05.02.",label:"Bangkok → Phuket",placeholder:"Flugnummer / Airline"},
@@ -42,7 +42,7 @@ const BOOKING_ROWS = [
 ];
 
 const COST_ITEMS = [
-{id:"bkk-extra",group:"Hotels",name:"Bangkok · zusätzliche Nacht 04.–05.02."},
+{id:"bkk-extra",group:"Hotels",name:"Bangkok · 5. Nacht (Preisunterschied CHF 67.46, Zahlung offen)"},
 {id:"hkt",group:"Hotels",name:"Phuket · 6 Nächte"},
 {id:"kul",group:"Hotels",name:"Kuala Lumpur · 5 Nächte"},
 {id:"bkk-hkt",group:"Regionalflüge",name:"Bangkok → Phuket, 05.02."},
@@ -55,7 +55,7 @@ const COST_ITEMS = [
 
 const TASKS = [
 {id:"baggage",text:"Emirates-Freigepäck und Kleinkind-Regeln prüfen",priority:true},
-{id:"bkk-extra",text:"Bangkok-Nacht 04.–05.02. buchen oder Jasmine-Reservierung verlängern",priority:true},
+{id:"bkk-extra",text:"Jasmine-Verlängerung auf 5 Nächte und Zahlung bestätigen (neuer Gesamtpreis CHF 337.30)",priority:true},
 {id:"bkk-hkt",text:"Direktflug Bangkok → Phuket am 05.02. buchen",priority:true},
 {id:"hkt-kul",text:"Direktflug Phuket → Kuala Lumpur am 11.02. buchen",priority:true},
 {id:"hotels",text:"Hotel Phuket für 6 Nächte und Kuala Lumpur für 5 Nächte buchen",priority:true},
@@ -72,6 +72,8 @@ const TASKS = [
 
 const EUROPE_FLIGHT_COST=1388.49;
 const BANGKOK_HOTEL_COST=269.84;
+const BANGKOK_FIVE_NIGHT_QUOTE=337.30;
+const BANGKOK_EXTRA_NIGHT_QUOTE=67.46;
 const CONFIRMED_FIXED_COSTS=EUROPE_FLIGHT_COST+BANGKOK_HOTEL_COST;
 const STORAGE_KEY="thailand2027-dashboard-v2";
 const oldCostNames={Phuket:"hkt","Kuala Lumpur":"kul","BKK-HKT":"bkk-hkt","HKT-KUL":"hkt-kul",Weitere:"other"};
@@ -103,6 +105,7 @@ function sanitise(source){
   for(const item of COST_ITEMS){
     const src=source.costs?.[item.id]||{};
     result.costs[item.id]={planned:decimal(src.planned),paid:decimal(src.paid)};
+    if(item.id==="bkk-extra"&&result.costs[item.id].planned===null)result.costs[item.id].planned=BANGKOK_EXTRA_NIGHT_QUOTE;
   }
   const allowed=["Offen","Angefragt","Reserviert","Gebucht","Bezahlt"];
   for(const item of BOOKING_ROWS){
