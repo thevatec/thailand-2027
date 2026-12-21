@@ -49,8 +49,8 @@ const COST_ITEMS = [
 
 const TASKS = [
 {id:"baggage",text:"Emirates-Freigepäck und Kleinkind-Regeln prüfen",priority:true},
-{id:"bkk-hkt",text:"AirAsia FD3023 vom 05.02.: Check-in, Gepäck und Kinderwagen klären",priority:true},
-{id:"hkt-kul",text:"AirAsia AK819 vom 11.02.: frühen Transfer und Check-in organisieren",priority:true},
+{id:"bkk-hkt",text:"AirAsia FD3023 vom 05.02.: Check-in und Kinderwagen-/Kleinkind-Regeln klären (2 × 25 kg Aufgabegepäck bereits gebucht)",priority:true},
+{id:"hkt-kul",text:"AirAsia AK819 vom 11.02.: frühen Transfer und Check-in organisieren (2 × 25 kg Aufgabegepäck gebucht)",priority:true},
 {id:"hotel-kul-details",text:"Dorsett Kuala Lumpur: Standardzimmer-Bettenaufteilung, Babybett und Frühstück klären"},
 {id:"phuket-payment",text:"Wyndham Garden Phuket Kamala: Stornierungsbedingungen, Babybett, Frühstück und Kinderbelegung prüfen"},
 {id:"children",text:"Babybett, Kinderstuhl, Verpflegung und Kinderwagen pro Hotel klären"},
