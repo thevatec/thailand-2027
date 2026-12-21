@@ -170,7 +170,7 @@ function renderDays(){
 function renderBookings(){
   const html=BOOKING_ROWS.map(function(item){
     const s=state.bookings[item.id]||{name:item.seed||"",status:item.defaultStatus||"Offen"};
-    return '<tr><td>'+safeText(item.date)+'</td><td><strong>'+safeText(item.label)+'</strong></td><td><input class="field book" type="text" data-book-name="'+safeText(item.id)+'" maxlength="180" placeholder="'+safeText(item.placeholder)+'" value="'+safeText(s.name)+'" aria-label="Name '+safeText(item.label)+'"></td><td><select class="booking-status" data-book-status="'+safeText(item.id)+'" aria-label="Status '+safeText(item.label)+'">'+["Offen","Angefragt","Bestätigung ausstehend","Reserviert","Gebucht","Bezahlt"].map(function(opt){return '<option value="'+opt+'"'+(opt===s.status?" selected":"")+'>'+opt+'</option>'}).join("")+'</select></td></tr>';
+    return '<tr><td>'+safeText(item.date)+'</td><td><strong>'+safeText(item.label)+'</strong></td><td><input class="field book" type="text" data-book-name="'+safeText(item.id)+'" maxlength="180" placeholder="'+safeText(item.placeholder)+'" value="'+safeText(s.name)+'" '+(item.paid?'readonly title="Gebucht und bezahlt" ':'')+'aria-label="Name '+safeText(item.label)+'"></td><td><select class="booking-status" data-book-status="'+safeText(item.id)+'" '+(item.paid?'disabled title="Gebucht und bezahlt" ':'')+'aria-label="Status '+safeText(item.label)+'">'+["Offen","Angefragt","Bestätigung ausstehend","Reserviert","Gebucht","Bezahlt"].map(function(opt){return '<option value="'+opt+'"'+(opt===s.status?" selected":"")+'>'+opt+'</option>'}).join("")+'</select></td></tr>';
   }).join("");
   document.querySelector("#bookingsBody").innerHTML=html;
 }
