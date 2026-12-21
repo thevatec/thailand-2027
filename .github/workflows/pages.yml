@@ -1,4 +1,4 @@
-name: Deploy GitHub Pages
+name: Deploy protected GitHub Pages
 on:
   push:
     branches: [main]
@@ -17,24 +17,38 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Prepare public site
+      - name: Load private sources from GitHub
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          mkdir -p _site
-          for file in index.html styles.css app.js; do
+          mkdir -p _site _source
+          for file in gate.html site-src/index.html styles.css app.js scripts/build-protected.mjs; do
+            mkdir -p "_source/$(dirname "$file")"
             curl --fail-with-body --silent --show-error --location \
               -H "Authorization: Bearer ${GH_TOKEN}" \
               -H "Accept: application/vnd.github+json" \
               -H "X-GitHub-Api-Version: 2022-11-28" \
               "https://api.github.com/repos/${GITHUB_REPOSITORY}/contents/${file}?ref=${GITHUB_SHA}" \
-              | jq -er '.content' | base64 --decode > "_site/${file}"
-            test -s "_site/${file}"
+              | jq -er '.content' | base64 --decode > "_source/${file}"
+            test -s "_source/${file}"
           done
+      - name: Encrypt site before publishing
+        env:
+          SITE_CODE: Thai27
+        run: |
+          set -euo pipefail
+          node _source/scripts/build-protected.mjs
+          test -s _site/index.html
+          test -s _site/protected.json
+          test "$(find _site -type f | wc -l)" -eq 2
+          if grep -q 'Thai27' _site/index.html; then
+            echo "Der Zugangscode darf nicht im HTML enthalten sein."
+            exit 1
+          fi
       - name: Configure Pages
         uses: actions/configure-pages@v5
-      - name: Upload static site
+      - name: Upload encrypted static site
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
