@@ -28,7 +28,7 @@ Der AirAsia-Gesamtpreis **CHF 407.95** beinhaltet beide Flüge zusammen. Die akt
 
 | Kategorie | Zeitraum / Leistung | Budget CHF | Status |
 |---|---|---:|---|
-| Hotel | Kuala Lumpur, **11.02.–16.02. (5 Nächte)** | — | Offen |
+| Hotel | **DoubleTree by Hilton Kuala Lumpur**, 11.02.–16.02. (5 Nächte) inkl. Frühstück, **Angebot, nicht gebucht** | **510.00** | **Angebot, Zahlung nicht erfolgt** |
 | Transfers | Bangkok → DMK, HKT → Hotel, Phuket → HKT, KUL → Hotel und weitere | — | Offen |
 | Alltag | Essen, Getränke, Nahverkehr | — | Offen |
 | Aktivitäten | Ausflüge und Eintritte | — | Offen |
@@ -39,6 +39,7 @@ Der AirAsia-Gesamtpreis **CHF 407.95** beinhaltet beide Flüge zusammen. Die akt
 - **Nachgewiesen bezahlt:** CHF **2’895.48**.
 - **Bekannter Gesamtbetrag inklusive bestätigter Buchungen (auch noch nicht nachgewiesen bezahlt): CHF 3’370.89**.
 - **Ausstehender Zahlungsnachweis:** CHF **67.46** für die fünfte Bangkok-Nacht, CHF **407.95** für beide AirAsia-Flüge.
-- **Noch unbekannt:** Hotel Kuala Lumpur, Transfers, Verpflegung, Aktivitäten und allfällige weitere Ausgaben.
+- **Planungsbetrag inklusive Hilton-Angebot:** CHF **3’880.89** (davon CHF 510.00 unverbindliches, noch nicht gebuchtes Hotelangebot).
+- **Noch unbekannt:** Transfers, Verpflegung, Aktivitäten und allfällige weitere Ausgaben; tatsächlicher Hilton-Endpreis nur vorbehaltlich Prüfung.
 
 Die gesamten Reisekosten lassen sich noch nicht vollständig berechnen. Unbekannte Beträge werden **nicht** als CHF 0 behandelt. Zahlungen nur dann als bezahlt markieren, wenn dafür ein eindeutiger Beleg vorliegt. Auf der Website bearbeitete Budgetwerte werden lokal im Browser gespeichert.
