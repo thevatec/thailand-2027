@@ -12,17 +12,17 @@
 <body>
 <header class="hero">
   <div class="wrap">
-    <div class="topline"><div class="brand"><span class="brand-symbol">✈</span> TRAVEL JOURNAL <span class="small">/ 2027</span></div><span class="top-tag">🔒 Ohne persönliche Buchungsdaten</span></div>
+    <div class="topline"><div class="brand"><span class="brand-symbol">✈</span> TRAVEL JOURNAL <span class="small">/ 2027</span></div><div class="top-actions"><span class="top-tag">🔒 Ohne persönliche Buchungsdaten</span><button type="button" class="lock-control" id="lockDashboard" title="Zugangscode auf diesem Gerät löschen und die Reiseübersicht sperren">🔐 Sperren</button></div></div>
     <div class="hero-content"><span class="eyebrow">Südostasien · Reiseübersicht</span><h1>Drei Orte.<br><em>Eine grosse Reise.</em></h1><p>Von Bangkok über Phuket bis Kuala Lumpur. Alle Flüge, Ideen, offenen Buchungen, Wetterdaten und Kosten an einem Ort.</p><div class="hero-chips"><span>📆 30. Jan – 16. Feb 2027</span><span>👨‍👩‍👧 2 Erwachsene + 1 Kleinkind</span><span>✈️ Emirates bestätigt</span></div></div>
   </div>
 </header>
 <div class="nav-shell"><nav class="wrap tabs" role="tablist" aria-label="Reisebereiche">
-<button type="button" id="tab-overview" class="tab" role="tab" aria-selected="true" aria-controls="overview" data-tab="overview">🏡 Übersicht</button>
-<button type="button" id="tab-days" class="tab" role="tab" aria-selected="false" aria-controls="days" data-tab="days" tabindex="-1">🗓 Tagesplan</button>
-<button type="button" id="tab-bookings" class="tab" role="tab" aria-selected="false" aria-controls="bookings" data-tab="bookings" tabindex="-1">✈ Buchungen</button>
-<button type="button" id="tab-budget" class="tab" role="tab" aria-selected="false" aria-controls="budget" data-tab="budget" tabindex="-1">💰 Kosten</button>
-<button type="button" id="tab-weather" class="tab" role="tab" aria-selected="false" aria-controls="weather" data-tab="weather" tabindex="-1">☀ Wetter</button>
-<button type="button" id="tab-tasks" class="tab" role="tab" aria-selected="false" aria-controls="tasks" data-tab="tasks" tabindex="-1">✅ Checkliste</button>
+<button type="button" id="tab-overview" class="tab" role="tab" aria-selected="true" aria-controls="overview" data-tab="overview"><span class="tab-icon" aria-hidden="true">🏡</span><span class="tab-label">Übersicht</span></button>
+<button type="button" id="tab-days" class="tab" role="tab" aria-selected="false" aria-controls="days" data-tab="days" tabindex="-1"><span class="tab-icon" aria-hidden="true">🗓</span><span class="tab-label">Plan</span></button>
+<button type="button" id="tab-bookings" class="tab" role="tab" aria-selected="false" aria-controls="bookings" data-tab="bookings" tabindex="-1"><span class="tab-icon" aria-hidden="true">✈</span><span class="tab-label">Buchungen</span></button>
+<button type="button" id="tab-budget" class="tab" role="tab" aria-selected="false" aria-controls="budget" data-tab="budget" tabindex="-1"><span class="tab-icon" aria-hidden="true">💰</span><span class="tab-label">Kosten</span></button>
+<button type="button" id="tab-weather" class="tab" role="tab" aria-selected="false" aria-controls="weather" data-tab="weather" tabindex="-1"><span class="tab-icon" aria-hidden="true">☀</span><span class="tab-label">Wetter</span></button>
+<button type="button" id="tab-tasks" class="tab" role="tab" aria-selected="false" aria-controls="tasks" data-tab="tasks" tabindex="-1"><span class="tab-icon" aria-hidden="true">✅</span><span class="tab-label">Checkliste</span></button>
 </nav></div>
 <main class="wrap content">
   <section role="tabpanel" id="overview" aria-labelledby="tab-overview">
