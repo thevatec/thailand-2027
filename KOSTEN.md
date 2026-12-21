@@ -23,20 +23,22 @@ Neue Preisaufstellung: CHF 57.32 × 5 = CHF **286.60**, plus CHF **50.70** Steue
 | Hotel | **Bangkok, zusätzliche Nacht 04.–05.02.** | **67.46** | — | **Preis bekannt; Buchung und Zahlung noch zu bestätigen** |
 | Hotel | Phuket, **6 Nächte**, 05.–11.02. | — | — | Offen |
 | Hotel | Kuala Lumpur, **5 Nächte**, 11.–16.02. | — | — | Offen |
-| Regionalflug | Bangkok → Phuket, **05.02.** | — | — | Offen |
-| Regionalflug | Phuket → Kuala Lumpur, **11.02.** | — | — | Offen |
+| **Regionalflüge (2 gemeinsam)** | **AirAsia FD3023 am 05.02. (DMK–HKT) und AK819 am 11.02. (HKT–KUL)** | **407.95** | — | **Airline-Bestätigung und Bezahlung noch nicht nachgewiesen** |
 | Transfers | Flughafen- und Hoteltransfers | — | — | Offen |
 | Verpflegung | Essen und Getränke | — | — | Offen |
 | Aktivitäten | Eintritte, Ausflüge, Nahverkehr | — | — | Offen |
 | Reserve | Versicherungen, Gebühren, Reserve | — | — | Offen |
 
+**AirAsia-Hinweis:** CHF 407.95 ist der gezeigte **Gesamtpreis für beide Verbindungen**, nicht pro Person oder pro Flug. Im Screenshot steht die Airline-Bestätigung aus. Ob die Zahlung endgültig verbucht wurde, ist daraus nicht eindeutig ersichtlich.
+
 ## Aktueller Stand
 
 - **Bestätigte Gesamtausgaben:** CHF **1’658.33**.
 - **Rechnerischer Durchschnitt pro Reisendem:** CHF **552.78** (keine tatsächliche Aufteilung nach Ticket/Person).
-- **Bekannter Planungsbetrag inkl. zusätzlicher Bangkok-Nacht:** CHF **1’725.79**.
+- **Bekannter Planungsbetrag inkl. zusätzlicher Bangkok-Nacht und beider AirAsia-Flüge:** CHF **2’133.74**.
 - **Offene Zahlung:** CHF **67.46** für die fünfte Bangkok-Nacht, sofern die Umbuchung entsprechend bestätigt wird.
-- **Noch unbekannte Beträge:** Phuket und Kuala Lumpur, zwei innerasiatische Flüge, Transfers und Lebenshaltung/Aktivitäten.
+- **Noch nicht als bezahlt bestätigt:** zusätzliche Bangkok-Nacht CHF 67.46 und die AirAsia-Flüge zusammen CHF 407.95.
+- **Noch unbekannte Beträge:** Hotels Phuket und Kuala Lumpur, Transfers und Lebenshaltung/Aktivitäten.
 - **Gesamtreisekosten:** wegen der noch offenen Positionen nicht bestimmbar.
 
 Buchungen bitte mit Gesamtpreis, Währung, Datum und Zahlungsstatus erfassen. Fremdwährungen nicht ohne belegten Umrechnungskurs oder effektive CHF-Belastung zu den bestätigten CHF-Kosten addieren.
