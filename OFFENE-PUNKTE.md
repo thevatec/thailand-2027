@@ -23,7 +23,7 @@
 ## Noch zu buchen / organisieren
 
 - [x] **Wyndham Garden Phuket Kamala** für **05.02.–11.02.2027**, 6 Nächte, gebucht. Gesamtpreis CHF 1’237.15.
-- [ ] Zahlungsstatus der Phuket-Hotelbuchung über CHF 1’237.15 prüfen.
+- [x] Wyndham Garden Phuket Kamala über **CHF 1’237.15 vollständig bezahlt**.
 - [ ] Für die Suite mit Poolzugang Kinderbelegung, Babybett, Frühstück und Stornierung prüfen.
 - [ ] Hotel Kuala Lumpur **11.02.–16.02.2027**, 5 Nächte.
 - [ ] Transfer am 31.01. von BKK zum Hotel Bangkok organisieren.
