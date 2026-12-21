@@ -31,3 +31,18 @@
 - [ ] Flugzeiten und Transfers kurz vor Abreise erneut kontrollieren.
 
 **Alle Buchungen abgeschlossen.** Offene Transfers und Nebenkosten sind nicht in den bisher bezahlten **CHF 3’876.40** enthalten. Keine persönlichen Buchungsdaten im GitHub-Repository speichern.
+
+
+## Aktuelle Prioritäten im digitalen Reisedossier
+
+- [ ] **Passgültigkeit und Einreiseregeln für alle 3 Reisenden prüfen.**
+- [ ] **TDAC für Thailand zwischen 29. und 31.01.2027** über https://tdac.immigration.go.th/arrival-card/ ausfüllen.
+- [ ] **MDAC für Malaysia zwischen 09. und 11.02.2027**, sofern erforderlich, über https://imigresen-online.imi.gov.my/mdac/main ausfüllen.
+- [ ] Alle **sechs Flughafentransfers** organisieren, inklusive geeignetem Kleinkind-Autositz und Fahrzeug für zwei grosse Koffer plus Handgepäck/Kinderwagen.
+- [ ] **11.02.2027 in Phuket:** Abflug AirAsia AK819 bereits 08:15, früheste notwendige Abholung mit Fahrer festlegen; Flughafenankunft als Planwert ungefähr 05:15.
+- [ ] **16.02.2027 in Kuala Lumpur:** Emirates EK345 startet 10:15, sehr frühen Transfer ab Dorsett vereinbaren; Flughafenankunft als Planwert ungefähr 07:15.
+- [ ] Hotelzimmer-Bettenaufteilung, Babybett und Frühstück beim Dorsett prüfen.
+- [ ] Emirates-Freigepäck, alle Kinderwagenregeln und Online-Check-in beachten; AirAsia 2 × 25 kg Aufgabegepäck je Flug bereits gebucht.
+- [ ] Bestätigungen und Notfallkontakte offline auf dem Smartphone bereitstellen.
+
+Die oben genannten Ankunftszeiten am Flughafen sind **Planwerte, keine bestätigten Fahrt- oder Abholzeiten**. Sie hängen unter anderem von der tatsächlich benötigten Fahrtdauer ab.
