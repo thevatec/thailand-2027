@@ -11,10 +11,15 @@
 
 ## Neue regionale Flüge
 
-- [ ] Direktflug **Bangkok → Phuket am 05.02.2027** auswählen und buchen.
-- [ ] Geeigneten Abflughafen BKK oder DMK mit Anfahrtszeit, Flugpreis und Gepäck vergleichen.
-- [ ] Direktflug **Phuket → Kuala Lumpur am 11.02.2027** auswählen und buchen.
-- [ ] Bei den Flügen Gepäckmenge für Erwachsene, Kleinkind- und Kinderwagenregeln prüfen.
+- [x] **AirAsia FD3023** für **05.02.2027**, DMK 17:10 → HKT 18:35 zur Buchung eingereicht.
+- [ ] **Airline-Bestätigung / Ticket** für FD3023 abwarten und prüfen.
+- [x] **DMK** als Abflughafen für den AirAsia-Flug 05.02. bekannt.
+- [ ] Transfer vom Bangkok-Hotel zum Flughafen **DMK** organisieren.
+- [x] **AirAsia AK819** für **11.02.2027**, HKT 08:15 → KUL 10:50 zur Buchung eingereicht.
+- [ ] **Airline-Bestätigung / Ticket** für AK819 abwarten und prüfen.
+- [ ] Zahlung von **CHF 407.95 für beide AirAsia-Flüge** separat prüfen (Screenshot zeigt Preis, aber keine abschliessend bestätigte Zahlungsverbuchung).
+- [ ] Frühen Transfer zum Flughafen Phuket (HKT) am 11.02. rechtzeitig organisieren.
+- [ ] Bei AirAsia nach Erhalt der Tickets Gepäckmenge für Erwachsene, Kleinkind- und Kinderwagenregeln prüfen.
 
 ## Unterkünfte und Transfers
 
