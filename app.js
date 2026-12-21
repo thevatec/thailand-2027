@@ -167,7 +167,7 @@ function transferHtml(item){
   const stateClass=transferIsConfirmed(item)?"success":entry.status==="Offen"?"warning":"";
   const select=TRANSFER_STATUSES.map(value=>'<option value="'+safe(value)+'"'+(value===entry.status?' selected':'')+'>'+safe(value)+'</option>').join("");
   return '<article class="transfer-card">'+
-    '<div class="transfer-top"><span class="transfer-date">'+safe(item.date)+'.2027</span><span class="pill '+stateClass+'">'+safe(entry.status)+'</span></div>'+
+    '<div class="transfer-top"><span class="transfer-date">'+safe(item.date)+'2027</span><span class="pill '+stateClass+'">'+safe(entry.status)+'</span></div>'+
     '<h3>'+safe(item.route)+'</h3>'+
     '<p class="transfer-note">'+safe(item.context)+'</p>'+
     (item.important?'<p class="transfer-critical">⚠ '+safe(item.important)+'</p>':"")+
