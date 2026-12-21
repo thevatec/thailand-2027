@@ -7,7 +7,7 @@ Alle Beträge in CHF, für **2 Erwachsene und 1 Kleinkind**. **Sämtliche Flüge
 | Kategorie | Leistung | CHF | Status |
 |---|---|---:|---|
 | Internationale Flüge | Emirates GVA–BKK / KUL–ZRH, vier Segmente | **1’388.49** | Bezahlt |
-| Regionale Flüge | Thai AirAsia FD3023 (DMK–HKT) und AirAsia AK819 (HKT–KUL), zusammen | **407.95** | Bezahlt |
+| Regionale Flüge | Thai AirAsia FD3023 (DMK–HKT) und AirAsia AK819 (HKT–KUL), zusammen, **je Flug 2 × 25 kg Aufgabegepäck inklusive** | **407.95** | Bezahlt |
 | Hotel Bangkok | Jasmine Grande Residence Suite, **31.01.–05.02.**, fünf Nächte | **337.30** | Bezahlt |
 | Hotel Phuket | Wyndham Garden Phuket Kamala, **05.02.–11.02.**, sechs Nächte | **1’237.15** | Bezahlt |
 | Hotel Kuala Lumpur | **Dorsett Kuala Lumpur**, **11.02.–16.02.**, fünf Nächte | **505.51** | Bezahlt |
@@ -30,7 +30,7 @@ Das Dorsett ist definitiv gebucht. Frühere Kuala-Lumpur-Angebote (Grand Mercure
 | Flughafentransfers in Bangkok, Phuket und Kuala Lumpur | — | Offen |
 | Essen, Getränke und lokaler Nahverkehr | — | Offen |
 | Aktivitäten, Eintritte und Ausflüge | — | Offen |
-| Versicherungen, allfällige Gepäckgebühren und Reserve | — | Offen |
+| Versicherungen, allfällige Emirates-Gepäck-/Zusatzgebühren und Reserve | — | Offen |
 
 **Wichtig:** CHF 3’876.40 sind der vollständig bezahlte Flug- und Hotelanteil, noch **nicht die endgültigen Kosten des gesamten Urlaubs**.
 
