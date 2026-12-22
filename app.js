@@ -358,6 +358,11 @@ function renderDestination(){
     '<button type="button" class="city-choice'+(item.id===selectedCity?' active':'')+'" data-city="'+safe(item.id)+'" aria-pressed="'+String(item.id===selectedCity)+'">'+safe(item.emoji)+' '+safe(item.name)+'</button>'
   ).join("");
   const city=DESTINATIONS.find(item=>item.id===selectedCity)||DESTINATIONS[0];
+  const facts={
+    bangkok:["🇹🇭 Thai Baht (THB)","🕒 +6 Stunden zur Schweiz im Februar","🚇 BTS/MRT oder Grab"],
+    phuket:["🇹🇭 Thai Baht (THB)","🕒 +6 Stunden zur Schweiz im Februar","🚕 Grab oder gebuchter Fahrer"],
+    "kuala-lumpur":["🇲🇾 Malaysischer Ringgit (MYR)","🕒 +7 Stunden zur Schweiz im Februar","🚆 MRT/LRT oder Grab"]
+  };
   const osm="https://www.openstreetmap.org/export/embed.html?bbox="+encodeURIComponent(city.bbox.join(","))+"&layer=mapnik&marker="+encodeURIComponent(city.center.join(","));
   const sights=city.sights.map(place=>
     '<article class="place-card"><div class="place-head"><span class="place-emoji">'+safe(place.icon)+'</span><div><span class="place-category">'+safe(place.label)+'</span><h4>'+safe(place.name)+'</h4></div></div>'+
@@ -370,7 +375,8 @@ function renderDestination(){
     '<section class="city-feature"><div class="city-feature-photo"><img src="'+safe(city.image)+'" alt="'+safe(city.name)+'" loading="lazy" decoding="async"></div>'+
     '<div class="city-feature-copy"><span class="city-feature-tag">'+safe(city.dates)+' · '+safe(city.character)+'</span><h3>'+safe(city.name)+'</h3><p>'+safe(city.intro)+'</p>'+
     '<div class="city-family"><strong>Mit Kleinkind</strong><span>'+safe(city.family)+'</span></div>'+
-    '<div class="city-hotel">🏨 Eure Unterkunft: <strong>'+safe(city.hotel)+'</strong></div></div></section>'+
+    '<div class="city-hotel">🏨 Eure Unterkunft: <strong>'+safe(city.hotel)+'</strong></div>'+
+    '<div class="city-facts">'+(facts[city.id]||[]).map(item=>'<span>'+safe(item)+'</span>').join("")+'</div></div></section>'+
     '<div class="section-heading-small"><h3>Das lohnt sich vor Ort</h3><p>Die wichtigsten Orte nach Erlebniswert und Familientauglichkeit.</p></div>'+
     '<div class="places-grid">'+sights+'</div>'+
     '<details class="city-map-details"><summary>🗺️ Interaktive Stadtkarte einblenden <span>⌄</span></summary>'+
