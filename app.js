@@ -6,6 +6,76 @@ const DASHBOARD_ACCESS_KEY="thailand2027-access-v1";
 const FIXED_PAID=3876.40;
 const MONEY=new Intl.NumberFormat("de-CH",{style:"currency",currency:"CHF",minimumFractionDigits:2,maximumFractionDigits:2});
 
+
+const DESTINATIONS=[
+  {
+    id:"bangkok",name:"Bangkok",emoji:"🏙️",dates:"31. Januar – 5. Februar",hotel:"Jasmine Grande Residence Suite",
+    intro:"Goldene Tempel, bunte Märkte und der Chao-Phraya-Fluss. Zwischen der pulsierenden Stadt gibt es überraschend ruhige Parks – ideal für eure Pausen.",
+    character:"Kultur & Stadtleben",family:"Frühmorgens zu Tempeln, mittags Hotelpause. Leichte Kleidung, Sonnenschutz und für Tempel bedeckte Schultern und Knie einplanen.",
+    image:"https://commons.wikimedia.org/wiki/Special:FilePath/WatArunAtSunset.jpg?width=960",
+    bbox:[100.465,13.722,100.558,13.794],center:[13.7563,100.5018],
+    weather:{lat:13.7563,lon:100.5018,from:"01-31",to:"02-04",start:"2027-01-31",end:"2027-02-04",timezone:"Asia/Bangkok"},
+    sights:[
+      {name:"Grosser Palast & Wat Phra Kaeo",icon:"🏯",label:"Bangkok-Klassiker",description:"Das bekannteste Königsareal der Stadt. Sehr sehenswert, aber oft heiss und voll – plant einen kurzen, frühen Besuch.",family:"Mit Buggy nicht überall bequem. Kleiderregeln beachten.",query:"The Grand Palace Bangkok Thailand",url:"https://www.royalgrandpalace.th/en/home"},
+      {name:"Wat Arun & Flussufer",icon:"🌅",label:"Am Wasser",description:"Der berühmte Tempel direkt am Chao Phraya. Besonders schön vom gegenüberliegenden Ufer.",family:"Für steile Stufen und Bootsstege Trage statt Buggy erwägen.",query:"Wat Arun Bangkok Thailand"},
+      {name:"Lumphini Park",icon:"🌳",label:"Grüne Pause",description:"Grosszügiger Stadtpark zum Spazieren, Beobachten und Durchatmen nach dem Trubel.",family:"Für Kinderwagen und eine entspannte Vormittagsrunde geeignet.",query:"Lumphini Park Bangkok Thailand"},
+      {name:"ICONSIAM",icon:"🍜",label:"Essen & Fluss",description:"Grosse Einkaufswelt am Fluss mit verschiedenen Essensangeboten und klimatisierten Bereichen.",family:"Praktisch für Mittagspause, Wickeln und wettergeschützte Zeit.",query:"ICONSIAM Bangkok Thailand",url:"https://www.iconsiam.com/en"},
+      {name:"Benjakitti Forest Park",icon:"🌿",label:"Natur in der Stadt",description:"Spazierwege, Grünflächen und Ausblicke auf die Skyline – angenehmer Kontrast zum Stadtzentrum.",family:"Früh am Morgen oder am Abend statt in der Mittagshitze.",query:"Benjakitti Forest Park Bangkok Thailand"}
+    ]
+  },
+  {
+    id:"phuket",name:"Phuket · Kamala",emoji:"🏝️",dates:"5. – 11. Februar",hotel:"Wyndham Garden Phuket Kamala",
+    intro:"Hier wird es ruhiger: Strandtage in Kamala, Sonnenuntergänge, ein Ausflug in die farbige Altstadt und viel Poolzeit.",
+    character:"Strand & Erholung",family:"Nicht jeden Tag einen grossen Ausflug buchen. Auf Sonnenschutz, Wasserbedingungen und sichere Poolzugänge achten.",
+    image:"https://commons.wikimedia.org/wiki/Special:FilePath/Kamala_Beach.jpg?width=960",
+    bbox:[98.235,7.912,98.352,8.012],center:[7.956,98.283],
+    weather:{lat:7.956,lon:98.283,from:"02-05",to:"02-10",start:"2027-02-05",end:"2027-02-10",timezone:"Asia/Bangkok"},
+    sights:[
+      {name:"Kamala Beach",icon:"🏖️",label:"Direkt in der Nähe",description:"Langer Sandstrand mit Restaurants – perfekt für einen Strandvormittag ohne grossen Ausflug.",family:"Strand und Pool nie unbeaufsichtigt; Wasserbedingungen vor Ort prüfen.",query:"Kamala Beach Phuket Thailand"},
+      {name:"Phuket Old Town",icon:"🎨",label:"Bunte Altstadt",description:"Pastellfarbene Häuser, Cafés und alte Handelsstrassen. Der Sonntagsmarkt ist am 7. Februar eine Option.",family:"Tagsüber kinderfreundlicher; abends am Markt kann es sehr voll werden.",query:"Thalang Road Phuket Old Town Thailand",url:"https://www.tourismthailand.org/Attraction/phuket-old-town"},
+      {name:"Surin Beach",icon:"🌊",label:"Strandausflug",description:"Schöne Bucht nördlich von Kamala, als kleiner Tapetenwechsel.",family:"Kurzer Ausflug mit Rückkehr zur Mittagspause.",query:"Surin Beach Phuket Thailand"},
+      {name:"Bang Tao Beach",icon:"🌴",label:"Langer Strand",description:"Weitläufiger Sandstrand mit Platz zum Spielen und für einen entspannten Spaziergang.",family:"Schatten suchen und Wellen vor dem Baden einschätzen.",query:"Bang Tao Beach Phuket Thailand"},
+      {name:"Phuket Aquarium",icon:"🐠",label:"Schlechtwetteridee",description:"Indoor-Alternative mit Meereswelt. Bei Schlechtwetter oder starker Hitze interessant.",family:"Längere Anfahrt aus Kamala; nicht zusammen mit einem vollen Strandtag planen.",query:"Phuket Aquarium Cape Panwa Thailand"}
+    ]
+  },
+  {
+    id:"kuala-lumpur",name:"Kuala Lumpur",emoji:"🌆",dates:"11. – 16. Februar",hotel:"Dorsett Kuala Lumpur",
+    intro:"Petronas Towers, Streetfood, indische Kultur und ruhige Parks. Die Stadt lässt sich gut in überschaubare Viertel aufteilen.",
+    character:"Skyline & Kulturen",family:"Grab für grössere Strecken einplanen; das Zentrum ist nicht überall buggyfreundlich. Bei Regen sind Indoor-Ziele praktisch.",
+    image:"https://commons.wikimedia.org/wiki/Special:FilePath/Kuala_Lumpur_skyline_at_night_(2019).jpg?width=960",
+    bbox:[101.662,3.118,101.748,3.185],center:[3.149,101.705],
+    weather:{lat:3.149,lon:101.705,from:"02-11",to:"02-15",start:"2027-02-11",end:"2027-02-15",timezone:"Asia/Kuala_Lumpur"},
+    sights:[
+      {name:"Petronas Towers & KLCC Park",icon:"🏙️",label:"Wahrzeichen",description:"Die bekannten Zwillingstürme mit Park, Spazierwegen und Spielmöglichkeiten direkt daneben.",family:"Park am Morgen, bei Hitze in die Suria KLCC Mall ausweichen.",query:"KLCC Park Petronas Twin Towers Kuala Lumpur Malaysia",url:"https://www.malaysia.travel/explore/top-places-to-visit-in-kuala-lumpur"},
+      {name:"Aquaria KLCC",icon:"🐟",label:"Indoor mit Kind",description:"Unterwasserwelt nahe KLCC, gut für einen gemütlichen und wetterunabhängigen Ausflug.",family:"Angenehm bei Regen und Hitze; aktuelle Tickets und Öffnungszeiten prüfen.",query:"Aquaria KLCC Kuala Lumpur Malaysia",url:"https://aquariaklcc.com/"},
+      {name:"Central Market & Chinatown",icon:"🏮",label:"Essen & Märkte",description:"Souvenirs und lokale Küche rund um den Central Market und Petaling Street.",family:"Am Morgen weniger gedrängt; auf unebene Trottoirs achten.",query:"Central Market Petaling Street Kuala Lumpur Malaysia"},
+      {name:"Little India · Brickfields",icon:"🪷",label:"Indisches Viertel",description:"Gewürze, farbige Läden und südindische Restaurants rund um Jalan Tun Sambanthan.",family:"Mit Grab ab Dorsett gut als kurzer Halbtagesausflug möglich.",query:"Little India Brickfields Jalan Tun Sambanthan Kuala Lumpur Malaysia"},
+      {name:"Perdana Botanical Gardens",icon:"🌺",label:"Natur & Ruhe",description:"Schöne Parkanlage zum Flanieren, kombiniert mit einem Kaffee oder kurzen Besuch im Umfeld.",family:"Vormittag wählen, Wasser und Sonnenschutz mitnehmen.",query:"Perdana Botanical Gardens Kuala Lumpur Malaysia",url:"https://www.malaysia.travel/explore/top-places-to-visit-in-kuala-lumpur"}
+    ]
+  }
+];
+
+const DAYS=[
+ {date:"2027-01-30",city:"travel",badge:"✈️ Reisetag",title:"Abflug ab Genf",morning:"Koffer, Reisedokumente und Kinderwagen bereitmachen.",afternoon:"Rechtzeitig nach Genf reisen und Check-in-Puffer einplanen.",evening:"Emirates EK084 ab Genf um 20:40 nach Dubai.",tip:"Keine weiteren Termine vor dem Langstreckenflug.",place:"Geneva Airport Switzerland"},
+ {date:"2027-01-31",city:"bangkok",badge:"✈️ Ankunft",title:"Willkommen in Bangkok",morning:"Umstieg in Dubai: EK370 um 08:55 nach Bangkok.",afternoon:"Ankunft Bangkok BKK um 18:05, Einreise und Gepäck abholen.",evening:"Transfer zur Jasmine Grande Residence Suite, einchecken und früh schlafen.",tip:"Nach dem langen Flug bewusst kein Sightseeing.",place:"Jasmine Grande Residence Suite Bangkok Thailand"},
+ {date:"2027-02-01",city:"bangkok",badge:"🌳 Sanfter Start",title:"Bangkok in Ruhe entdecken",morning:"Spaziergang im Benjakitti Forest Park, ohne Zeitdruck.",afternoon:"Mittagsschlaf im Hotel und eine kleine Essenspause.",evening:"Abendessen in Hotelnähe oder in einem klimatisierten Einkaufszentrum.",tip:"Der erste volle Tag gehört dem Ankommen.",place:"Benjakitti Forest Park Bangkok Thailand"},
+ {date:"2027-02-02",city:"bangkok",badge:"🏯 Kultur",title:"Paläste und Tempel",morning:"Früh zum Grossen Palast und Wat Phra Kaeo. Kleiderregeln beachten.",afternoon:"Optional Wat Pho; ansonsten zurück ins Hotel zum Ausruhen.",evening:"Gemütlich essen und Bilder sortieren.",tip:"Nur ein grosses Tempelziel fest einplanen. Für das Kind eine Trage mitnehmen.",place:"The Grand Palace Bangkok Thailand"},
+ {date:"2027-02-03",city:"bangkok",badge:"⛴️ Fluss",title:"Wat Arun und Chao Phraya",morning:"Flussufer und Wat Arun entdecken, eventuell kurze Flussüberfahrt.",afternoon:"Hotelpause; danach ICONSIAM für Essen oder eine klimatisierte Pause.",evening:"Blick auf den beleuchteten Fluss, wenn alle noch Energie haben.",tip:"Bei Bootsstegen Kind gut sichern; längere Bootstouren optional.",place:"Wat Arun Bangkok Thailand"},
+ {date:"2027-02-04",city:"bangkok",badge:"🌿 Entspannt",title:"Park, Shopping und Koffer",morning:"Lumphini Park und gemütlicher Brunch.",afternoon:"Letzte Einkäufe oder Hotelpool, danach für Phuket packen.",evening:"Ruhiges Abendessen und früher schlafen.",tip:"Am nächsten Tag startet der Flug ab DMK – nicht BKK.",place:"Lumphini Park Bangkok Thailand"},
+ {date:"2027-02-05",city:"phuket",badge:"✈️ Reisetag",title:"Von Bangkok nach Phuket",morning:"Letztes Frühstück, Check-out und Transfer nach Don Mueang (DMK).",afternoon:"Thai AirAsia FD3023, Abflug 17:10 ab DMK.",evening:"Ankunft HKT um 18:35, Transfer nach Kamala und Check-in im Wyndham Garden.",tip:"Für den Transfer durch Bangkok genügend Zeit einplanen.",place:"Phuket International Airport Thailand"},
+ {date:"2027-02-06",city:"phuket",badge:"🏖️ Strand",title:"Der erste richtige Strandtag",morning:"Kamala Beach kennenlernen und kurz am Meer spielen.",afternoon:"Mittagsschlaf, Pool und Zeit im Hotel.",evening:"Sonnenuntergang in Kamala und Abendessen in Strandnähe.",tip:"Nicht zu lange an der Sonne bleiben; wegen direktem Poolzugang besonders aufmerksam sein.",place:"Kamala Beach Phuket Thailand"},
+ {date:"2027-02-07",city:"phuket",badge:"🎨 Altstadt",title:"Phuket Old Town",morning:"Langsam starten: Kamala, Frühstück, Pool und Mittagsschlaf.",afternoon:"Ausflug in die historische Altstadt von Phuket und Cafés entdecken.",evening:"Optional Sonntagsmarkt auf der Thalang Road, nur wenn es für das Kind passt.",tip:"Der Sonntagsmarkt ist ein Vorschlag, keine bestätigte Veranstaltung für 2027.",place:"Thalang Road Phuket Old Town Thailand"},
+ {date:"2027-02-08",city:"phuket",badge:"🌊 Strand",title:"Surin Beach und Erholung",morning:"Kleiner Strandausflug nach Surin Beach.",afternoon:"Zurück ins Hotel und Poolpause.",evening:"Freier Abend in Kamala.",tip:"Wassertemperatur und Wellengang vor Ort prüfen.",place:"Surin Beach Phuket Thailand"},
+ {date:"2027-02-09",city:"phuket",badge:"🐠 Optional",title:"Strand oder Meerestiere",morning:"Entweder ein weiterer Kamala-Strandtag oder ein Besuch im Phuket Aquarium.",afternoon:"Viel Ruhe und ein Mittagsschlaf.",evening:"Ein gemütliches Essen nahe dem Hotel.",tip:"Aquarium bedeutet längere Fahrt; nur bei schlechtem Wetter oder Interesse.",place:"Phuket Aquarium Cape Panwa Thailand"},
+ {date:"2027-02-10",city:"phuket",badge:"🌴 Letzter Strandtag",title:"Noch einmal Meer geniessen",morning:"Bang Tao Beach oder einfach noch einmal Kamala Beach.",afternoon:"Pool, packen und Gepäck für den Morgenflug vorbereiten.",evening:"Früh essen und sehr früh schlafen.",tip:"Morgen fliegt ihr um 08:15 ab HKT. Abholzeit mit Fahrer rechtzeitig bestätigen.",place:"Bang Tao Beach Phuket Thailand"},
+ {date:"2027-02-11",city:"kuala-lumpur",badge:"✈️ Reisetag",title:"Auf nach Kuala Lumpur",morning:"Sehr früher Transfer zum Flughafen HKT. AirAsia AK819 startet um 08:15.",afternoon:"Ankunft KUL um 10:50, Einreise, Gepäck, Fahrt zum Dorsett Kuala Lumpur.",evening:"Erster Spaziergang rund um Bukit Bintang oder frühes Abendessen.",tip:"Malaysia ist Thailand um eine Stunde voraus. Vor Einreise MDAC/Health Declaration erledigen.",place:"Dorsett Kuala Lumpur 172 Jalan Imbi Malaysia"},
+ {date:"2027-02-12",city:"kuala-lumpur",badge:"🏙️ Skyline",title:"Petronas Towers und KLCC",morning:"Petronas Towers von aussen bestaunen und im KLCC Park spazieren.",afternoon:"Aquaria KLCC als kinderfreundliche Indoor-Option, danach Pause.",evening:"Suria KLCC oder gemütliches Abendessen.",tip:"Die Aussichtsplattform benötigt gegebenenfalls separate Tickets; nicht vorausgesetzt.",place:"KLCC Park Kuala Lumpur Malaysia"},
+ {date:"2027-02-13",city:"kuala-lumpur",badge:"🏮 Kultur",title:"Chinatown & Central Market",morning:"Central Market und Petaling Street in Chinatown erkunden.",afternoon:"Kaffee, Hotelpause und vielleicht ein kleiner Einkaufsbummel.",evening:"Streetfood oder Restaurant in der Nähe des Dorsett.",tip:"Am Morgen ist es für das Kind meist angenehmer als im dichtesten Abendtrubel.",place:"Central Market Kuala Lumpur Malaysia"},
+ {date:"2027-02-14",city:"kuala-lumpur",badge:"🪷 Little India",title:"Farben und Gewürze in Brickfields",morning:"Mit Grab nach Little India / Jalan Tun Sambanthan und südindisch frühstücken.",afternoon:"Zurück ins Hotel; optional ein kurzer Besuch am Thean Hou Temple.",evening:"Ruhiger Abend in Bukit Bintang.",tip:"Im Viertel sind manche Gehwege uneben – Trage kann helfen.",place:"Little India Brickfields Kuala Lumpur Malaysia"},
+ {date:"2027-02-15",city:"kuala-lumpur",badge:"🌺 Natur",title:"Ein letzter Tag in Kuala Lumpur",morning:"Perdana Botanical Gardens zum Spazieren.",afternoon:"Letzte Einkäufe, Hotelpause und Koffer packen.",evening:"Früh essen und Transfer zum Flughafen für morgen bestätigen.",tip:"Rückflug am 16.02. um 10:15 – Abholung vom Dorsett frühzeitig vereinbaren.",place:"Perdana Botanical Gardens Kuala Lumpur Malaysia"},
+ {date:"2027-02-16",city:"travel",badge:"✈️ Heimreise",title:"Kuala Lumpur → Zürich",morning:"Sehr früher Checkout, Transfer nach KUL. Emirates EK345 startet um 10:15.",afternoon:"Ankunft DXB 13:20, Umstieg und EK085 nach Zürich um 15:55.",evening:"Planmässige Ankunft Zürich um 19:50.",tip:"Mit Kind und Gepäck rechtzeitig am Flughafen sein. Zeitangaben lokal.",place:"Kuala Lumpur International Airport Malaysia"}
+];
+
 const FLIGHTS=[
   {date:"Sa 30.01. → So 31.01.",code:"EK084",route:"Genf (GVA) → Dubai (DXB)",depart:"20:40",arrive:"06:05 (+1)",airline:"Emirates"},
   {date:"So 31.01.",code:"EK370",route:"Dubai (DXB) → Bangkok (BKK)",depart:"08:55",arrive:"18:05",airline:"Emirates"},
