@@ -50,25 +50,41 @@ Am **05.02.** startet FD3023 ab **DMK**, nicht BKK. In Phuket kommt die Familie 
 
 Buchungsreferenzen, PINs, Passagiernamen, Zahlungsdaten und Kontaktangaben dürfen weder auf der Website noch in GitHub gespeichert werden. Die statische Website wird verschlüsselt veröffentlicht und per Code entsperrt; manuell erfasste Budgetwerte bleiben lokal im Browser.
 
-## Reisedossier: klar und iPhone-tauglich
+## Digitaler Reisebegleiter auf dem iPhone
 
-Die Website ist als **digitales Reisebüro-Dossier** aufgebaut. Sie zeigt nur Informationen, die für die bereits gebuchte Reise relevant sind:
+Die verschlüsselte Website ist ein **Reisejournal mit sechs übersichtlichen Bereichen**:
 
-1. **Reise:** Alle sechs bezahlten Flugsegmente (vier Emirates, zwei AirAsia) und drei Hotels in chronologischer beziehungsweise Destinationen-Reihenfolge. Flugzeiten sind Ortszeiten; Bangkok BKK und DMK sind verschiedene Flughäfen.
-2. **Transfers:** Sechs erforderliche Flughafenfahrten mit Route in Google Maps, Anbieter-/Abholzeitnotiz und Buchungsstatus. Die sehr frühen Abflüge am 11.02. in Phuket und 16.02. ab KUL sind hervorgehoben. Geeigneter Kindersitz und Fahrzeuggrösse sind explizit zu bestätigen.
-3. **Vorbereitung:** Individuell abharkbare Aufgaben, offizielle Thailand Digital Arrival Card (TDAC) und Malaysia Digital Arrival Card (MDAC) mit frühesten Zeitfenstern, Gepäck, Versicherungen und Notfallnummern.
-4. **Kosten:** Fest bezahlte CHF 3’876.40 für alle Flüge und Hotels, getrennt von noch nicht bekannten, selbst editierbaren Nebenkosten.
+- **Reise:** alle sechs bereits bezahlten Flugsegmente sowie alle drei Hotels, ergänzt durch fotografische Destinationen-Karten.
+- **Tage:** 18 konkrete Reisetage, jeweils mit Vormittag, Nachmittag, Abend, Familientipp, Kartenlink und lokal gespeicherter eigener Notiz. Die Aktivitäten sind **unverbindliche Vorschläge** und lassen Pausen für ein Kleinkind.
+- **Orte:** Informationen zu Bangkok, Kamala/Phuket und Kuala Lumpur, jeweils fünf sorgfältig ausgewählte Ausflugsziele, Hinweise für die Reise mit Kleinkind, Währung, Zeitverschiebung, Google-Maps-Links und optional aufklappbare OpenStreetMap-Karten.
+- **Transfers:** alle sechs Flughafenfahrten inklusive früher Abflüge, Anbieter, Abholzeit und Buchungsstatus.
+- **Checkliste:** Einreiseformulare, Kindersitz, Reisepässe, Kinderwagen, Offline-Reisedokumente und Krankenversicherung.
+- **Kosten:** CHF **3’876.40** bezahlte Flüge und Hotels, zusätzliche individuell editierbare Ausgaben und JSON-Backup.
 
-Entfernt sind spekulative Tagesprogramme, aktuelle/historische Wetterblöcke, mehrfache Wiederholungen derselben Buchungen und die umfangreichen Tabellen. Auf dem iPhone sind die vier Bereiche über eine **feste Navigation unten** erreichbar.
+### Wetter
 
-Die Eingaben für Transfers, Checkliste, Notizen und Zusatzkosten werden weiterhin unter `thailand2027-dashboard-v2` im lokalen Browser gespeichert. Bereits vorhandene Transfer- und Nebenkosteneingaben bleiben erhalten. Export und Import von JSON-Backups sind möglich. Die bestätigten Buchungen sind nicht editierbar und können nicht versehentlich doppelt eingerechnet werden.
+Der Bereich **Orte** zeigt von Open-Meteo bezogene **historische Temperatur- und Regenwerte** für die zu den jeweiligen Reiseabschnitten passenden Kalenderwochen (Vergleich 2024–2026). Reiseprognosen werden **nur dann** als solche dargestellt, wenn Open-Meteo echte Daten für Februar 2027 liefert, maximal rund 16 Tage im Voraus. Fehlende Daten bleiben als nicht verfügbar gekennzeichnet. Daten laden bei Öffnung des Bereichs; Internet erforderlich. Das Wetter ist keine Wettergarantie.
 
-Nach erfolgreicher Eingabe wird der **Zugangscode sechs Stunden in localStorage** des jeweiligen Geräts gehalten. Innerhalb dieser Zeit kann die Seite automatisch entschlüsselt werden. Nach Ablauf oder über den Button **«Sperren»** wird die Freigabe gelöscht. Der Code liegt in diesem Zeitraum lokal **im Klartext** vor; auf gemeinsam genutzten Geräten deshalb immer sperren. Die veröffentlichten Reisedaten bleiben mit AES-GCM verschlüsselt.
+Offizielle Datenquellen: https://open-meteo.com/en/docs und https://open-meteo.com/en/docs/historical-weather-api.
 
-## Offizielle Einreiseformulare
+### Foto- und Kartenquellen
 
-- Thailand TDAC: https://tdac.immigration.go.th/arrival-card/ – innerhalb 3 Tagen vor Ankunft 31.01.2027 (vorgesehen 29.–31.01.2027).
-- Malaysia MDAC: https://imigresen-online.imi.gov.my/mdac/main – innerhalb 3 Tagen vor Ankunft 11.02.2027 (vorgesehen 09.–11.02.2027), sofern keine Ausnahme gilt.
-- Einreise- und Visaregeln vor Abreise für **jede Passnationalität**, auch für das Kleinkind, neu prüfen. Die Website ersetzt keine amtliche Einreiseauskunft.
+Die drei Destinationsfotos werden direkt von Wikimedia Commons geladen und auf der Website attribuiert:
 
-Keine Namen, PINs, Passnummern, Buchungsreferenzen oder Zahlungsinformationen im Repository speichern.
+- Bangkok: [Trip.with.taste, Wat Arun on the sunset, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Wat_Arun_on_the_sunset.jpg).
+- Kamala: [Jules Antonio, Kamala Beach, CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Kamala_Beach.jpg).
+- Kuala Lumpur: [Lee Wei, Kuala Lumpur skyline at night (2019), CC BY 2.0](https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_skyline_at_night_(2019).jpg).
+
+Stadt-Regionalkarten nutzen OpenStreetMap (© OpenStreetMap-Mitwirkende); genaue Hotels und Ausflugsziele lassen sich über Google Maps öffnen. Karten und Fotos benötigen Internet, der zugrunde liegende Reiseplan bleibt dennoch lesbar.
+
+### Datenschutz, Datenhaltung und mobile Nutzung
+
+Der Entsperrcode wird nach erfolgreicher Eingabe **sechs Stunden in localStorage** auf dem jeweiligen Gerät gespeichert und danach verworfen. Er liegt während der Gültigkeit dort **im Klartext**. Der Button **«Sperren»** entfernt den Code sofort. Die eigentliche Reise-Website wird auf GitHub Pages weiterhin als AES-GCM-verschlüsseltes Dokument ausgeliefert. Auf fremden Geräten anschliessend immer sperren.
+
+Alle selbst ausgefüllten Notizen, Transferdetails, Checklisten und zusätzlichen Kosten werden weiterhin im bisherigen Browser-Key `thailand2027-dashboard-v2` gespeichert. Vorhandene Daten bleiben beim neuen Layout bestehen. Backup und Wiederherstellung sind möglich. Persönliche Informationen (Namen, Passnummern, Buchungscodes, PINs) nicht im öffentlichen Repository speichern.
+
+### Offizielle Einreiseinformationen für 2027
+
+- **Thailand TDAC:** https://tdac.immigration.go.th/arrival-card/ – Ankunft **31.01.2027**, Formular frühestens ab **29.01.2027** (Drei-Tage-Fenster inkl. Ankunftstag).
+- **Malaysia MDAC:** Laut Innenministerium vom 16.12.2026 gelten ab **01.01.2027** die **MyNIISe-2.0-App oder das NIISe-Portal** sowie eine ergänzte Gesundheitserklärung. Ankunft **11.02.2027**, geplante Erledigung **09.–11.02.2027**. Das offizielle Verfahren und eventuelle Ausnahmen kurz vor Abflug kontrollieren. Offizielle Einwanderungsbehörde: https://www.imi.gov.my/index.php/en/pengumuman/mdac-can-now-be-filled-directly-through-the-myniise-app/ . Quelle zu den Änderungen: https://www.bernama.com/en/news.php?id=2648992 .
+- Die Einreise- und Visaregeln hängen von den **einzelnen Pässen** ab, auch bei Kleinkindern; die Website ersetzt keine behördliche Auskunft.
