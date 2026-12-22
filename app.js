@@ -12,7 +12,7 @@ const DESTINATIONS=[
     id:"bangkok",name:"Bangkok",emoji:"🏙️",dates:"31. Januar – 5. Februar",hotel:"Jasmine Grande Residence Suite",
     intro:"Goldene Tempel, bunte Märkte und der Chao-Phraya-Fluss. Zwischen der pulsierenden Stadt gibt es überraschend ruhige Parks – ideal für eure Pausen.",
     character:"Kultur & Stadtleben",family:"Frühmorgens zu Tempeln, mittags Hotelpause. Leichte Kleidung, Sonnenschutz und für Tempel bedeckte Schultern und Knie einplanen.",
-    image:"https://commons.wikimedia.org/wiki/Special:FilePath/WatArunAtSunset.jpg?width=960",
+    image:"https://commons.wikimedia.org/wiki/Special:FilePath/Wat_Arun_on_the_sunset.jpg?width=960",
     bbox:[100.465,13.722,100.558,13.794],center:[13.7563,100.5018],
     weather:{lat:13.7563,lon:100.5018,from:"01-31",to:"02-04",start:"2027-01-31",end:"2027-02-04",timezone:"Asia/Bangkok"},
     sights:[
