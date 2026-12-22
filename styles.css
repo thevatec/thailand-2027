@@ -312,3 +312,5 @@ body{background:linear-gradient(180deg,#f5f8f7 0,#faf8f2 45%,#f7f9f6 100%)}
  .city-map-body iframe{height:260px}
  .section-title h2{font-size:1.45rem}
 }
+
+.city-facts{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}.city-facts span{display:inline-flex;border:1px solid #d9e6dd;background:#fbf8f0;color:#5d6856;padding:7px 9px;border-radius:20px;font-size:.72rem;font-weight:740;line-height:1.3}
