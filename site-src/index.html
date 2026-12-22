@@ -28,6 +28,8 @@
   </section>
   <nav class="section-nav" role="tablist" aria-label="Reisebereiche">
     <button type="button" class="nav-item" id="tab-reise" role="tab" aria-selected="true" aria-controls="reise" data-tab="reise"><span class="nav-icon" aria-hidden="true">✈️</span><span>Reise</span></button>
+    <button type="button" class="nav-item" id="tab-tage" role="tab" aria-selected="false" aria-controls="tage" data-tab="tage" tabindex="-1"><span class="nav-icon" aria-hidden="true">🗓️</span><span>Tage</span></button>
+    <button type="button" class="nav-item" id="tab-orte" role="tab" aria-selected="false" aria-controls="orte" data-tab="orte" tabindex="-1"><span class="nav-icon" aria-hidden="true">🌴</span><span>Orte</span></button>
     <button type="button" class="nav-item" id="tab-transfers" role="tab" aria-selected="false" aria-controls="transfers" data-tab="transfers" tabindex="-1"><span class="nav-icon" aria-hidden="true">🚕</span><span>Transfers</span></button>
     <button type="button" class="nav-item" id="tab-vorbereitung" role="tab" aria-selected="false" aria-controls="vorbereitung" data-tab="vorbereitung" tabindex="-1"><span class="nav-icon" aria-hidden="true">✅</span><span>Vorbereitung</span></button>
     <button type="button" class="nav-item" id="tab-kosten" role="tab" aria-selected="false" aria-controls="kosten" data-tab="kosten" tabindex="-1"><span class="nav-icon" aria-hidden="true">💳</span><span>Kosten</span></button>
@@ -36,10 +38,50 @@
     <section id="reise" class="tab-panel" role="tabpanel" aria-labelledby="tab-reise">
       <div class="section-title"><div><h2>Alle Buchungen</h2><p>Sechs Flüge und drei Hotels – alles bestätigt und bezahlt.</p></div></div>
       <div id="prioritySummary" class="action-banner" aria-live="polite"></div>
+      <div class="destination-gallery" aria-label="Reiseziele entdecken">
+        <button type="button" class="destination-card bangkok" data-city-open="bangkok">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/WatArunAtSunset.jpg?width=960" alt="Wat Arun in Bangkok am Abend" loading="eager" decoding="async">
+          <span class="destination-overlay"><span class="destination-kicker">31.01.–05.02. · 5 Nächte</span><strong>Bangkok</strong><small>Tempel, Fluss und Streetfood</small></span>
+        </button>
+        <button type="button" class="destination-card phuket" data-city-open="phuket">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kamala_Beach.jpg?width=960" alt="Kamala Beach auf Phuket" loading="lazy" decoding="async">
+          <span class="destination-overlay"><span class="destination-kicker">05.02.–11.02. · 6 Nächte</span><strong>Phuket</strong><small>Strand, Pool und Altstadt</small></span>
+        </button>
+        <button type="button" class="destination-card kul" data-city-open="kuala-lumpur">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kuala_Lumpur_skyline_at_night_(2019).jpg?width=960" alt="Skyline von Kuala Lumpur in der Nacht" loading="lazy" decoding="async">
+          <span class="destination-overlay"><span class="destination-kicker">11.02.–16.02. · 5 Nächte</span><strong>Kuala Lumpur</strong><small>Wolkenkratzer, Märkte und Little India</small></span>
+        </button>
+      </div>
+      <div class="welcome-actions"><button type="button" class="cta primary" data-go="tage">🗓️ Tagesplan entdecken</button><button type="button" class="cta" data-go="orte">📍 Orte, Karten & Wetter</button></div>
       <div class="two-panels">
         <section class="panel"><div class="panel-title"><h3>✈️ Alle 6 Flüge</h3><span class="pill success">Bezahlt</span></div><div id="flightList" class="flight-list"></div><p class="panel-foot">Alle Zeiten sind Ortszeiten. <strong>BKK</strong> und <strong>DMK</strong> sind zwei verschiedene Flughäfen in Bangkok.</p></section>
         <section class="panel"><div class="panel-title"><h3>🏨 Alle 3 Hotels</h3><span class="pill success">16 Nächte</span></div><div id="hotelList" class="hotel-list"></div></section>
       </div>
+    </section>
+
+    <section id="tage" class="tab-panel" role="tabpanel" aria-labelledby="tab-tage" hidden>
+      <div class="section-title"><div><h2>18 Tage voller Erlebnisse</h2><p>Von der Anreise am 30. Januar bis zur Heimreise am 16. Februar. Entspannt geplant für euch drei – alle Ausflüge sind Vorschläge, keine Reservierungen.</p></div></div>
+      <div class="day-planner-toolbar">
+        <label class="field-wrap">Reiseabschnitt
+          <select id="dayFilter" class="field-input">
+            <option value="all">Alle Tage</option><option value="bangkok">🇹🇭 Bangkok</option><option value="phuket">🏝️ Phuket</option><option value="kuala-lumpur">🇲🇾 Kuala Lumpur</option><option value="travel">✈️ Reisetage</option>
+          </select>
+        </label>
+        <button id="showNextDay" type="button" class="cta">📍 Nächsten Reisetag anzeigen</button>
+      </div>
+      <div class="planning-guidance">👶 <strong>Unser Reiserhythmus:</strong> vormittags ein Ausflugsziel, danach Mittagsschlaf oder Hotelpause. An Flugtagen keine festen Aktivitäten. Ausflüge sind flexibel, Eintrittspreise und Öffnungszeiten vor Ort prüfen.</div>
+      <div id="dayPlan" class="day-plan"></div>
+    </section>
+    <section id="orte" class="tab-panel" role="tabpanel" aria-labelledby="tab-orte" hidden>
+      <div class="section-title"><div><h2>Die schönsten Orte eurer Reise</h2><p>Ausgesuchte Ausflugsziele mit familiengerechten Tipps, Karten und Wetterinformationen.</p></div></div>
+      <div id="citySelector" class="city-selector" aria-label="Reiseziel wählen"></div>
+      <div id="destinationDetail"></div>
+      <section class="panel weather-panel"><div class="panel-title"><h3>🌤️ Wetter in eurer Reisezeit</h3><button id="refreshWeather" type="button" class="btn secondary">↻ Aktualisieren</button></div>
+        <p class="panel-intro">Bis ungefähr 16 Tage vor den Reisetagen gibt es <strong>keine verlässliche Tagesprognose</strong>. Bis dahin zeigen wir historische Erfahrungswerte für die gleichen Kalenderwochen – ausdrücklich keine Vorhersage für 2027.</p>
+        <div id="weatherCards" class="weather-cards" aria-live="polite"><p class="hintline">Wetterdaten werden bei Bedarf geladen.</p></div>
+        <p class="fineprint">Quelle: <a href="https://open-meteo.com/en/docs" target="_blank" rel="noopener noreferrer">Open-Meteo Prognose</a> und <a href="https://open-meteo.com/en/docs/historical-weather-api" target="_blank" rel="noopener noreferrer">historisches Wetter</a>. Internetverbindung erforderlich; bei fehlenden Daten wird nichts geschätzt.</p>
+      </section>
+      <p class="photo-credit">Fotos: <a href="https://commons.wikimedia.org/wiki/File:WatArunAtSunset.jpg" target="_blank" rel="noopener noreferrer">Jean-Marie Hullot (CC BY 3.0)</a> · <a href="https://commons.wikimedia.org/wiki/File:Kamala_Beach.jpg" target="_blank" rel="noopener noreferrer">Jules Antonio (CC BY-SA 2.0)</a> · <a href="https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_skyline_at_night_(2019).jpg" target="_blank" rel="noopener noreferrer">Lee Wei (CC BY 2.0)</a>. Bildausschnitte für die Darstellung angepasst.</p>
     </section>
     <section id="transfers" class="tab-panel" role="tabpanel" aria-labelledby="tab-transfers" hidden>
       <div class="section-title"><div><h2>Flughafentransfers</h2><p>Sechs Fahrten. Trage Anbieter, Abholzeit und Buchungsstatus ein.</p></div></div>
