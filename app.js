@@ -300,6 +300,168 @@ function updateCosts(){
   document.querySelector("#missingPrices").textContent=missing?missing+" weitere Ausgabenkategorien offen":"Alle zusätzlichen Kategorien erfasst";
 }
 
+
+let selectedCity="bangkok";
+let weatherLoading=false;
+let weatherLoaded=false;
+let weatherResults={};
+
+function mapsSearch(query){
+  return "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(query);
+}
+function prettyDate(value){
+  const date=new Date(value+"T12:00:00Z");
+  return new Intl.DateTimeFormat("de-CH",{weekday:"short",day:"numeric",month:"long",timeZone:"UTC"}).format(date);
+}
+function dayIsFlight(day){
+  return ["2027-01-30","2027-01-31","2027-02-05","2027-02-11","2027-02-16"].includes(day.date);
+}
+function renderDayPlan(){
+  const value=document.querySelector("#dayFilter").value||"all";
+  const selected=DAYS.filter(day=>value==="all"||(value==="travel"?dayIsFlight(day):day.city===value));
+  const today=new Date().toISOString().slice(0,10);
+  const next=selected.find(day=>day.date>=today)||selected[0];
+  document.querySelector("#dayPlan").innerHTML=selected.map(day=>{
+    const city=DESTINATIONS.find(item=>item.id===day.city);
+    return '<details class="day-card" id="day-'+safe(day.date)+'"'+(day.date===next?.date?' open':'')+'>'+
+      '<summary class="day-summary"><span class="day-date-chip"><strong>'+safe(day.date.slice(8))+'</strong><small>'+safe(day.date.slice(5,7))+'.</small></span>'+
+      '<span class="day-summary-title"><strong>'+safe(day.title)+'</strong><small>'+safe(prettyDate(day.date))+' · '+safe(city?.name||"Reisetag")+'</small></span>'+
+      '<span class="day-badge">'+safe(day.badge)+'</span><span class="day-chevron" aria-hidden="true">⌄</span></summary>'+
+      '<div class="day-body">'+
+      '<div class="day-period"><span>☀️ Vormittag</span><p>'+safe(day.morning)+'</p></div>'+
+      '<div class="day-period"><span>🍹 Nachmittag</span><p>'+safe(day.afternoon)+'</p></div>'+
+      '<div class="day-period"><span>🌙 Abend</span><p>'+safe(day.evening)+'</p></div>'+
+      '<div class="day-suggestion">💡 '+safe(day.tip)+'</div>'+
+      '<a class="link-action" href="'+safe(mapsSearch(day.place))+'" target="_blank" rel="noopener noreferrer">📍 Ziel auf der Karte öffnen ↗</a>'+
+      '<label class="day-personal-note">Eigene Notiz für diesen Tag<textarea rows="2" data-day-note="'+safe(day.date)+'" placeholder="Was möchtet ihr noch ergänzen?">'+safe(state.notes[day.date]||"")+'</textarea></label>'+
+      '</div></details>';
+  }).join("");
+}
+function showNextDay(){
+  document.querySelector("#dayFilter").value="all";
+  renderDayPlan();
+  const today=new Date().toISOString().slice(0,10);
+  const next=DAYS.find(day=>day.date>=today)||DAYS[DAYS.length-1];
+  const target=document.querySelector("#day-"+next.date);
+  if(target){
+    target.open=true;
+    target.scrollIntoView({block:"start",behavior:"smooth"});
+  }
+}
+function selectCity(cityId){
+  if(!DESTINATIONS.some(item=>item.id===cityId))return;
+  selectedCity=cityId;
+  renderDestination();
+}
+function renderDestination(){
+  document.querySelector("#citySelector").innerHTML=DESTINATIONS.map(item=>
+    '<button type="button" class="city-choice'+(item.id===selectedCity?' active':'')+'" data-city="'+safe(item.id)+'" aria-pressed="'+String(item.id===selectedCity)+'">'+safe(item.emoji)+' '+safe(item.name)+'</button>'
+  ).join("");
+  const city=DESTINATIONS.find(item=>item.id===selectedCity)||DESTINATIONS[0];
+  const osm="https://www.openstreetmap.org/export/embed.html?bbox="+encodeURIComponent(city.bbox.join(","))+"&layer=mapnik&marker="+encodeURIComponent(city.center.join(","));
+  const sights=city.sights.map(place=>
+    '<article class="place-card"><div class="place-head"><span class="place-emoji">'+safe(place.icon)+'</span><div><span class="place-category">'+safe(place.label)+'</span><h4>'+safe(place.name)+'</h4></div></div>'+
+    '<p>'+safe(place.description)+'</p>'+
+    '<div class="place-kid">👶 '+safe(place.family)+'</div>'+
+    '<div class="place-links"><a href="'+safe(mapsSearch(place.query))+'" target="_blank" rel="noopener noreferrer">📍 Karte ↗</a>'+
+    (place.url?'<a href="'+safe(place.url)+'" target="_blank" rel="noopener noreferrer">ℹ️ Mehr erfahren ↗</a>':'')+'</div></article>'
+  ).join("");
+  document.querySelector("#destinationDetail").innerHTML=
+    '<section class="city-feature"><div class="city-feature-photo"><img src="'+safe(city.image)+'" alt="'+safe(city.name)+'" loading="lazy" decoding="async"></div>'+
+    '<div class="city-feature-copy"><span class="city-feature-tag">'+safe(city.dates)+' · '+safe(city.character)+'</span><h3>'+safe(city.name)+'</h3><p>'+safe(city.intro)+'</p>'+
+    '<div class="city-family"><strong>Mit Kleinkind</strong><span>'+safe(city.family)+'</span></div>'+
+    '<div class="city-hotel">🏨 Eure Unterkunft: <strong>'+safe(city.hotel)+'</strong></div></div></section>'+
+    '<div class="section-heading-small"><h3>Das lohnt sich vor Ort</h3><p>Die wichtigsten Orte nach Erlebniswert und Familientauglichkeit.</p></div>'+
+    '<div class="places-grid">'+sights+'</div>'+
+    '<details class="city-map-details"><summary>🗺️ Interaktive Stadtkarte einblenden <span>⌄</span></summary>'+
+    '<div class="city-map-body"><iframe title="Stadtkarte '+safe(city.name)+'" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="'+safe(osm)+'"></iframe>'+
+    '<p>© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap-Mitwirkende</a>. Kartenansicht zeigt die Region, nicht den genauen Hotelstandort.</p>'+
+    '<a class="link-action" target="_blank" rel="noopener noreferrer" href="'+safe(mapsSearch(city.hotel+" "+city.name))+'">🏨 Euer Hotel auf Google Maps ↗</a></div></details>';
+}
+function weatherSymbol(code){
+  if(code===0)return "☀️";
+  if(code<=3)return "⛅";
+  if(code<=48)return "🌫️";
+  if(code<=67)return "🌧️";
+  if(code<=82)return "🌦️";
+  return "⛈️";
+}
+function average(values){
+  return values.length?Math.round(values.reduce((sum,n)=>sum+n,0)/values.length):null;
+}
+function historicalSummary(data,city){
+  const daily=data?.daily;
+  if(!Array.isArray(daily?.time))return null;
+  const highs=[],lows=[],rain=[];
+  for(let i=0;i<daily.time.length;i++){
+    const ym=String(daily.time[i]||"");
+    const year=Number(ym.slice(0,4));
+    const md=ym.slice(5);
+    if(year>=2024&&year<=2026&&md>=city.weather.from&&md<=city.weather.to){
+      const hi=daily.temperature_2m_max?.[i],lo=daily.temperature_2m_min?.[i],p=daily.precipitation_sum?.[i];
+      if(Number.isFinite(hi)&&Number.isFinite(lo)){highs.push(hi);lows.push(lo)}
+      if(Number.isFinite(p))rain.push(p>=1?1:0);
+    }
+  }
+  if(!highs.length)return null;
+  return {high:average(highs),low:average(lows),rain:rain.length?Math.round(100*rain.reduce((a,b)=>a+b,0)/rain.length):null,n:highs.length};
+}
+function forecastSummary(data,city){
+  const daily=data?.daily;
+  if(!Array.isArray(daily?.time))return [];
+  return daily.time.flatMap((date,i)=>{
+    if(date<city.weather.start||date>city.weather.end)return [];
+    const high=daily.temperature_2m_max?.[i],low=daily.temperature_2m_min?.[i];
+    if(!Number.isFinite(high)||!Number.isFinite(low))return [];
+    return [{date,high:Math.round(high),low:Math.round(low),rain:daily.precipitation_probability_max?.[i],symbol:weatherSymbol(daily.weather_code?.[i]??2)}];
+  });
+}
+function renderWeather(){
+  document.querySelector("#weatherCards").innerHTML=DESTINATIONS.map(city=>{
+    const result=weatherResults[city.id];
+    let content;
+    if(!result){
+      content='<p class="weather-muted">Noch keine Daten geladen.</p>';
+    }else{
+      const h=result.historical;
+      content=h?'<div class="weather-temperatures"><strong>'+safe(h.high)+'°</strong><span>Tageshöchst im Mittel</span><strong>'+safe(h.low)+'°</strong><span>Tagestiefst im Mittel</span></div>'+
+        '<p class="weather-muted">Anteil Tage mit ≥ 1 mm Regen: '+(h.rain===null?'nicht verfügbar':safe(h.rain)+' %')+' · historischer Vergleich 2024–2026, '+safe(h.n)+' Tage.</p>':
+        '<p class="weather-muted">Historische Werte derzeit nicht verfügbar.</p>';
+      content+=result.forecast.length?'<div class="forecast-list"><strong>📅 Tatsächliche Reiseprognose (soweit verfügbar):</strong>'+
+        result.forecast.map(d=>'<div class="forecast-row"><span>'+safe(d.symbol)+' '+safe(prettyDate(d.date))+'</span><strong>'+safe(d.low)+'–'+safe(d.high)+'°C</strong><span>Regen '+(Number.isFinite(d.rain)?safe(d.rain)+' %':'–')+'</span></div>').join("")+'</div>':
+        '<p class="forecast-not-ready">Noch keine Vorhersage für eure Reisetage verfügbar (max. 16 Tage im Voraus).</p>';
+    }
+    return '<article class="weather-city-card"><h4>'+safe(city.emoji)+' '+safe(city.name)+'</h4><p class="weather-period">'+safe(city.dates)+'</p>'+content+'</article>';
+  }).join("");
+}
+async function loadWeather(force=false){
+  if(weatherLoading||weatherLoaded&&!force)return;
+  weatherLoading=true;
+  document.querySelector("#refreshWeather").disabled=true;
+  if(!weatherLoaded)document.querySelector("#weatherCards").innerHTML='<p class="hintline">Historische Temperaturen und Vorhersagefenster werden geprüft …</p>';
+  const next={};
+  await Promise.all(DESTINATIONS.map(async city=>{
+    const q=city.weather;
+    const historicUrl="https://archive-api.open-meteo.com/v1/archive?latitude="+q.lat+"&longitude="+q.lon+
+      "&start_date=2024-01-29&end_date=2026-02-16&daily=temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=auto";
+    const forecastUrl="https://api.open-meteo.com/v1/forecast?latitude="+q.lat+"&longitude="+q.lon+
+      "&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,weather_code&forecast_days=16&timezone="+encodeURIComponent(q.timezone);
+    const [historic,forecast]=await Promise.allSettled([
+      fetch(historicUrl).then(r=>{if(!r.ok)throw Error("Historische Daten nicht erreichbar");return r.json()}),
+      fetch(forecastUrl).then(r=>{if(!r.ok)throw Error("Prognose nicht erreichbar");return r.json()})
+    ]);
+    next[city.id]={
+      historical:historic.status==="fulfilled"?historicalSummary(historic.value,city):null,
+      forecast:forecast.status==="fulfilled"?forecastSummary(forecast.value,city):[]
+    };
+  }));
+  weatherResults=next;
+  weatherLoading=false;
+  weatherLoaded=true;
+  document.querySelector("#refreshWeather").disabled=false;
+  renderWeather();
+}
+
 function refresh(){
   renderOverview();
   renderTransfers();
