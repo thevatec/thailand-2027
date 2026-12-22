@@ -178,3 +178,137 @@ textarea{width:100%;margin:10px 0;border:1px solid #c9dcd5;border-radius:12px;pa
 .banner-actions button{background:#fff;border:1px solid #dec79a;border-radius:9px;color:#654c26;padding:9px 12px;font-weight:750;min-height:42px;font-size:.81rem}
 .banner-actions button:hover{background:#ffedcc}
 @media(max-width:620px){.banner-actions{display:grid;grid-template-columns:1fr 1fr}.banner-actions button{font-size:.73rem;padding:8px 6px}}
+
+
+/* Illustrated travel journal */
+:root{--sand:#f5efe6;--sun:#efa96f;--ocean:#137d7b;--shadow-soft:0 16px 38px rgba(36,66,60,.09)}
+body{background:linear-gradient(180deg,#f5f8f7 0,#faf8f2 45%,#f7f9f6 100%)}
+.trip-overview{padding-top:32px}
+.trip-overview h1{font-weight:850}
+.destination-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.destination-card{position:relative;display:block;padding:0;border:0;overflow:hidden;min-height:214px;border-radius:20px;background:#27566a;text-align:left;box-shadow:var(--shadow-soft);isolation:isolate;cursor:pointer;touch-action:manipulation}
+.destination-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .5s ease}
+.destination-card:hover img{transform:scale(1.045)}
+.destination-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,34,42,.04) 20%,rgba(13,28,36,.82) 100%);z-index:1}
+.destination-card:focus-visible{outline:3px solid #eebf76;outline-offset:3px}
+.destination-overlay{position:absolute;left:18px;right:16px;bottom:18px;z-index:2;color:#fff;display:grid;gap:4px}
+.destination-overlay strong{font-size:1.54rem;letter-spacing:-.04em;line-height:1.1}
+.destination-overlay small{font-size:.79rem;color:#f4f5f1}
+.destination-kicker{font-weight:800;font-size:.71rem;color:#fff3c9;letter-spacing:.04em}
+.welcome-actions{display:flex;flex-wrap:wrap;gap:10px}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:45px;border:1px solid #c9e1d6;border-radius:11px;background:#f2f9f5;color:#22665d;font-size:.87rem;font-weight:800;padding:10px 15px;touch-action:manipulation}
+.cta.primary{background:#0b7467;border-color:#0b7467;color:#fff}
+.cta:hover{filter:brightness(.97)}
+.trip-overview+.section-nav{border-color:#d4e6db}
+.day-planner-toolbar{display:flex;align-items:end;flex-wrap:wrap;gap:12px}
+.day-planner-toolbar .field-wrap{min-width:225px;flex:1;max-width:360px}
+.planning-guidance{font-size:.85rem;line-height:1.6;border:1px solid #e4e4d2;background:#fffaf0;color:#665932;border-radius:13px;padding:14px 16px}
+.day-plan{display:grid;gap:10px}
+.day-card{background:#fff;border:1px solid #dce9e3;border-radius:16px;overflow:hidden;box-shadow:0 6px 18px #154c4c08;scroll-margin-top:20px}
+.day-card[open]{border-color:#a2d1bc;box-shadow:0 9px 27px #1a5d4a14}
+.day-summary{list-style:none;display:flex;align-items:center;gap:13px;padding:14px 16px;cursor:pointer;min-height:74px}
+.day-summary::-webkit-details-marker{display:none}
+.day-summary:hover{background:#f5faf7}
+.day-date-chip{display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0;width:51px;min-height:48px;border-radius:11px;background:#e2f3ec;color:#157261}
+.day-date-chip strong{font-size:1.3rem;line-height:1.1}
+.day-date-chip small{font-weight:750;font-size:.7rem}
+.day-summary-title{display:grid;gap:5px;flex:1;min-width:0}
+.day-summary-title strong{font-size:.95rem;letter-spacing:-.02em;line-height:1.3}
+.day-summary-title small{font-size:.77rem;color:#67817a}
+.day-badge{font-size:.71rem;font-weight:800;white-space:nowrap;border-radius:30px;background:#f5e9d8;color:#8b623c;padding:6px 9px}
+.day-chevron{font-size:1.2rem;color:#819e95;transition:transform .2s}
+.day-card[open] .day-chevron{transform:rotate(180deg)}
+.day-body{padding:0 19px 18px 80px;border-top:1px solid #ebf0ec}
+.day-period{display:grid;grid-template-columns:112px minmax(0,1fr);gap:10px;padding:12px 0;border-bottom:1px solid #eff1ed}
+.day-period>span{font-size:.76rem;color:#4d8578;font-weight:800}
+.day-period p{margin:0;line-height:1.55;font-size:.86rem}
+.day-suggestion{border-left:3px solid #dfa868;background:#fff9ee;border-radius:4px 10px 10px 4px;padding:11px 12px;color:#69573b;line-height:1.5;font-size:.82rem;margin-top:14px}
+.day-personal-note{display:block;margin-top:13px;font-size:.76rem;font-weight:790;color:#567b73}
+.day-personal-note textarea{margin:6px 0 0;min-height:65px;font-weight:400}
+.city-selector{display:flex;flex-wrap:wrap;gap:8px}
+.city-choice{border:1px solid #c6dbd0;background:#fff;border-radius:100px;color:#4b6f65;padding:10px 15px;min-height:43px;font-size:.84rem;font-weight:800}
+.city-choice.active{background:#166f66;color:#fff;border-color:#166f66}
+#destinationDetail{display:grid;gap:17px}
+.city-feature{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);border-radius:19px;overflow:hidden;background:#fff;border:1px solid var(--border);box-shadow:var(--shadow-soft)}
+.city-feature-photo{min-height:290px;position:relative;background:#3b7b76}
+.city-feature-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.city-feature-copy{padding:26px 26px 22px}
+.city-feature-tag{color:#967042;text-transform:uppercase;font-size:.73rem;font-weight:850;letter-spacing:.08em}
+.city-feature-copy h3{font-size:2rem;letter-spacing:-.055em;margin:10px 0}
+.city-feature-copy>p{font-size:.92rem;color:#536c67;line-height:1.62;margin:0 0 17px}
+.city-family{background:#f0f8f4;border-radius:12px;padding:12px 13px;display:grid;gap:6px}
+.city-family strong{color:#0b735e;font-size:.76rem}
+.city-family span{font-size:.82rem;line-height:1.55;color:#426b61}
+.city-hotel{margin-top:14px;font-size:.8rem;line-height:1.5;color:#527068}
+.section-heading-small h3{font-size:1.27rem;letter-spacing:-.035em;margin:5px 0}
+.section-heading-small p{font-size:.83rem;margin:0;color:var(--sub)}
+.places-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.place-card{background:#fff;border:1px solid #e0ebe5;border-radius:15px;padding:17px;min-width:0;box-shadow:0 5px 16px #0e403e08}
+.place-head{display:flex;align-items:center;gap:11px}
+.place-emoji{display:grid;place-items:center;font-size:1.4rem;flex-shrink:0;width:41px;height:41px;border-radius:12px;background:#ecf6ed}
+.place-category{font-size:.67rem;font-weight:800;color:#9e7544;text-transform:uppercase;letter-spacing:.06em}
+.place-card h4{margin:4px 0 0;font-size:.97rem;line-height:1.3}
+.place-card>p{font-size:.84rem;color:#546c67;line-height:1.52;margin:13px 0}
+.place-kid{font-size:.78rem;color:#35695c;line-height:1.5;border-radius:9px;background:#f2f8f5;padding:10px}
+.place-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:13px}
+.place-links a{font-size:.81rem;font-weight:780;text-decoration:none}
+.city-map-details{background:#fff;border:1px solid var(--border);border-radius:15px;overflow:hidden}
+.city-map-details summary{padding:15px 17px;cursor:pointer;font-weight:800;color:#176a61;list-style:none;display:flex;align-items:center;justify-content:space-between}
+.city-map-details summary::-webkit-details-marker{display:none}
+.city-map-body{padding:0 15px 15px}
+.city-map-body iframe{display:block;width:100%;height:300px;border:1px solid var(--border);border-radius:12px}
+.city-map-body p{font-size:.73rem;color:var(--sub);line-height:1.4;margin:9px 0}
+.photo-credit{font-size:.71rem;line-height:1.65;color:#7c8782}
+.weather-panel{margin-top:20px}
+.weather-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}
+.weather-city-card{background:linear-gradient(150deg,#f4fbf8,#f5f8fb);border:1px solid #dcece3;border-radius:15px;padding:16px;min-width:0}
+.weather-city-card h4{margin:0;font-size:.98rem}
+.weather-period{font-size:.76rem;color:#617b71;margin:5px 0 12px}
+.weather-temperatures{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:center}
+.weather-temperatures strong{font-size:1.5rem;color:#0e7567}
+.weather-temperatures span{font-size:.74rem;color:#637b75}
+.weather-muted{font-size:.77rem;color:#6a817a;line-height:1.5}
+.forecast-not-ready{font-size:.76rem;color:#87683d;background:#fff5e5;border-radius:9px;padding:10px;line-height:1.5}
+.forecast-list{border-top:1px solid #d2e4dd;padding-top:9px;margin-top:12px}
+.forecast-list>strong{font-size:.74rem;color:#285e55}
+.forecast-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 8px;padding:8px 0;border-bottom:1px solid #e3ede9;font-size:.77rem}
+.forecast-row span:last-child{grid-column:1/-1;color:#617c71}
+@media(max-width:900px){
+ .city-feature{grid-template-columns:1fr}
+ .city-feature-photo{min-height:255px}
+ .weather-cards{grid-template-columns:1fr 1fr}
+}
+@media(max-width:620px){
+ .destination-gallery{display:flex;overflow-x:auto;gap:11px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:2px 2px 10px;margin-right:-12px;scrollbar-width:thin}
+ .destination-card{flex:0 0 min(76vw,285px);min-height:188px;scroll-snap-align:start}
+ .destination-overlay strong{font-size:1.42rem}
+ .welcome-actions{display:grid;grid-template-columns:1fr;gap:8px}
+ .cta{width:100%}
+ .section-nav{grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;padding-inline:2px}
+ .nav-item{font-size:.59rem;min-height:56px;padding:4px 0;letter-spacing:-.035em}
+ .nav-icon{font-size:1.15rem}
+ .day-planner-toolbar{display:grid;grid-template-columns:1fr;gap:10px}
+ .day-planner-toolbar .field-wrap{min-width:0;max-width:none;width:100%}
+ .day-summary{gap:9px;padding:11px 10px;min-height:66px}
+ .day-date-chip{width:40px;min-height:44px}
+ .day-date-chip strong{font-size:1.05rem}
+ .day-summary-title strong{font-size:.85rem}
+ .day-summary-title small{font-size:.71rem}
+ .day-badge{font-size:.64rem;padding:4px 7px;white-space:normal;max-width:90px;text-align:center}
+ .day-chevron{font-size:1rem}
+ .day-body{padding:0 12px 14px}
+ .day-period{grid-template-columns:1fr;gap:5px;padding:11px 0}
+ .day-period>span{font-size:.74rem}
+ .day-period p{font-size:.84rem}
+ .city-selector{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+ .city-choice{font-size:.72rem;padding:8px 4px;line-height:1.25;min-height:45px}
+ .city-feature-photo{min-height:200px}
+ .city-feature-copy{padding:17px}
+ .city-feature-copy h3{font-size:1.6rem}
+ .places-grid{grid-template-columns:1fr}
+ .place-card{padding:15px}
+ .weather-cards{grid-template-columns:1fr}
+ .weather-panel .panel-title{flex-wrap:wrap}
+ .city-map-body iframe{height:260px}
+ .section-title h2{font-size:1.45rem}
+}
