@@ -313,13 +313,17 @@ function prettyDate(value){
   const date=new Date(value+"T12:00:00Z");
   return new Intl.DateTimeFormat("de-CH",{weekday:"short",day:"numeric",month:"long",timeZone:"UTC"}).format(date);
 }
+function localDayKey(){
+  const value=new Date();
+  return [value.getFullYear(),String(value.getMonth()+1).padStart(2,"0"),String(value.getDate()).padStart(2,"0")].join("-");
+}
 function dayIsFlight(day){
   return ["2027-01-30","2027-01-31","2027-02-05","2027-02-11","2027-02-16"].includes(day.date);
 }
 function renderDayPlan(){
   const value=document.querySelector("#dayFilter").value||"all";
   const selected=DAYS.filter(day=>value==="all"||(value==="travel"?dayIsFlight(day):day.city===value));
-  const today=new Date().toISOString().slice(0,10);
+  const today=localDayKey();
   const next=selected.find(day=>day.date>=today)||selected[0];
   document.querySelector("#dayPlan").innerHTML=selected.map(day=>{
     const city=DESTINATIONS.find(item=>item.id===day.city);
@@ -340,7 +344,7 @@ function renderDayPlan(){
 function showNextDay(){
   document.querySelector("#dayFilter").value="all";
   renderDayPlan();
-  const today=new Date().toISOString().slice(0,10);
+  const today=localDayKey();
   const next=DAYS.find(day=>day.date>=today)||DAYS[DAYS.length-1];
   const target=document.querySelector("#day-"+next.date);
   if(target){
