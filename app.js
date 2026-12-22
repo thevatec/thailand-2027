@@ -468,10 +468,13 @@ function refresh(){
   renderTasks();
   renderFixedCosts();
   renderAdditionalCosts();
+  renderDayPlan();
+  renderDestination();
+  renderWeather();
   document.querySelector("#generalNotes").value=state.generalNotes;
 }
 
-const TABS=["reise","transfers","vorbereitung","kosten"];
+const TABS=["reise","tage","orte","transfers","vorbereitung","kosten"];
 
 function activateTab(tab,scroll=true){
   if(!TABS.includes(tab))return;
@@ -482,6 +485,7 @@ function activateTab(tab,scroll=true){
   });
   document.querySelectorAll("[role=tabpanel]").forEach(panel=>{panel.hidden=panel.id!==tab});
   try{history.replaceState(null,"","#"+tab)}catch(error){}
+  if(tab==="orte")loadWeather();
   if(scroll)window.scrollTo({top:0,behavior:"auto"});
 }
 
@@ -554,7 +558,28 @@ document.querySelectorAll("[role=tab]").forEach(button=>{
 document.addEventListener("click",event=>{
   const button=event.target.closest("[data-go]");
   if(button)activateTab(button.dataset.go);
+  const city=event.target.closest("[data-city-open]");
+  if(city){
+    selectCity(city.dataset.cityOpen);
+    activateTab("orte");
+  }
 });
+document.querySelector("#dayFilter").addEventListener("change",renderDayPlan);
+document.querySelector("#showNextDay").addEventListener("click",()=>{
+  activateTab("tage");
+  showNextDay();
+});
+document.querySelector("#dayPlan").addEventListener("input",event=>{
+  const date=event.target.dataset.dayNote;
+  if(!date||!DAYS.some(item=>item.date===date))return;
+  state.notes[date]=event.target.value.slice(0,2000);
+  persist();
+});
+document.querySelector("#citySelector").addEventListener("click",event=>{
+  const city=event.target.closest("[data-city]");
+  if(city)selectCity(city.dataset.city);
+});
+document.querySelector("#refreshWeather").addEventListener("click",()=>loadWeather(true));
 
 document.querySelector("#transferList").addEventListener("input",event=>{
   const id=event.target.dataset.transferNote;
