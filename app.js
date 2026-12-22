@@ -1,7 +1,8 @@
+(()=>{
 "use strict";
 
 const STORAGE_KEY="thailand2027-dashboard-v2";
-const ACCESS_KEY="thailand2027-access-v1";
+const DASHBOARD_ACCESS_KEY="thailand2027-access-v1";
 const FIXED_PAID=3876.40;
 const MONEY=new Intl.NumberFormat("de-CH",{style:"currency",currency:"CHF",minimumFractionDigits:2,maximumFractionDigits:2});
 
@@ -277,7 +278,7 @@ async function importBackup(file){
 
 function readExpiry(){
   try{
-    const raw=localStorage.getItem(ACCESS_KEY);
+    const raw=localStorage.getItem(DASHBOARD_ACCESS_KEY);
     if(!raw)return null;
     const record=JSON.parse(raw);
     if(typeof record.code==="string"&&record.code.length>0&&Number.isFinite(record.expiresAt))return record.expiresAt;
@@ -286,7 +287,7 @@ function readExpiry(){
 }
 
 function lockPage(){
-  try{localStorage.removeItem(ACCESS_KEY)}catch(error){}
+  try{localStorage.removeItem(DASHBOARD_ACCESS_KEY)}catch(error){}
   window.location.reload();
 }
 
@@ -390,3 +391,6 @@ window.addEventListener("hashchange",()=>{
 
 refresh();
 activateTab(TABS.includes(location.hash.slice(1))?location.hash.slice(1):"reise",false);
+
+document.documentElement.dataset.dashboardReady="true";
+})();
